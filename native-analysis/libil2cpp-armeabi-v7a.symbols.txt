@@ -1,0 +1,840 @@
+
+Symbol table '.dynsym' contains 837 entries:
+   Num:    Value  Size Type    Bind   Vis      Ndx Name
+     0: 00000000     0 NOTYPE  LOCAL  DEFAULT  UND 
+     1: 00000000     0 FUNC    GLOBAL DEFAULT  UND __cxa_finalize@LIBC (2)
+     2: 00000000     0 FUNC    GLOBAL DEFAULT  UND __cxa_atexit@LIBC (2)
+     3: 00000000     0 FUNC    GLOBAL DEFAULT  UND mbrtowc@LIBC (2)
+     4: 00000000     0 FUNC    GLOBAL DEFAULT  UND wcrtomb@LIBC (2)
+     5: 00000000     0 FUNC    GLOBAL DEFAULT  UND strxfrm@LIBC (2)
+     6: 00000000     0 FUNC    GLOBAL DEFAULT  UND strcoll@LIBC (2)
+     7: 00000000     0 FUNC    GLOBAL DEFAULT  UND wcsxfrm@LIBC (2)
+     8: 00000000     0 FUNC    GLOBAL DEFAULT  UND wcscoll@LIBC (2)
+     9: 00000000     0 FUNC    GLOBAL DEFAULT  UND sscanf@LIBC (2)
+    10: 00000000     0 FUNC    GLOBAL DEFAULT  UND raise@LIBC (2)
+    11: 00000000     0 FUNC    GLOBAL DEFAULT  UND wcsftime@LIBC (2)
+    12: 00000000     0 FUNC    GLOBAL DEFAULT  UND wmemcmp@LIBC (2)
+    13: 00000000     0 FUNC    GLOBAL DEFAULT  UND wmemmove@LIBC (2)
+    14: 00000000     0 FUNC    GLOBAL DEFAULT  UND wmemset@LIBC (2)
+    15: 002a89c4    36 FUNC    GLOBAL DEFAULT   12 _Unwind_Resume
+    16: 00280e79    12 FUNC    GLOBAL DEFAULT   12 _ZSt9terminatev
+    17: 00fab3e0    44 OBJECT  GLOBAL DEFAULT   19 _ZTVN10__cxxabiv117__class_type_infoE
+    18: 002a6a50    32 FUNC    GLOBAL DEFAULT   12 __aeabi_idivmod
+    19: 002a8534     8 FUNC    GLOBAL DEFAULT   12 __aeabi_unwind_cpp_pr0
+    20: 002a853c     8 FUNC    WEAK   DEFAULT   12 __aeabi_unwind_cpp_pr1
+    21: 00280011   168 FUNC    GLOBAL DEFAULT   12 __cxa_allocate_exception
+    22: 00280591   142 FUNC    GLOBAL DEFAULT   12 __cxa_begin_catch
+    23: 00280621   140 FUNC    GLOBAL DEFAULT   12 __cxa_end_catch
+    24: 00280f2d   128 FUNC    GLOBAL DEFAULT   12 __cxa_throw
+    25: 00000000     0 FUNC    GLOBAL DEFAULT  UND towupper@LIBC (2)
+    26: 00000000     0 FUNC    GLOBAL DEFAULT  UND wctype@LIBC (2)
+    27: 00000000     0 FUNC    GLOBAL DEFAULT  UND wctob@LIBC (2)
+    28: 00000000     0 FUNC    GLOBAL DEFAULT  UND iswctype@LIBC (2)
+    29: 00000000     0 FUNC    GLOBAL DEFAULT  UND btowc@LIBC (2)
+    30: 00000000     0 OBJECT  GLOBAL DEFAULT  UND _ctype_@LIBC (2)
+    31: 00000000     0 FUNC    GLOBAL DEFAULT  UND vsprintf@LIBC (2)
+    32: 00000000     0 FUNC    GLOBAL DEFAULT  UND wmemchr@LIBC (2)
+    33: 00000000     0 FUNC    GLOBAL DEFAULT  UND fwrite@LIBC (2)
+    34: 00f2e3a4     1 OBJECT  GLOBAL DEFAULT   16 _ZSt7nothrow
+    35: 00000000     0 FUNC    GLOBAL DEFAULT  UND fputc@LIBC (2)
+    36: 00000000     0 FUNC    GLOBAL DEFAULT  UND fputs@LIBC (2)
+    37: 00000000     0 OBJECT  GLOBAL DEFAULT  UND __sF@LIBC (2)
+    38: 00000000     0 FUNC    GLOBAL DEFAULT  UND fclose@LIBC (2)
+    39: 00000000     0 FUNC    GLOBAL DEFAULT  UND fflush@LIBC (2)
+    40: 00000000     0 FUNC    GLOBAL DEFAULT  UND fdopen@LIBC (2)
+    41: 00000000     0 FUNC    GLOBAL DEFAULT  UND fopen@LIBC (2)
+    42: 00000000     0 FUNC    GLOBAL DEFAULT  UND setvbuf@LIBC (2)
+    43: 00000000     0 FUNC    GLOBAL DEFAULT  UND writev@LIBC (2)
+    44: 00000000     0 FUNC    GLOBAL DEFAULT  UND memset@LIBC (2)
+    45: 00000000     0 FUNC    GLOBAL DEFAULT  UND syscall@LIBC (2)
+    46: 00000000     0 FUNC    GLOBAL DEFAULT  UND memcpy@LIBC (2)
+    47: 00000000     0 FUNC    GLOBAL DEFAULT  UND memmove@LIBC (2)
+    48: 00000000     0 FUNC    GLOBAL DEFAULT  UND wmemcpy@LIBC (2)
+    49: 00000000     0 FUNC    GLOBAL DEFAULT  UND __aeabi_memclr8
+    50: 00000000     0 FUNC    GLOBAL DEFAULT  UND __aeabi_memcpy4
+    51: 00000000     0 FUNC    GLOBAL DEFAULT  UND __aeabi_memcpy8
+    52: 00000000     0 FUNC    GLOBAL DEFAULT  UND exp2f@LIBC (3)
+    53: 00000000     0 FUNC    GLOBAL DEFAULT  UND wcslen@LIBC (2)
+    54: 002a7848    68 FUNC    GLOBAL DEFAULT   12 __aeabi_d2lz
+    55: 002a7810    56 FUNC    GLOBAL DEFAULT   12 __aeabi_f2lz
+    56: 002a6dc8    96 FUNC    GLOBAL DEFAULT   12 __aeabi_l2d
+    57: 002a6ffc   124 FUNC    GLOBAL DEFAULT   12 __aeabi_l2f
+    58: 00000000     0 FUNC    GLOBAL DEFAULT  UND ceilf@LIBC (3)
+    59: 00000000     0 FUNC    GLOBAL DEFAULT  UND cosf@LIBC (3)
+    60: 00000000     0 FUNC    GLOBAL DEFAULT  UND floor@LIBC (3)
+    61: 00000000     0 FUNC    GLOBAL DEFAULT  UND fmodf@LIBC (3)
+    62: 00000000     0 FUNC    GLOBAL DEFAULT  UND sinf@LIBC (3)
+    63: 00000000     0 FUNC    GLOBAL DEFAULT  UND sqrt@LIBC (3)
+    64: 00000000     0 FUNC    GLOBAL DEFAULT  UND sqrtf@LIBC (3)
+    65: 002a6974     0 FUNC    GLOBAL DEFAULT   12 __aeabi_idiv
+    66: 00000000     0 FUNC    GLOBAL DEFAULT  UND floorf@LIBC (3)
+    67: 00000000     0 FUNC    GLOBAL DEFAULT  UND modf@LIBC (3)
+    68: 00000000     0 FUNC    GLOBAL DEFAULT  UND powf@LIBC (3)
+    69: 00000000     0 FUNC    GLOBAL DEFAULT  UND __aeabi_memmove4
+    70: 002a7078     0 FUNC    GLOBAL DEFAULT   12 __aeabi_ldivmod
+    71: 002a70bc     0 FUNC    GLOBAL DEFAULT   12 __aeabi_uldivmod
+    72: 002a6954    32 FUNC    GLOBAL DEFAULT   12 __aeabi_uidivmod
+    73: 00000000     0 FUNC    GLOBAL DEFAULT  UND pow@LIBC (3)
+    74: 00000000     0 FUNC    GLOBAL DEFAULT  UND bsearch@LIBC (2)
+    75: 00000000     0 FUNC    GLOBAL DEFAULT  UND __aeabi_memclr
+    76: 00000000     0 FUNC    GLOBAL DEFAULT  UND __aeabi_memcpy
+    77: 0015ff0c   500 FUNC    WEAK   DEFAULT   12 _ZNSt6vectorIjSaIjEE14_M_fill_insertEN9__gnu_cxx17__normal_iteratorIPjS1_EEjRKj
+    78: 0027ff31     4 FUNC    GLOBAL DEFAULT   12 _ZdlPv
+    79: 0028121d    84 FUNC    GLOBAL DEFAULT   12 _Znwj
+    80: 00000000     0 FUNC    GLOBAL DEFAULT  UND __aeabi_memclr4
+    81: 00000000     0 FUNC    GLOBAL DEFAULT  UND strcmp@LIBC (2)
+    82: 00000000     0 FUNC    GLOBAL DEFAULT  UND strlen@LIBC (2)
+    83: 00000000     0 FUNC    GLOBAL DEFAULT  UND strncmp@LIBC (2)
+    84: 001636d8   280 FUNC    WEAK   DEFAULT   12 _ZNSt6vectorIPvSaIS0_EE13_M_insert_auxEN9__gnu_cxx17__normal_iteratorIPS0_S2_EERKS0_
+    85: 001633f0   464 FUNC    WEAK   DEFAULT   12 _ZNSt6vectorISsSaISsEE13_M_insert_auxEN9__gnu_cxx17__normal_iteratorIPSsS1_EERKSs
+    86: 00280fad   114 FUNC    GLOBAL DEFAULT   12 __cxa_rethrow
+    87: 00000000     0 FUNC    GLOBAL DEFAULT  UND __errno@LIBC (2)
+    88: 00000000     0 FUNC    GLOBAL DEFAULT  UND accept@LIBC (2)
+    89: 00000000     0 FUNC    GLOBAL DEFAULT  UND bind@LIBC (2)
+    90: 00000000     0 FUNC    GLOBAL DEFAULT  UND calloc@LIBC (2)
+    91: 00000000     0 FUNC    GLOBAL DEFAULT  UND close@LIBC (2)
+    92: 00000000     0 FUNC    GLOBAL DEFAULT  UND connect@LIBC (2)
+    93: 00000000     0 FUNC    GLOBAL DEFAULT  UND dup2@LIBC (2)
+    94: 00000000     0 FUNC    GLOBAL DEFAULT  UND fcntl@LIBC (2)
+    95: 00000000     0 FUNC    GLOBAL DEFAULT  UND free@LIBC (2)
+    96: 00000000     0 FUNC    GLOBAL DEFAULT  UND freeaddrinfo@LIBC (2)
+    97: 00000000     0 FUNC    GLOBAL DEFAULT  UND fstat@LIBC (2)
+    98: 00000000     0 FUNC    GLOBAL DEFAULT  UND getaddrinfo@LIBC (2)
+    99: 00000000     0 FUNC    GLOBAL DEFAULT  UND gethostname@LIBC (2)
+   100: 00000000     0 FUNC    GLOBAL DEFAULT  UND getnameinfo@LIBC (2)
+   101: 00000000     0 FUNC    GLOBAL DEFAULT  UND getpeername@LIBC (2)
+   102: 00000000     0 FUNC    GLOBAL DEFAULT  UND getsockname@LIBC (2)
+   103: 00000000     0 FUNC    GLOBAL DEFAULT  UND getsockopt@LIBC (2)
+   104: 00000000     0 FUNC    GLOBAL DEFAULT  UND inet_addr@LIBC (2)
+   105: 00000000     0 FUNC    GLOBAL DEFAULT  UND inet_ntop@LIBC (2)
+   106: 00000000     0 FUNC    GLOBAL DEFAULT  UND inet_pton@LIBC (2)
+   107: 00000000     0 FUNC    GLOBAL DEFAULT  UND ioctl@LIBC (2)
+   108: 00000000     0 FUNC    GLOBAL DEFAULT  UND listen@LIBC (2)
+   109: 00000000     0 FUNC    GLOBAL DEFAULT  UND malloc@LIBC (2)
+   110: 00000000     0 FUNC    GLOBAL DEFAULT  UND open@LIBC (2)
+   111: 00000000     0 FUNC    GLOBAL DEFAULT  UND poll@LIBC (2)
+   112: 00000000     0 FUNC    GLOBAL DEFAULT  UND recvfrom@LIBC (2)
+   113: 00000000     0 FUNC    GLOBAL DEFAULT  UND recvmsg@LIBC (2)
+   114: 00000000     0 FUNC    GLOBAL DEFAULT  UND send@LIBC (2)
+   115: 00000000     0 FUNC    GLOBAL DEFAULT  UND sendfile@LIBC (2)
+   116: 00000000     0 FUNC    GLOBAL DEFAULT  UND sendmsg@LIBC (2)
+   117: 00000000     0 FUNC    GLOBAL DEFAULT  UND sendto@LIBC (2)
+   118: 00000000     0 FUNC    GLOBAL DEFAULT  UND setsockopt@LIBC (2)
+   119: 00000000     0 FUNC    GLOBAL DEFAULT  UND shutdown@LIBC (2)
+   120: 00000000     0 FUNC    GLOBAL DEFAULT  UND socket@LIBC (2)
+   121: 00000000     0 FUNC    GLOBAL DEFAULT  UND strcpy@LIBC (2)
+   122: 0027ff35     4 FUNC    GLOBAL DEFAULT   12 _ZdaPv
+   123: 00281271    20 FUNC    GLOBAL DEFAULT   12 _Znaj
+   124: 00281145    84 FUNC    GLOBAL DEFAULT   12 __cxa_guard_abort
+   125: 00281021   292 FUNC    GLOBAL DEFAULT   12 __cxa_guard_acquire
+   126: 00281199    84 FUNC    GLOBAL DEFAULT   12 __cxa_guard_release
+   127: 00189640     8 FUNC    GLOBAL DEFAULT   12 il2cpp_class_from_type
+   128: 00189624     4 FUNC    GLOBAL DEFAULT   12 il2cpp_class_is_valuetype
+   129: 00189a24     4 FUNC    GLOBAL DEFAULT   12 il2cpp_domain_get
+   130: 00189c38     4 FUNC    GLOBAL DEFAULT   12 il2cpp_monitor_enter
+   131: 00189c40     4 FUNC    GLOBAL DEFAULT   12 il2cpp_monitor_exit
+   132: 00189c30     4 FUNC    GLOBAL DEFAULT   12 il2cpp_object_unbox
+   133: 00189c68    20 FUNC    GLOBAL DEFAULT   12 il2cpp_runtime_invoke
+   134: 00000000     0 FUNC    GLOBAL DEFAULT  UND read@LIBC (2)
+   135: 00000000     0 FUNC    GLOBAL DEFAULT  UND sprintf@LIBC (2)
+   136: 00000000     0 FUNC    GLOBAL DEFAULT  UND write@LIBC (2)
+   137: 00189b50     8 FUNC    GLOBAL DEFAULT   12 il2cpp_gc_wbarrier_set_field
+   138: 0027fe0d    28 FUNC    GLOBAL DEFAULT   12 _ZNSt9bad_allocD1Ev
+   139: 00fab3b8    12 OBJECT  GLOBAL DEFAULT   19 _ZTISt9bad_alloc
+   140: 00fab43c     8 OBJECT  GLOBAL DEFAULT   19 _ZTISt9exception
+   141: 00f2e178    13 OBJECT  GLOBAL DEFAULT   16 _ZTSSt9bad_alloc
+   142: 00f2e244    13 OBJECT  GLOBAL DEFAULT   16 _ZTSSt9exception
+   143: 00fab4e8    44 OBJECT  GLOBAL DEFAULT   19 _ZTVN10__cxxabiv120__si_class_type_infoE
+   144: 00fab3c8    20 OBJECT  GLOBAL DEFAULT   19 _ZTVSt9bad_alloc
+   145: 00000000     0 FUNC    GLOBAL DEFAULT  UND memalign@LIBC (2)
+   146: 00000000     0 FUNC    GLOBAL DEFAULT  UND memcmp@LIBC (2)
+   147: 002a7108  1800 FUNC    GLOBAL DEFAULT   12 __divdc3
+   148: 00000000     0 FUNC    GLOBAL DEFAULT  UND cos@LIBC (3)
+   149: 00000000     0 FUNC    GLOBAL DEFAULT  UND sin@LIBC (3)
+   150: 00000000     0 FUNC    GLOBAL DEFAULT  UND access@LIBC (2)
+   151: 00000000     0 FUNC    GLOBAL DEFAULT  UND chmod@LIBC (2)
+   152: 00000000     0 FUNC    GLOBAL DEFAULT  UND fsync@LIBC (2)
+   153: 00000000     0 FUNC    GLOBAL DEFAULT  UND ftruncate@LIBC (2)
+   154: 00000000     0 FUNC    GLOBAL DEFAULT  UND isatty@LIBC (2)
+   155: 00000000     0 FUNC    GLOBAL DEFAULT  UND lseek@LIBC (2)
+   156: 00000000     0 FUNC    GLOBAL DEFAULT  UND lstat@LIBC (2)
+   157: 00000000     0 FUNC    GLOBAL DEFAULT  UND pipe@LIBC (2)
+   158: 00000000     0 FUNC    GLOBAL DEFAULT  UND rename@LIBC (2)
+   159: 00000000     0 FUNC    GLOBAL DEFAULT  UND stat@LIBC (2)
+   160: 00000000     0 FUNC    GLOBAL DEFAULT  UND unlink@LIBC (2)
+   161: 00000000     0 FUNC    GLOBAL DEFAULT  UND utime@LIBC (2)
+   162: 00189588     4 FUNC    GLOBAL DEFAULT   12 il2cpp_add_internal_call
+   163: 00189590     4 FUNC    GLOBAL DEFAULT   12 il2cpp_alloc
+   164: 00189598     4 FUNC    GLOBAL DEFAULT   12 il2cpp_array_class_get
+   165: 001895b4     4 FUNC    GLOBAL DEFAULT   12 il2cpp_array_element_size
+   166: 001895a0     4 FUNC    GLOBAL DEFAULT   12 il2cpp_array_get_byte_length
+   167: 0018959c     4 FUNC    GLOBAL DEFAULT   12 il2cpp_array_length
+   168: 001895a4     4 FUNC    GLOBAL DEFAULT   12 il2cpp_array_new
+   169: 001895ac     4 FUNC    GLOBAL DEFAULT   12 il2cpp_array_new_full
+   170: 001895a8     4 FUNC    GLOBAL DEFAULT   12 il2cpp_array_new_specific
+   171: 001895b8     4 FUNC    GLOBAL DEFAULT   12 il2cpp_assembly_get_image
+   172: 001895b0     4 FUNC    GLOBAL DEFAULT   12 il2cpp_bounded_array_class_get
+   173: 00189e30     4 FUNC    GLOBAL DEFAULT   12 il2cpp_capture_memory_snapshot
+   174: 0018963c     4 FUNC    GLOBAL DEFAULT   12 il2cpp_class_array_element_size
+   175: 001895bc     4 FUNC    GLOBAL DEFAULT   12 il2cpp_class_enum_basetype
+   176: 001895d8     8 FUNC    GLOBAL DEFAULT   12 il2cpp_class_from_il2cpp_type
+   177: 001895e0     4 FUNC    GLOBAL DEFAULT   12 il2cpp_class_from_name
+   178: 001895c0     4 FUNC    GLOBAL DEFAULT   12 il2cpp_class_from_system_type
+   179: 00189664     4 FUNC    GLOBAL DEFAULT   12 il2cpp_class_get_assemblyname
+   180: 00189674    36 FUNC    GLOBAL DEFAULT   12 il2cpp_class_get_bitmap
+   181: 00189670     4 FUNC    GLOBAL DEFAULT   12 il2cpp_class_get_bitmap_size
+   182: 00189618     4 FUNC    GLOBAL DEFAULT   12 il2cpp_class_get_declaring_type
+   183: 001895e4     4 FUNC    GLOBAL DEFAULT   12 il2cpp_class_get_element_class
+   184: 001895e8     4 FUNC    GLOBAL DEFAULT   12 il2cpp_class_get_events
+   185: 00189600     4 FUNC    GLOBAL DEFAULT   12 il2cpp_class_get_field_from_name
+   186: 001895ec     4 FUNC    GLOBAL DEFAULT   12 il2cpp_class_get_fields
+   187: 00189630     4 FUNC    GLOBAL DEFAULT   12 il2cpp_class_get_flags
+   188: 00189660     4 FUNC    GLOBAL DEFAULT   12 il2cpp_class_get_image
+   189: 001895f4     4 FUNC    GLOBAL DEFAULT   12 il2cpp_class_get_interfaces
+   190: 00189608     4 FUNC    GLOBAL DEFAULT   12 il2cpp_class_get_method_from_name
+   191: 00189604     4 FUNC    GLOBAL DEFAULT   12 il2cpp_class_get_methods
+   192: 0018960c     4 FUNC    GLOBAL DEFAULT   12 il2cpp_class_get_name
+   193: 00189610     4 FUNC    GLOBAL DEFAULT   12 il2cpp_class_get_namespace
+   194: 001895f0     4 FUNC    GLOBAL DEFAULT   12 il2cpp_class_get_nested_types
+   195: 00189614     4 FUNC    GLOBAL DEFAULT   12 il2cpp_class_get_parent
+   196: 001895f8     4 FUNC    GLOBAL DEFAULT   12 il2cpp_class_get_properties
+   197: 001895fc     4 FUNC    GLOBAL DEFAULT   12 il2cpp_class_get_property_from_name
+   198: 00189668     8 FUNC    GLOBAL DEFAULT   12 il2cpp_class_get_rank
+   199: 00189648     4 FUNC    GLOBAL DEFAULT   12 il2cpp_class_get_type
+   200: 0018964c     8 FUNC    GLOBAL DEFAULT   12 il2cpp_class_get_type_token
+   201: 00189654     4 FUNC    GLOBAL DEFAULT   12 il2cpp_class_has_attribute
+   202: 001895d4     4 FUNC    GLOBAL DEFAULT   12 il2cpp_class_has_parent
+   203: 00189658     4 FUNC    GLOBAL DEFAULT   12 il2cpp_class_has_references
+   204: 0018961c     4 FUNC    GLOBAL DEFAULT   12 il2cpp_class_instance_size
+   205: 00189634     4 FUNC    GLOBAL DEFAULT   12 il2cpp_class_is_abstract
+   206: 001895cc     4 FUNC    GLOBAL DEFAULT   12 il2cpp_class_is_assignable_from
+   207: 00189628     4 FUNC    GLOBAL DEFAULT   12 il2cpp_class_is_blittable
+   208: 0018965c     4 FUNC    GLOBAL DEFAULT   12 il2cpp_class_is_enum
+   209: 001895c4     4 FUNC    GLOBAL DEFAULT   12 il2cpp_class_is_generic
+   210: 001895c8     4 FUNC    GLOBAL DEFAULT   12 il2cpp_class_is_inflated
+   211: 00189638     4 FUNC    GLOBAL DEFAULT   12 il2cpp_class_is_interface
+   212: 001895d0     4 FUNC    GLOBAL DEFAULT   12 il2cpp_class_is_subclass_of
+   213: 00189620     4 FUNC    GLOBAL DEFAULT   12 il2cpp_class_num_fields
+   214: 0018962c     4 FUNC    GLOBAL DEFAULT   12 il2cpp_class_value_size
+   215: 00189cd8     4 FUNC    GLOBAL DEFAULT   12 il2cpp_current_thread_get_frame_at
+   216: 00189ce0    32 FUNC    GLOBAL DEFAULT   12 il2cpp_current_thread_get_stack_depth
+   217: 00189cc8    12 FUNC    GLOBAL DEFAULT   12 il2cpp_current_thread_get_top_frame
+   218: 00189cc0     4 FUNC    GLOBAL DEFAULT   12 il2cpp_current_thread_walk_frame_stack
+   219: 00189e74     4 FUNC    GLOBAL DEFAULT   12 il2cpp_custom_attrs_construct
+   220: 00189e78     4 FUNC    GLOBAL DEFAULT   12 il2cpp_custom_attrs_free
+   221: 00189e4c    16 FUNC    GLOBAL DEFAULT   12 il2cpp_custom_attrs_from_class
+   222: 00189e5c    16 FUNC    GLOBAL DEFAULT   12 il2cpp_custom_attrs_from_method
+   223: 00189e70     4 FUNC    GLOBAL DEFAULT   12 il2cpp_custom_attrs_get_attr
+   224: 00189e6c     4 FUNC    GLOBAL DEFAULT   12 il2cpp_custom_attrs_has_attr
+   225: 00189e40     4 FUNC    GLOBAL DEFAULT   12 il2cpp_debugger_set_agent_options
+   226: 00189a28     8 FUNC    GLOBAL DEFAULT   12 il2cpp_domain_assembly_open
+   227: 00189a30    40 FUNC    GLOBAL DEFAULT   12 il2cpp_domain_get_assemblies
+   228: 00189a64     4 FUNC    GLOBAL DEFAULT   12 il2cpp_exception_from_name_msg
+   229: 00189afc     4 FUNC    GLOBAL DEFAULT   12 il2cpp_field_get_flags
+   230: 00189af8     4 FUNC    GLOBAL DEFAULT   12 il2cpp_field_get_name
+   231: 00189b04     4 FUNC    GLOBAL DEFAULT   12 il2cpp_field_get_offset
+   232: 00189b00     4 FUNC    GLOBAL DEFAULT   12 il2cpp_field_get_parent
+   233: 00189b08     4 FUNC    GLOBAL DEFAULT   12 il2cpp_field_get_type
+   234: 00189b0c     4 FUNC    GLOBAL DEFAULT   12 il2cpp_field_get_value
+   235: 00189b10     4 FUNC    GLOBAL DEFAULT   12 il2cpp_field_get_value_object
+   236: 00189b14     4 FUNC    GLOBAL DEFAULT   12 il2cpp_field_has_attribute
+   237: 00189b18     4 FUNC    GLOBAL DEFAULT   12 il2cpp_field_set_value
+   238: 00189b1c     4 FUNC    GLOBAL DEFAULT   12 il2cpp_field_set_value_object
+   239: 00189b20     4 FUNC    GLOBAL DEFAULT   12 il2cpp_field_static_get_value
+   240: 00189b24     4 FUNC    GLOBAL DEFAULT   12 il2cpp_field_static_set_value
+   241: 00189a6c    68 FUNC    GLOBAL DEFAULT   12 il2cpp_format_exception
+   242: 00189ab0    68 FUNC    GLOBAL DEFAULT   12 il2cpp_format_stack_trace
+   243: 00189594     4 FUNC    GLOBAL DEFAULT   12 il2cpp_free
+   244: 00189e34     4 FUNC    GLOBAL DEFAULT   12 il2cpp_free_captured_memory_snapshot
+   245: 00189b28     4 FUNC    GLOBAL DEFAULT   12 il2cpp_gc_collect
+   246: 00189b2c     4 FUNC    GLOBAL DEFAULT   12 il2cpp_gc_collect_a_little
+   247: 00189b34     4 FUNC    GLOBAL DEFAULT   12 il2cpp_gc_disable
+   248: 00189b30     4 FUNC    GLOBAL DEFAULT   12 il2cpp_gc_enable
+   249: 00189b40     4 FUNC    GLOBAL DEFAULT   12 il2cpp_gc_get_heap_size
+   250: 00189b3c     4 FUNC    GLOBAL DEFAULT   12 il2cpp_gc_get_used_size
+   251: 00189b38     4 FUNC    GLOBAL DEFAULT   12 il2cpp_gc_is_disabled
+   252: 00189b58     4 FUNC    GLOBAL DEFAULT   12 il2cpp_gchandle_free
+   253: 00189b4c     4 FUNC    GLOBAL DEFAULT   12 il2cpp_gchandle_get_target
+   254: 00189b44     4 FUNC    GLOBAL DEFAULT   12 il2cpp_gchandle_new
+   255: 00189b48     4 FUNC    GLOBAL DEFAULT   12 il2cpp_gchandle_new_weakref
+   256: 00189584     4 FUNC    GLOBAL DEFAULT   12 il2cpp_get_corlib
+   257: 00189a68     4 FUNC    GLOBAL DEFAULT   12 il2cpp_get_exception_argument_null
+   258: 00189e18     4 FUNC    GLOBAL DEFAULT   12 il2cpp_image_get_assembly
+   259: 00189e2c     4 FUNC    GLOBAL DEFAULT   12 il2cpp_image_get_class
+   260: 00189e28     4 FUNC    GLOBAL DEFAULT   12 il2cpp_image_get_class_count
+   261: 00189e24     4 FUNC    GLOBAL DEFAULT   12 il2cpp_image_get_entry_point
+   262: 00189e20     4 FUNC    GLOBAL DEFAULT   12 il2cpp_image_get_filename
+   263: 00189e1c     4 FUNC    GLOBAL DEFAULT   12 il2cpp_image_get_name
+   264: 001894b4    44 FUNC    GLOBAL DEFAULT   12 il2cpp_init
+   265: 001894e0   104 FUNC    GLOBAL DEFAULT   12 il2cpp_init_utf16
+   266: 00189e44     4 FUNC    GLOBAL DEFAULT   12 il2cpp_is_debugger_attached
+   267: 00189cbc     4 FUNC    GLOBAL DEFAULT   12 il2cpp_is_vm_thread
+   268: 00189b90     4 FUNC    GLOBAL DEFAULT   12 il2cpp_method_get_class
+   269: 00189b98     4 FUNC    GLOBAL DEFAULT   12 il2cpp_method_get_declaring_type
+   270: 00189b9c    48 FUNC    GLOBAL DEFAULT   12 il2cpp_method_get_flags
+   271: 00189b70     4 FUNC    GLOBAL DEFAULT   12 il2cpp_method_get_from_reflection
+   272: 00189b78     4 FUNC    GLOBAL DEFAULT   12 il2cpp_method_get_name
+   273: 00189b74     4 FUNC    GLOBAL DEFAULT   12 il2cpp_method_get_object
+   274: 00189b8c     4 FUNC    GLOBAL DEFAULT   12 il2cpp_method_get_param
+   275: 00189b88     4 FUNC    GLOBAL DEFAULT   12 il2cpp_method_get_param_count
+   276: 00189bd0     4 FUNC    GLOBAL DEFAULT   12 il2cpp_method_get_param_name
+   277: 00189b6c     4 FUNC    GLOBAL DEFAULT   12 il2cpp_method_get_return_type
+   278: 00189bcc     4 FUNC    GLOBAL DEFAULT   12 il2cpp_method_get_token
+   279: 00189b94     4 FUNC    GLOBAL DEFAULT   12 il2cpp_method_has_attribute
+   280: 00189b7c     4 FUNC    GLOBAL DEFAULT   12 il2cpp_method_is_generic
+   281: 00189b80     4 FUNC    GLOBAL DEFAULT   12 il2cpp_method_is_inflated
+   282: 00189b84     4 FUNC    GLOBAL DEFAULT   12 il2cpp_method_is_instance
+   283: 00189c44     4 FUNC    GLOBAL DEFAULT   12 il2cpp_monitor_pulse
+   284: 00189c48     4 FUNC    GLOBAL DEFAULT   12 il2cpp_monitor_pulse_all
+   285: 00189c3c     4 FUNC    GLOBAL DEFAULT   12 il2cpp_monitor_try_enter
+   286: 00189c50     4 FUNC    GLOBAL DEFAULT   12 il2cpp_monitor_try_wait
+   287: 00189c4c     4 FUNC    GLOBAL DEFAULT   12 il2cpp_monitor_wait
+   288: 00189c04     4 FUNC    GLOBAL DEFAULT   12 il2cpp_object_get_class
+   289: 00189c08     4 FUNC    GLOBAL DEFAULT   12 il2cpp_object_get_size
+   290: 00189c0c     4 FUNC    GLOBAL DEFAULT   12 il2cpp_object_get_virtual_method
+   291: 00189c10    32 FUNC    GLOBAL DEFAULT   12 il2cpp_object_new
+   292: 00189bd4     4 FUNC    GLOBAL DEFAULT   12 il2cpp_profiler_install
+   293: 00189be0     4 FUNC    GLOBAL DEFAULT   12 il2cpp_profiler_install_allocation
+   294: 00189bdc     4 FUNC    GLOBAL DEFAULT   12 il2cpp_profiler_install_enter_leave
+   295: 00189be8     4 FUNC    GLOBAL DEFAULT   12 il2cpp_profiler_install_fileio
+   296: 00189be4     4 FUNC    GLOBAL DEFAULT   12 il2cpp_profiler_install_gc
+   297: 00189bec     4 FUNC    GLOBAL DEFAULT   12 il2cpp_profiler_install_thread
+   298: 00189bd8     4 FUNC    GLOBAL DEFAULT   12 il2cpp_profiler_set_events
+   299: 00189c00     4 FUNC    GLOBAL DEFAULT   12 il2cpp_property_get_flags
+   300: 00189bf4     4 FUNC    GLOBAL DEFAULT   12 il2cpp_property_get_get_method
+   301: 00189bf0     4 FUNC    GLOBAL DEFAULT   12 il2cpp_property_get_name
+   302: 00189bfc     4 FUNC    GLOBAL DEFAULT   12 il2cpp_property_get_parent
+   303: 00189bf8     4 FUNC    GLOBAL DEFAULT   12 il2cpp_property_get_set_method
+   304: 00189a58    12 FUNC    GLOBAL DEFAULT   12 il2cpp_raise_exception
+   305: 00189e3c     4 FUNC    GLOBAL DEFAULT   12 il2cpp_register_log_callback
+   306: 0018958c     4 FUNC    GLOBAL DEFAULT   12 il2cpp_resolve_icall
+   307: 00189c7c     4 FUNC    GLOBAL DEFAULT   12 il2cpp_runtime_class_init
+   308: 00189c54    20 FUNC    GLOBAL DEFAULT   12 il2cpp_runtime_invoke_convert_args
+   309: 00189c80     4 FUNC    GLOBAL DEFAULT   12 il2cpp_runtime_object_init
+   310: 00189c84     4 FUNC    GLOBAL DEFAULT   12 il2cpp_runtime_object_init_exception
+   311: 00189c88     4 FUNC    GLOBAL DEFAULT   12 il2cpp_runtime_unhandled_exception_policy_set
+   312: 00189558    16 FUNC    GLOBAL DEFAULT   12 il2cpp_set_commandline_arguments
+   313: 00189568    16 FUNC    GLOBAL DEFAULT   12 il2cpp_set_commandline_arguments_utf16
+   314: 0018957c     4 FUNC    GLOBAL DEFAULT   12 il2cpp_set_config
+   315: 0018954c     4 FUNC    GLOBAL DEFAULT   12 il2cpp_set_config_dir
+   316: 00189578     4 FUNC    GLOBAL DEFAULT   12 il2cpp_set_config_utf16
+   317: 00189550     4 FUNC    GLOBAL DEFAULT   12 il2cpp_set_data_dir
+   318: 00189e38     4 FUNC    GLOBAL DEFAULT   12 il2cpp_set_find_plugin_callback
+   319: 00189580     4 FUNC    GLOBAL DEFAULT   12 il2cpp_set_memory_callbacks
+   320: 00189554     4 FUNC    GLOBAL DEFAULT   12 il2cpp_set_temp_dir
+   321: 00189548     4 FUNC    GLOBAL DEFAULT   12 il2cpp_shutdown
+   322: 00189698   680 FUNC    GLOBAL DEFAULT   12 il2cpp_stats_dump_to_file
+   323: 00189940   228 FUNC    GLOBAL DEFAULT   12 il2cpp_stats_get_value
+   324: 00189c90     4 FUNC    GLOBAL DEFAULT   12 il2cpp_string_chars
+   325: 00189ca4     4 FUNC    GLOBAL DEFAULT   12 il2cpp_string_intern
+   326: 00189ca8     4 FUNC    GLOBAL DEFAULT   12 il2cpp_string_is_interned
+   327: 00189c8c     4 FUNC    GLOBAL DEFAULT   12 il2cpp_string_length
+   328: 00189c94     4 FUNC    GLOBAL DEFAULT   12 il2cpp_string_new
+   329: 00189ca0     4 FUNC    GLOBAL DEFAULT   12 il2cpp_string_new_len
+   330: 00189c9c     4 FUNC    GLOBAL DEFAULT   12 il2cpp_string_new_utf16
+   331: 00189c98     4 FUNC    GLOBAL DEFAULT   12 il2cpp_string_new_wrapper
+   332: 00189cb0     4 FUNC    GLOBAL DEFAULT   12 il2cpp_thread_attach
+   333: 00189cac     4 FUNC    GLOBAL DEFAULT   12 il2cpp_thread_current
+   334: 00189cb4     4 FUNC    GLOBAL DEFAULT   12 il2cpp_thread_detach
+   335: 00189cb8     4 FUNC    GLOBAL DEFAULT   12 il2cpp_thread_get_all_attached_threads
+   336: 00189cdc     4 FUNC    GLOBAL DEFAULT   12 il2cpp_thread_get_frame_at
+   337: 00189d00     4 FUNC    GLOBAL DEFAULT   12 il2cpp_thread_get_stack_depth
+   338: 00189cd4     4 FUNC    GLOBAL DEFAULT   12 il2cpp_thread_get_top_frame
+   339: 00189cc4     4 FUNC    GLOBAL DEFAULT   12 il2cpp_thread_walk_frame_stack
+   340: 00189e14     4 FUNC    GLOBAL DEFAULT   12 il2cpp_type_equals
+   341: 00189d88   120 FUNC    GLOBAL DEFAULT   12 il2cpp_type_get_assembly_qualified_name
+   342: 00189e0c     8 FUNC    GLOBAL DEFAULT   12 il2cpp_type_get_attrs
+   343: 00189d0c     4 FUNC    GLOBAL DEFAULT   12 il2cpp_type_get_class_or_element_class
+   344: 00189d10   120 FUNC    GLOBAL DEFAULT   12 il2cpp_type_get_name
+   345: 00189d04     4 FUNC    GLOBAL DEFAULT   12 il2cpp_type_get_object
+   346: 00189d08     4 FUNC    GLOBAL DEFAULT   12 il2cpp_type_get_type
+   347: 00189e00    12 FUNC    GLOBAL DEFAULT   12 il2cpp_type_is_byref
+   348: 00189af4     4 FUNC    GLOBAL DEFAULT   12 il2cpp_unhandled_exception
+   349: 00189e48     4 FUNC    GLOBAL DEFAULT   12 il2cpp_unity_install_unitytls_interface
+   350: 00189b5c     4 FUNC    GLOBAL DEFAULT   12 il2cpp_unity_liveness_calculation_begin
+   351: 00189b60     4 FUNC    GLOBAL DEFAULT   12 il2cpp_unity_liveness_calculation_end
+   352: 00189b64     4 FUNC    GLOBAL DEFAULT   12 il2cpp_unity_liveness_calculation_from_root
+   353: 00189b68     4 FUNC    GLOBAL DEFAULT   12 il2cpp_unity_liveness_calculation_from_statics
+   354: 00189c34     4 FUNC    GLOBAL DEFAULT   12 il2cpp_value_box
+   355: 00000000     0 FUNC    GLOBAL DEFAULT  UND setlocale@LIBC (2)
+   356: 00000000     0 FUNC    GLOBAL DEFAULT  UND strncpy@LIBC (2)
+   357: 0018b8bc   280 FUNC    WEAK   DEFAULT   12 _ZNSt6vectorIiSaIiEE13_M_insert_auxEN9__gnu_cxx17__normal_iteratorIPiS1_EERKi
+   358: 00000000     0 FUNC    GLOBAL DEFAULT  UND __aeabi_memset
+   359: 00000000     0 FUNC    GLOBAL DEFAULT  UND dlopen@LIBC (4)
+   360: 00000000     0 FUNC    GLOBAL DEFAULT  UND dlsym@LIBC (4)
+   361: 00000000     0 FUNC    GLOBAL DEFAULT  UND getpid@LIBC (2)
+   362: 00000000     0 FUNC    GLOBAL DEFAULT  UND strdup@LIBC (2)
+   363: 0018e060   164 FUNC    WEAK   DEFAULT   12 _ZNSs12_S_constructIN9__gnu_cxx17__normal_iteratorIPKcSsEEEEPcT_S6_RKSaIcESt20forward_iterator_tag
+   364: 0018ede4   368 FUNC    WEAK   DEFAULT   12 _ZNSt6vectorISsSaISsEEaSERKS1_
+   365: 0018ea54   252 FUNC    WEAK   DEFAULT   12 _ZNSt6vectorIiSaIiEEaSERKS1_
+   366: 00000000     0 FUNC    GLOBAL DEFAULT  UND atoi@LIBC (2)
+   367: 00000000     0 FUNC    GLOBAL DEFAULT  UND strchr@LIBC (2)
+   368: 00000000     0 FUNC    GLOBAL DEFAULT  UND strtol@LIBC (2)
+   369: 01002258    16 OBJECT  WEAK   DEFAULT   24 _ZNSbItSt11char_traitsItESaItEE4_Rep20_S_empty_rep_storageE
+   370: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_create@LIBC (2)
+   371: 00197cec   152 FUNC    WEAK   DEFAULT   12 _ZNSbItSt11char_traitsItESaItEE4_Rep8_M_cloneERKS1_j
+   372: 00197d84   152 FUNC    WEAK   DEFAULT   12 _ZNSbItSt11char_traitsItESaItEE4_Rep9_S_createEjjRKS1_
+   373: 00197af4   300 FUNC    WEAK   DEFAULT   12 _ZNSbItSt11char_traitsItESaItEE6appendEPKtj
+   374: 00197e1c   288 FUNC    WEAK   DEFAULT   12 _ZNSbItSt11char_traitsItESaItEE6assignERKS2_
+   375: 00197c20   204 FUNC    WEAK   DEFAULT   12 _ZNSbItSt11char_traitsItESaItEE7reserveEj
+   376: 00000000     0 FUNC    GLOBAL DEFAULT  UND __aeabi_memmove
+   377: 0019915c   156 FUNC    WEAK   DEFAULT   12 _ZNSs12_S_constructIN9__gnu_cxx17__normal_iteratorIPcSt6vectorIcSaIcEEEEEES2_T_S7_RKS4_St20forward_iterator_tag
+   378: 002a6db4   116 FUNC    GLOBAL DEFAULT   12 __aeabi_ul2d
+   379: 002a6fec   140 FUNC    GLOBAL DEFAULT   12 __aeabi_ul2f
+   380: 0019b3c8    72 FUNC    WEAK   DEFAULT   12 _ZNSt8_Rb_treeISsSsSt9_IdentityISsESt4lessISsESaISsEE8_M_eraseEPSt13_Rb_tree_nodeISsE
+   381: 002a68ac     0 FUNC    GLOBAL DEFAULT   12 __aeabi_uidiv
+   382: 00000000     0 FUNC    GLOBAL DEFAULT  UND memchr@LIBC (2)
+   383: 00000000     0 FUNC    GLOBAL DEFAULT  UND strerror@LIBC (2)
+   384: 00000000     0 FUNC    GLOBAL DEFAULT  UND vsnprintf@LIBC (2)
+   385: 0019de90    88 FUNC    WEAK   DEFAULT   12 _ZNSbItSt11char_traitsItESaItEE12_M_leak_hardEv
+   386: 0019dee8   464 FUNC    WEAK   DEFAULT   12 _ZNSbItSt11char_traitsItESaItEE9_M_mutateEjjj
+   387: 00000000     0 FUNC    GLOBAL DEFAULT  UND abort@LIBC (2)
+   388: 00000000     0 FUNC    GLOBAL DEFAULT  UND snprintf@LIBC (2)
+   389: 00000000     0 FUNC    GLOBAL DEFAULT  UND strrchr@LIBC (2)
+   390: 00000000     0 FUNC    GLOBAL DEFAULT  UND tolower@LIBC (2)
+   391: 00000000     0 FUNC    GLOBAL DEFAULT  UND dup@LIBC (2)
+   392: 00000000     0 FUNC    GLOBAL DEFAULT  UND mmap@LIBC (2)
+   393: 00000000     0 FUNC    GLOBAL DEFAULT  UND msync@LIBC (2)
+   394: 00000000     0 FUNC    GLOBAL DEFAULT  UND munmap@LIBC (2)
+   395: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_cond_broadcast@LIBC (2)
+   396: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_cond_destroy@LIBC (2)
+   397: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_cond_init@LIBC (2)
+   398: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_cond_signal@LIBC (2)
+   399: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_cond_timedwait_relative_np@LIBC (2)
+   400: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_cond_wait@LIBC (2)
+   401: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_mutex_destroy@LIBC (2)
+   402: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_mutex_init@LIBC (2)
+   403: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_mutex_lock@LIBC (2)
+   404: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_mutex_unlock@LIBC (2)
+   405: 001aff4c   132 FUNC    WEAK   DEFAULT   12 _ZNKSbItSt11char_traitsItESaItEE7compareEPKt
+   406: 001affd0   244 FUNC    WEAK   DEFAULT   12 _ZNKSbItSt11char_traitsItESaItEE7compareEjjPKtj
+   407: 001b01ec   228 FUNC    WEAK   DEFAULT   12 _ZNSbItSt11char_traitsItESaItEE12_S_constructIPKtEEPtT_S7_RKS1_St20forward_iterator_tag
+   408: 001b0148   164 FUNC    WEAK   DEFAULT   12 _ZNSbItSt11char_traitsItESaItEEC2ERKS2_
+   409: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_attr_destroy@LIBC (2)
+   410: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_attr_init@LIBC (2)
+   411: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_detach@LIBC (2)
+   412: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_getspecific@LIBC (2)
+   413: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_key_create@LIBC (2)
+   414: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_key_delete@LIBC (2)
+   415: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_self@LIBC (2)
+   416: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_setspecific@LIBC (2)
+   417: 00000000     0 FUNC    GLOBAL DEFAULT  UND sched_yield@LIBC (2)
+   418: 00000000     0 FUNC    GLOBAL DEFAULT  UND div@LIBC (2)
+   419: 00000000     0 FUNC    GLOBAL DEFAULT  UND getenv@LIBC (2)
+   420: 00000000     0 FUNC    GLOBAL DEFAULT  UND select@LIBC (2)
+   421: 00000000     0 FUNC    GLOBAL DEFAULT  UND sigaction@LIBC (2)
+   422: 001b1658   124 FUNC    WEAK   DEFAULT   12 _ZNSt8_Rb_treeIPvS0_St9_IdentityIS0_ESt4lessIS0_ESaIS0_EE10_M_insert_EPSt18_Rb_tree_node_baseS8_RKS0_
+   423: 001b1574    88 FUNC    WEAK   DEFAULT   12 _ZNSt8_Rb_treeIPvS0_St9_IdentityIS0_ESt4lessIS0_ESaIS0_EE16_M_insert_uniqueERKS0_
+   424: 001b15cc   140 FUNC    WEAK   DEFAULT   12 _ZNSt8_Rb_treeIPvS0_St9_IdentityIS0_ESt4lessIS0_ESaIS0_EE24_M_get_insert_unique_posERKS0_
+   425: 001b16d4   120 FUNC    WEAK   DEFAULT   12 _ZNSt8_Rb_treeIPvS0_St9_IdentityIS0_ESt4lessIS0_ESaIS0_EE4findERKS0_
+   426: 001b1534    64 FUNC    WEAK   DEFAULT   12 _ZNSt8_Rb_treeIPvS0_St9_IdentityIS0_ESt4lessIS0_ESaIS0_EE8_M_eraseEPSt13_Rb_tree_nodeIS0_E
+   427: 00000000     0 FUNC    GLOBAL DEFAULT  UND dlclose@LIBC (4)
+   428: 00000000     0 FUNC    GLOBAL DEFAULT  UND difftime@LIBC (2)
+   429: 00000000     0 FUNC    GLOBAL DEFAULT  UND gmtime@LIBC (2)
+   430: 00000000     0 FUNC    GLOBAL DEFAULT  UND localtime@LIBC (2)
+   431: 00000000     0 FUNC    GLOBAL DEFAULT  UND mktime@LIBC (2)
+   432: 00000000     0 FUNC    GLOBAL DEFAULT  UND strftime@LIBC (2)
+   433: 00000000     0 FUNC    GLOBAL DEFAULT  UND time@LIBC (2)
+   434: 001b2dd0   296 FUNC    WEAK   DEFAULT   12 _ZNSt6vectorIjSaIjEE13_M_insert_auxEN9__gnu_cxx17__normal_iteratorIPjS1_EERKj
+   435: 001b3840   144 FUNC    WEAK   DEFAULT   12 _ZNSt8_Rb_treeISsSsSt9_IdentityISsESt4lessISsESaISsEE10_M_insert_EPSt18_Rb_tree_node_baseS7_RKSs
+   436: 001b3708    88 FUNC    WEAK   DEFAULT   12 _ZNSt8_Rb_treeISsSsSt9_IdentityISsESt4lessISsESaISsEE16_M_insert_uniqueERKSs
+   437: 001b3760   224 FUNC    WEAK   DEFAULT   12 _ZNSt8_Rb_treeISsSsSt9_IdentityISsESt4lessISsESaISsEE24_M_get_insert_unique_posERKSs
+   438: 001b392c   252 FUNC    WEAK   DEFAULT   12 _ZNSt8_Rb_treeISsSsSt9_IdentityISsESt4lessISsESaISsEE7_M_copyEPKSt13_Rb_tree_nodeISsEPS7_
+   439: 00000000     0 FUNC    GLOBAL DEFAULT  UND chdir@LIBC (2)
+   440: 00000000     0 FUNC    GLOBAL DEFAULT  UND closedir@LIBC (2)
+   441: 00000000     0 FUNC    GLOBAL DEFAULT  UND getcwd@LIBC (2)
+   442: 00000000     0 FUNC    GLOBAL DEFAULT  UND mkdir@LIBC (2)
+   443: 00000000     0 FUNC    GLOBAL DEFAULT  UND opendir@LIBC (2)
+   444: 00000000     0 FUNC    GLOBAL DEFAULT  UND readdir@LIBC (2)
+   445: 00000000     0 FUNC    GLOBAL DEFAULT  UND rmdir@LIBC (2)
+   446: 00000000     0 FUNC    GLOBAL DEFAULT  UND towlower@LIBC (2)
+   447: 001b6f88   176 FUNC    GLOBAL DEFAULT   12 CloseZStream
+   448: 001b6e64   272 FUNC    GLOBAL DEFAULT   12 CreateZStream
+   449: 001b7038    64 FUNC    GLOBAL DEFAULT   12 Flush
+   450: 001b7078   196 FUNC    GLOBAL DEFAULT   12 ReadZStream
+   451: 001b713c   176 FUNC    GLOBAL DEFAULT   12 WriteZStream
+   452: 00000000     0 FUNC    GLOBAL DEFAULT  UND strlcpy@LIBC (2)
+   453: 00000000     0 FUNC    GLOBAL DEFAULT  UND __system_property_get@LIBC (2)
+   454: 001ba268    20 FUNC    GLOBAL DEFAULT   12 DllCanUnloadNow
+   455: 001ba038   560 FUNC    GLOBAL DEFAULT   12 DllGetActivationFactory
+   456: 00000000     0 FUNC    GLOBAL DEFAULT  UND isspace@LIBC (2)
+   457: 00281285    24 FUNC    GLOBAL DEFAULT   12 __cxa_pure_virtual
+   458: 00000000     0 OBJECT  GLOBAL DEFAULT  UND environ@LIBC (2)
+   459: 00000000     0 FUNC    GLOBAL DEFAULT  UND exit@LIBC (2)
+   460: 00000000     0 FUNC    GLOBAL DEFAULT  UND setenv@LIBC (2)
+   461: 00000000     0 FUNC    GLOBAL DEFAULT  UND sysconf@LIBC (2)
+   462: 00000000     0 FUNC    GLOBAL DEFAULT  UND uname@LIBC (2)
+   463: 00000000     0 FUNC    GLOBAL DEFAULT  UND unsetenv@LIBC (2)
+   464: 00000000     0 FUNC    GLOBAL DEFAULT  UND clock_getres@LIBC (2)
+   465: 00000000     0 FUNC    GLOBAL DEFAULT  UND clock_gettime@LIBC (2)
+   466: 00000000     0 FUNC    GLOBAL DEFAULT  UND gettimeofday@LIBC (2)
+   467: 00000000     0 FUNC    GLOBAL DEFAULT  UND acos@LIBC (3)
+   468: 00000000     0 FUNC    GLOBAL DEFAULT  UND asin@LIBC (3)
+   469: 00000000     0 FUNC    GLOBAL DEFAULT  UND atan@LIBC (3)
+   470: 00000000     0 FUNC    GLOBAL DEFAULT  UND atan2@LIBC (3)
+   471: 00000000     0 FUNC    GLOBAL DEFAULT  UND ceil@LIBC (3)
+   472: 00000000     0 FUNC    GLOBAL DEFAULT  UND cosh@LIBC (3)
+   473: 00000000     0 FUNC    GLOBAL DEFAULT  UND exp@LIBC (3)
+   474: 00000000     0 FUNC    GLOBAL DEFAULT  UND log@LIBC (3)
+   475: 00000000     0 FUNC    GLOBAL DEFAULT  UND log10@LIBC (3)
+   476: 00000000     0 FUNC    GLOBAL DEFAULT  UND sinh@LIBC (3)
+   477: 00000000     0 FUNC    GLOBAL DEFAULT  UND tan@LIBC (3)
+   478: 00000000     0 FUNC    GLOBAL DEFAULT  UND tanh@LIBC (3)
+   479: 00000000     0 FUNC    GLOBAL DEFAULT  UND __aeabi_memset4
+   480: 00000000     0 NOTYPE  WEAK   DEFAULT  UND __end__
+   481: 00000000     0 FUNC    GLOBAL DEFAULT  UND __pthread_cleanup_pop@LIBC (2)
+   482: 00000000     0 FUNC    GLOBAL DEFAULT  UND __pthread_cleanup_push@LIBC (2)
+   483: 01096f24     0 NOTYPE  GLOBAL DEFAULT  ABS _end
+   484: 00000000     0 FUNC    GLOBAL DEFAULT  UND atol@LIBC (2)
+   485: 00000000     0 FUNC    GLOBAL DEFAULT  UND bsd_signal
+   486: 00000000     0 FUNC    GLOBAL DEFAULT  UND clock@LIBC (2)
+   487: 00000000     0 FUNC    GLOBAL DEFAULT  UND fread@LIBC (2)
+   488: 00000000     0 FUNC    GLOBAL DEFAULT  UND mprotect@LIBC (2)
+   489: 00000000     0 FUNC    GLOBAL DEFAULT  UND nanosleep@LIBC (2)
+   490: 00000000     0 FUNC    GLOBAL DEFAULT  UND pclose@LIBC (2)
+   491: 00000000     0 FUNC    GLOBAL DEFAULT  UND popen@LIBC (2)
+   492: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_attr_getdetachstate@LIBC (2)
+   493: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_attr_getstack@LIBC (2)
+   494: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_getattr_np@LIBC (2)
+   495: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_join@LIBC (2)
+   496: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_kill@LIBC (2)
+   497: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_sigmask@LIBC (2)
+   498: 00000000     0 FUNC    GLOBAL DEFAULT  UND readlink@LIBC (2)
+   499: 00000000     0 FUNC    GLOBAL DEFAULT  UND sem_destroy@LIBC (2)
+   500: 00000000     0 FUNC    GLOBAL DEFAULT  UND sem_getvalue@LIBC (2)
+   501: 00000000     0 FUNC    GLOBAL DEFAULT  UND sem_init@LIBC (2)
+   502: 00000000     0 FUNC    GLOBAL DEFAULT  UND sem_post@LIBC (2)
+   503: 00000000     0 FUNC    GLOBAL DEFAULT  UND sem_wait@LIBC (2)
+   504: 00000000     0 FUNC    GLOBAL DEFAULT  UND setjmp@LIBC (2)
+   505: 00000000     0 FUNC    GLOBAL DEFAULT  UND siglongjmp@LIBC (2)
+   506: 00000000     0 FUNC    GLOBAL DEFAULT  UND sigsetjmp@LIBC (2)
+   507: 00000000     0 FUNC    GLOBAL DEFAULT  UND sigsuspend@LIBC (2)
+   508: 00000000     0 FUNC    GLOBAL DEFAULT  UND strtoul@LIBC (2)
+   509: 00000000     0 FUNC    GLOBAL DEFAULT  UND usleep@LIBC (2)
+   510: 002a8a30    36 FUNC    GLOBAL DEFAULT   12 _Unwind_Backtrace
+   511: 002a7f74    92 FUNC    GLOBAL DEFAULT   12 _Unwind_VRS_Get
+   512: 00000000     0 FUNC    GLOBAL DEFAULT  UND dladdr@LIBC (4)
+   513: 01096f24     0 NOTYPE  GLOBAL DEFAULT  ABS end
+   514: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_once@LIBC (2)
+   515: 00000000     0 FUNC    GLOBAL DEFAULT  UND strstr@LIBC (2)
+   516: 00000000     0 FUNC    GLOBAL DEFAULT  UND realloc@LIBC (2)
+   517: 001cf0e4   128 FUNC    WEAK   DEFAULT   12 _ZNSt8_Rb_treeIPvSt4pairIKS0_xESt10_Select1stIS3_ESt4lessIS0_ESaIS3_EE10_M_insert_EPSt18_Rb_tree_node_baseSB_RKS3_
+   518: 001cef8c    80 FUNC    WEAK   DEFAULT   12 _ZNSt8_Rb_treeIPvSt4pairIKS0_xESt10_Select1stIS3_ESt4lessIS0_ESaIS3_EE17_M_insert_unique_ESt23_Rb_tree_const_iteratorIS3_ERKS3_
+   519: 001cf164   140 FUNC    WEAK   DEFAULT   12 _ZNSt8_Rb_treeIPvSt4pairIKS0_xESt10_Select1stIS3_ESt4lessIS0_ESaIS3_EE24_M_get_insert_unique_posERS2_
+   520: 001cefdc   264 FUNC    WEAK   DEFAULT   12 _ZNSt8_Rb_treeIPvSt4pairIKS0_xESt10_Select1stIS3_ESt4lessIS0_ESaIS3_EE29_M_get_insert_hint_unique_posESt23_Rb_tree_const_iteratorIS3_ERS2_
+   521: 001cece8    64 FUNC    WEAK   DEFAULT   12 _ZNSt8_Rb_treeIPvSt4pairIKS0_xESt10_Select1stIS3_ESt4lessIS0_ESaIS3_EE8_M_eraseEPSt13_Rb_tree_nodeIS3_E
+   522: 00000000     0 FUNC    GLOBAL DEFAULT  UND isalpha@LIBC (2)
+   523: 001d14a0     8 FUNC    GLOBAL DEFAULT   12 UnityAdsEngineGetDebugMode
+   524: 001d14bc     8 FUNC    GLOBAL DEFAULT   12 UnityAdsEngineGetPlacementState
+   525: 001d14c4     8 FUNC    GLOBAL DEFAULT   12 UnityAdsEngineGetVersion
+   526: 001d1498     4 FUNC    GLOBAL DEFAULT   12 UnityAdsEngineInitialize
+   527: 001d14cc     8 FUNC    GLOBAL DEFAULT   12 UnityAdsEngineIsInitialized
+   528: 001d14b4     8 FUNC    GLOBAL DEFAULT   12 UnityAdsEngineIsReady
+   529: 001d14ac     8 FUNC    GLOBAL DEFAULT   12 UnityAdsEngineIsSupported
+   530: 001d14a8     4 FUNC    GLOBAL DEFAULT   12 UnityAdsEngineSetDebugMode
+   531: 001d14dc     4 FUNC    GLOBAL DEFAULT   12 UnityAdsEngineSetDidErrorCallback
+   532: 001d14e4     4 FUNC    GLOBAL DEFAULT   12 UnityAdsEngineSetDidFinishCallback
+   533: 001d14e0     4 FUNC    GLOBAL DEFAULT   12 UnityAdsEngineSetDidStartCallback
+   534: 001d14d4     4 FUNC    GLOBAL DEFAULT   12 UnityAdsEngineSetMetaData
+   535: 001d14d8     4 FUNC    GLOBAL DEFAULT   12 UnityAdsEngineSetReadyCallback
+   536: 001d149c     4 FUNC    GLOBAL DEFAULT   12 UnityAdsEngineShow
+   537: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_cond_timedwait@LIBC (2)
+   538: 001d1fe8   144 FUNC    WEAK   DEFAULT   12 _ZNSt8_Rb_treeISsSt4pairIKSsPFvvEESt10_Select1stIS4_ESt4lessISsESaIS4_EE10_M_insert_EPSt18_Rb_tree_node_baseSC_RKS4_
+   539: 001d1d10   124 FUNC    WEAK   DEFAULT   12 _ZNSt8_Rb_treeISsSt4pairIKSsPFvvEESt10_Select1stIS4_ESt4lessISsESaIS4_EE14_M_lower_boundEPSt13_Rb_tree_nodeIS4_ESD_RS1_
+   540: 001d1d8c    80 FUNC    WEAK   DEFAULT   12 _ZNSt8_Rb_treeISsSt4pairIKSsPFvvEESt10_Select1stIS4_ESt4lessISsESaIS4_EE17_M_insert_unique_ESt23_Rb_tree_const_iteratorIS4_ERKS4_
+   541: 001d2078   224 FUNC    WEAK   DEFAULT   12 _ZNSt8_Rb_treeISsSt4pairIKSsPFvvEESt10_Select1stIS4_ESt4lessISsESaIS4_EE24_M_get_insert_unique_posERS1_
+   542: 001d1ddc   524 FUNC    WEAK   DEFAULT   12 _ZNSt8_Rb_treeISsSt4pairIKSsPFvvEESt10_Select1stIS4_ESt4lessISsESaIS4_EE29_M_get_insert_hint_unique_posESt23_Rb_tree_const_iteratorIS4_ERS1_
+   543: 001d21bc   100 FUNC    WEAK   DEFAULT   12 _ZNSt8_Rb_treeISsSt4pairIKSsPFvvEESt10_Select1stIS4_ESt4lessISsESaIS4_EE4findERS1_
+   544: 001d1cc8    72 FUNC    WEAK   DEFAULT   12 _ZNSt8_Rb_treeISsSt4pairIKSsPFvvEESt10_Select1stIS4_ESt4lessISsESaIS4_EE8_M_eraseEPSt13_Rb_tree_nodeIS4_E
+   545: 002a9a30     0 NOTYPE  GLOBAL DEFAULT   13 __start_il2cpp
+   546: 00cb22d4     0 NOTYPE  GLOBAL DEFAULT   13 __stop_il2cpp
+   547: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_mutexattr_destroy@LIBC (2)
+   548: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_mutexattr_init@LIBC (2)
+   549: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_mutexattr_settype@LIBC (2)
+   550: 001d2ecc   124 FUNC    WEAK   DEFAULT   12 _ZNSt8_Rb_treeIPFvvES1_St9_IdentityIS1_ESt4lessIS1_ESaIS1_EE10_M_insert_EPSt18_Rb_tree_node_baseS9_RKS1_
+   551: 001d2de8    88 FUNC    WEAK   DEFAULT   12 _ZNSt8_Rb_treeIPFvvES1_St9_IdentityIS1_ESt4lessIS1_ESaIS1_EE16_M_insert_uniqueERKS1_
+   552: 001d2e40   140 FUNC    WEAK   DEFAULT   12 _ZNSt8_Rb_treeIPFvvES1_St9_IdentityIS1_ESt4lessIS1_ESaIS1_EE24_M_get_insert_unique_posERKS1_
+   553: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_rwlock_destroy@LIBC (2)
+   554: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_rwlock_init@LIBC (2)
+   555: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_rwlock_rdlock@LIBC (2)
+   556: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_rwlock_unlock@LIBC (2)
+   557: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_rwlock_wrlock@LIBC (2)
+   558: 001d4344   100 FUNC    WEAK   DEFAULT   12 _ZNSbItSt11char_traitsItESaItEE15_M_replace_safeEjjPKtj
+   559: 001d4230   276 FUNC    WEAK   DEFAULT   12 _ZNSbItSt11char_traitsItESaItEE6assignEPKtj
+   560: 001d3d00   916 FUNC    WEAK   DEFAULT   12 _ZNSt6vectorISbItSt11char_traitsItESaItEESaIS3_EE14_M_fill_insertEN9__gnu_cxx17__normal_iteratorIPS3_S5_EEjRKS3_
+   561: 00000000     0 FUNC    GLOBAL DEFAULT  UND strtod@LIBC (2)
+   562: 001d4ee0    16 FUNC    GLOBAL DEFAULT   12 UnityPalGetLocalTimeZoneData
+   563: 001d4ef0    16 FUNC    GLOBAL DEFAULT   12 UnityPalGetTimeZoneDataForID
+   564: 001d4edc     4 FUNC    GLOBAL DEFAULT   12 UnityPalTimeZoneInfoGetTimeZoneIDs
+   565: 001d4ecc    16 FUNC    GLOBAL DEFAULT   12 UseUnityPalForTimeZoneInformation
+   566: 00000000     0 FUNC    GLOBAL DEFAULT  UND __android_log_print
+   567: 00000000     0 FUNC    GLOBAL DEFAULT  UND atan2f@LIBC (3)
+   568: 00000000     0 FUNC    GLOBAL DEFAULT  UND acosf@LIBC (3)
+   569: 002a78f8   104 FUNC    GLOBAL DEFAULT   12 __aeabi_d2ulz
+   570: 00000000     0 FUNC    GLOBAL DEFAULT  UND __aeabi_memset8
+   571: 0027fe01    12 FUNC    GLOBAL DEFAULT   12 _ZNKSt9bad_alloc4whatEv
+   572: 0027fe0d    28 FUNC    GLOBAL DEFAULT   12 _ZNSt9bad_allocD2Ev
+   573: 002806bd     2 FUNC    GLOBAL DEFAULT   12 _ZNSt9exceptionD2Ev
+   574: 0027fe29    18 FUNC    GLOBAL DEFAULT   12 _ZNSt9bad_allocD0Ev
+   575: 0027fe3d    50 FUNC    GLOBAL DEFAULT   12 _ZNK10__cxxabiv117__class_type_info11__do_upcastEPKS0_PPv
+   576: 0027fe71    12 FUNC    GLOBAL DEFAULT   12 _ZNK10__cxxabiv117__class_type_info20__do_find_public_srcEiPKvPKS0_S2_
+   577: 0027fe7d    28 FUNC    GLOBAL DEFAULT   12 _ZN10__cxxabiv117__class_type_infoD2Ev
+   578: 0027fe7d    28 FUNC    GLOBAL DEFAULT   12 _ZN10__cxxabiv117__class_type_infoD1Ev
+   579: 0027fe99    18 FUNC    GLOBAL DEFAULT   12 _ZN10__cxxabiv117__class_type_infoD0Ev
+   580: 0027fead    24 FUNC    GLOBAL DEFAULT   12 _ZNK10__cxxabiv117__class_type_info11__do_upcastEPKS0_PKvRNS0_15__upcast_resultE
+   581: 0027fec5    42 FUNC    GLOBAL DEFAULT   12 _ZNK10__cxxabiv117__class_type_info10__do_catchEPKSt9type_infoPPvj
+   582: 0027fef1    64 FUNC    GLOBAL DEFAULT   12 _ZNK10__cxxabiv117__class_type_info12__do_dyncastEiNS0_10__sub_kindEPKS0_PKvS3_S5_RNS0_16__dyncast_resultE
+   583: 00f2e188    34 OBJECT  GLOBAL DEFAULT   16 _ZTSN10__cxxabiv117__class_type_infoE
+   584: 00fab410    12 OBJECT  GLOBAL DEFAULT   19 _ZTIN10__cxxabiv117__class_type_infoE
+   585: 00280295     0 FUNC    GLOBAL DEFAULT   12 __cxa_end_cleanup
+   586: 0028048d   256 FUNC    GLOBAL DEFAULT   12 __cxa_call_unexpected
+   587: 002800b9   156 FUNC    GLOBAL DEFAULT   12 __cxa_free_exception
+   588: 00280155   160 FUNC    GLOBAL DEFAULT   12 __cxa_allocate_dependent_exception
+   589: 002801f5   160 FUNC    GLOBAL DEFAULT   12 __cxa_free_dependent_exception
+   590: 002803c1   112 FUNC    GLOBAL DEFAULT   12 __gnu_end_cleanup
+   591: 002802a1   188 FUNC    GLOBAL DEFAULT   12 __cxa_type_match
+   592: 00fab46c     8 OBJECT  GLOBAL DEFAULT   19 _ZTIN10__cxxabiv119__foreign_exceptionE
+   593: 00fab434     8 OBJECT  GLOBAL DEFAULT   19 _ZTIN10__cxxabiv115__forced_unwindE
+   594: 0028035d   100 FUNC    GLOBAL DEFAULT   12 __cxa_begin_cleanup
+   595: 002807b5    92 FUNC    GLOBAL DEFAULT   12 __cxa_get_globals
+   596: 00280e09    40 FUNC    GLOBAL DEFAULT   12 _ZN10__cxxabiv111__terminateEPFvvE
+   597: 00280e85    10 FUNC    GLOBAL DEFAULT   12 _ZN10__cxxabiv112__unexpectedEPFvvE
+   598: 00280ed9    12 FUNC    GLOBAL DEFAULT   12 _ZSt10unexpectedv
+   599: 00280789    44 FUNC    GLOBAL DEFAULT   12 __cxa_get_globals_fast
+   600: 00fab460    12 OBJECT  GLOBAL DEFAULT   19 _ZTISt13bad_exception
+   601: 00fab448    20 OBJECT  GLOBAL DEFAULT   19 _ZTVSt13bad_exception
+   602: 002806c1    28 FUNC    GLOBAL DEFAULT   12 _ZNSt13bad_exceptionD1Ev
+   603: 0028058d     4 FUNC    GLOBAL DEFAULT   12 __cxa_get_exception_ptr
+   604: 002a7f58     4 FUNC    GLOBAL DEFAULT   12 _Unwind_Complete
+   605: 002a7f5c    24 FUNC    GLOBAL DEFAULT   12 _Unwind_DeleteException
+   606: 002806ad    16 FUNC    GLOBAL DEFAULT   12 _ZSt18uncaught_exceptionv
+   607: 002806bd     2 FUNC    GLOBAL DEFAULT   12 _ZNSt9exceptionD1Ev
+   608: 002806c1    28 FUNC    GLOBAL DEFAULT   12 _ZNSt13bad_exceptionD2Ev
+   609: 002806dd    12 FUNC    GLOBAL DEFAULT   12 _ZNKSt9exception4whatEv
+   610: 002806e9    12 FUNC    GLOBAL DEFAULT   12 _ZNKSt13bad_exception4whatEv
+   611: 002806f5    18 FUNC    GLOBAL DEFAULT   12 _ZNSt9exceptionD0Ev
+   612: 00280709    18 FUNC    GLOBAL DEFAULT   12 _ZNSt13bad_exceptionD0Ev
+   613: 0028071d     2 FUNC    GLOBAL DEFAULT   12 _ZN10__cxxabiv115__forced_unwindD2Ev
+   614: 0028071d     2 FUNC    GLOBAL DEFAULT   12 _ZN10__cxxabiv115__forced_unwindD1Ev
+   615: 00280721    18 FUNC    GLOBAL DEFAULT   12 _ZN10__cxxabiv115__forced_unwindD0Ev
+   616: 00280735     2 FUNC    GLOBAL DEFAULT   12 _ZN10__cxxabiv119__foreign_exceptionD2Ev
+   617: 00280735     2 FUNC    GLOBAL DEFAULT   12 _ZN10__cxxabiv119__foreign_exceptionD1Ev
+   618: 00280739    18 FUNC    GLOBAL DEFAULT   12 _ZN10__cxxabiv119__foreign_exceptionD0Ev
+   619: 00f2e254    18 OBJECT  GLOBAL DEFAULT   16 _ZTSSt13bad_exception
+   620: 00f2e200    32 OBJECT  GLOBAL DEFAULT   16 _ZTSN10__cxxabiv115__forced_unwindE
+   621: 00f2e220    36 OBJECT  GLOBAL DEFAULT   16 _ZTSN10__cxxabiv119__foreign_exceptionE
+   622: 00fab4a8    20 OBJECT  GLOBAL DEFAULT   19 _ZTVSt9exception
+   623: 00fab478    20 OBJECT  GLOBAL DEFAULT   19 _ZTVN10__cxxabiv115__forced_unwindE
+   624: 00fab490    20 OBJECT  GLOBAL DEFAULT   19 _ZTVN10__cxxabiv119__foreign_exceptionE
+   625: 002a8ee4     8 FUNC    GLOBAL DEFAULT   12 _Unwind_GetDataRelBase
+   626: 002a8eec     8 FUNC    GLOBAL DEFAULT   12 _Unwind_GetTextRelBase
+   627: 002a8eb8    16 FUNC    GLOBAL DEFAULT   12 _Unwind_GetRegionStart
+   628: 002a7ff8    92 FUNC    GLOBAL DEFAULT   12 _Unwind_VRS_Set
+   629: 002a8ec8    28 FUNC    GLOBAL DEFAULT   12 _Unwind_GetLanguageSpecificData
+   630: 002a8e78    64 FUNC    GLOBAL DEFAULT   12 __gnu_unwind_frame
+   631: 00280e31    44 FUNC    GLOBAL DEFAULT   12 _ZSt13set_terminatePFvvE
+   632: 00fdeda0     4 OBJECT  GLOBAL DEFAULT   22 _ZN10__cxxabiv119__terminate_handlerE
+   633: 00280e5d    28 FUNC    GLOBAL DEFAULT   12 _ZSt13get_terminatev
+   634: 00280e91    44 FUNC    GLOBAL DEFAULT   12 _ZSt14set_unexpectedPFvvE
+   635: 00fded94     4 OBJECT  GLOBAL DEFAULT   22 _ZN10__cxxabiv120__unexpected_handlerE
+   636: 00280ebd    28 FUNC    GLOBAL DEFAULT   12 _ZSt14get_unexpectedv
+   637: 002a89a0    36 FUNC    GLOBAL DEFAULT   12 _Unwind_RaiseException
+   638: 002a89e8    36 FUNC    GLOBAL DEFAULT   12 _Unwind_Resume_or_Rethrow
+   639: 00000000     0 NOTYPE  WEAK   DEFAULT  UND __google_potentially_blocking_region_begin
+   640: 00000000     0 NOTYPE  WEAK   DEFAULT  UND __google_potentially_blocking_region_end
+   641: 00fab4c0    20 OBJECT  GLOBAL DEFAULT   19 _ZTVN9__gnu_cxx20recursive_init_errorE
+   642: 00fab4d8    12 OBJECT  GLOBAL DEFAULT   19 _ZTIN9__gnu_cxx20recursive_init_errorE
+   643: 002811ed    28 FUNC    GLOBAL DEFAULT   12 _ZN9__gnu_cxx20recursive_init_errorD1Ev
+   644: 002811ed    28 FUNC    GLOBAL DEFAULT   12 _ZN9__gnu_cxx20recursive_init_errorD2Ev
+   645: 00281209    18 FUNC    GLOBAL DEFAULT   12 _ZN9__gnu_cxx20recursive_init_errorD0Ev
+   646: 00f2e268    35 OBJECT  GLOBAL DEFAULT   16 _ZTSN9__gnu_cxx20recursive_init_errorE
+   647: 002847ed    16 FUNC    GLOBAL DEFAULT   12 _ZSt15get_new_handlerv
+   648: 0028129d    24 FUNC    GLOBAL DEFAULT   12 __cxa_deleted_virtual
+   649: 002812b5    28 FUNC    GLOBAL DEFAULT   12 _ZN10__cxxabiv120__si_class_type_infoD2Ev
+   650: 002812b5    28 FUNC    GLOBAL DEFAULT   12 _ZN10__cxxabiv120__si_class_type_infoD1Ev
+   651: 002812d1    18 FUNC    GLOBAL DEFAULT   12 _ZN10__cxxabiv120__si_class_type_infoD0Ev
+   652: 002812e5    58 FUNC    GLOBAL DEFAULT   12 _ZNK10__cxxabiv120__si_class_type_info20__do_find_public_srcEiPKvPKNS_17__class_type_infoES2_
+   653: 00281321   144 FUNC    GLOBAL DEFAULT   12 _ZNK10__cxxabiv120__si_class_type_info12__do_dyncastEiNS_17__class_type_info10__sub_kindEPKS1_PKvS4_S6_RNS1_16__dyncast_resultE
+   654: 002813b1    42 FUNC    GLOBAL DEFAULT   12 _ZNK10__cxxabiv120__si_class_type_info11__do_upcastEPKNS_17__class_type_infoEPKvRNS1_15__upcast_resultE
+   655: 00f2e28c    37 OBJECT  GLOBAL DEFAULT   16 _ZTSN10__cxxabiv120__si_class_type_infoE
+   656: 00fab518    12 OBJECT  GLOBAL DEFAULT   19 _ZTIN10__cxxabiv120__si_class_type_infoE
+   657: 00fab6a0    44 OBJECT  GLOBAL DEFAULT   19 _ZTVN10__cxxabiv121__vmi_class_type_infoE
+   658: 00fab660    20 OBJECT  GLOBAL DEFAULT   19 _ZTVSt8bad_cast
+   659: 00fab650    12 OBJECT  GLOBAL DEFAULT   19 _ZTISt8bad_cast
+   660: 002844f5    28 FUNC    GLOBAL DEFAULT   12 _ZNSt8bad_castD1Ev
+   661: 00fab678    20 OBJECT  GLOBAL DEFAULT   19 _ZTVSt10bad_typeid
+   662: 00fab690    12 OBJECT  GLOBAL DEFAULT   19 _ZTISt10bad_typeid
+   663: 00284531    28 FUNC    GLOBAL DEFAULT   12 _ZNSt10bad_typeidD1Ev
+   664: 002845b5     6 FUNC    GLOBAL DEFAULT   12 _ZNSt15__exception_ptr13exception_ptrC1Ev
+   665: 00284651    12 FUNC    GLOBAL DEFAULT   12 _ZNSt15__exception_ptr13exception_ptrD1Ev
+   666: 002844e9    12 FUNC    GLOBAL DEFAULT   12 _ZNKSt8bad_cast4whatEv
+   667: 002844f5    28 FUNC    GLOBAL DEFAULT   12 _ZNSt8bad_castD2Ev
+   668: 00284511    18 FUNC    GLOBAL DEFAULT   12 _ZNSt8bad_castD0Ev
+   669: 00f2e388    12 OBJECT  GLOBAL DEFAULT   16 _ZTSSt8bad_cast
+   670: 00284525    12 FUNC    GLOBAL DEFAULT   12 _ZNKSt10bad_typeid4whatEv
+   671: 00284531    28 FUNC    GLOBAL DEFAULT   12 _ZNSt10bad_typeidD2Ev
+   672: 0028454d    18 FUNC    GLOBAL DEFAULT   12 _ZNSt10bad_typeidD0Ev
+   673: 00f2e394    15 OBJECT  GLOBAL DEFAULT   16 _ZTSSt10bad_typeid
+   674: 00284561     2 FUNC    GLOBAL DEFAULT   12 _ZNSt15__exception_ptr13exception_ptr18_M_safe_bool_dummyEv
+   675: 002845b5     6 FUNC    GLOBAL DEFAULT   12 _ZNSt15__exception_ptr13exception_ptrC2Ev
+   676: 002845bd    22 FUNC    GLOBAL DEFAULT   12 _ZNSt15__exception_ptr13exception_ptrC2EMS0_FvvE
+   677: 002845bd    22 FUNC    GLOBAL DEFAULT   12 _ZNSt15__exception_ptr13exception_ptrC1EMS0_FvvE
+   678: 002845d5    30 FUNC    GLOBAL DEFAULT   12 _ZNSt15__exception_ptr13exception_ptr9_M_addrefEv
+   679: 002845f5    14 FUNC    GLOBAL DEFAULT   12 _ZNSt15__exception_ptr13exception_ptrC2EPv
+   680: 002845f5    14 FUNC    GLOBAL DEFAULT   12 _ZNSt15__exception_ptr13exception_ptrC1EPv
+   681: 00284605    16 FUNC    GLOBAL DEFAULT   12 _ZNSt15__exception_ptr13exception_ptrC2ERKS0_
+   682: 00284605    16 FUNC    GLOBAL DEFAULT   12 _ZNSt15__exception_ptr13exception_ptrC1ERKS0_
+   683: 00284615    60 FUNC    GLOBAL DEFAULT   12 _ZNSt15__exception_ptr13exception_ptr10_M_releaseEv
+   684: 00284651    12 FUNC    GLOBAL DEFAULT   12 _ZNSt15__exception_ptr13exception_ptrD2Ev
+   685: 0028465d     4 FUNC    GLOBAL DEFAULT   12 _ZNKSt15__exception_ptr13exception_ptr6_M_getEv
+   686: 00284661    10 FUNC    GLOBAL DEFAULT   12 _ZNSt15__exception_ptr13exception_ptr4swapERS0_
+   687: 0028466d    34 FUNC    GLOBAL DEFAULT   12 _ZNSt15__exception_ptr13exception_ptraSERKS0_
+   688: 00284691    10 FUNC    GLOBAL DEFAULT   12 _ZNKSt15__exception_ptr13exception_ptrntEv
+   689: 0028469d    28 FUNC    GLOBAL DEFAULT   12 _ZNKSt15__exception_ptr13exception_ptrcvMS0_FvvEEv
+   690: 002846b9     8 FUNC    GLOBAL DEFAULT   12 _ZNKSt15__exception_ptr13exception_ptr20__cxa_exception_typeEv
+   691: 002846c1    14 FUNC    GLOBAL DEFAULT   12 _ZNSt15__exception_ptreqERKNS_13exception_ptrES2_
+   692: 002846d1    14 FUNC    GLOBAL DEFAULT   12 _ZNSt15__exception_ptrneERKNS_13exception_ptrES2_
+   693: 002846e1   106 FUNC    GLOBAL DEFAULT   12 _ZSt17current_exceptionv
+   694: 0028474d   128 FUNC    GLOBAL DEFAULT   12 _ZSt17rethrow_exceptionNSt15__exception_ptr13exception_ptrE
+   695: 00284d95   300 FUNC    GLOBAL DEFAULT   12 _ZN9__gnu_cxx27__verbose_terminate_handlerEv
+   696: 002847cd    32 FUNC    GLOBAL DEFAULT   12 _ZSt15set_new_handlerPFvvE
+   697: 002847fd    28 FUNC    GLOBAL DEFAULT   12 _ZN10__cxxabiv121__vmi_class_type_infoD2Ev
+   698: 002847fd    28 FUNC    GLOBAL DEFAULT   12 _ZN10__cxxabiv121__vmi_class_type_infoD1Ev
+   699: 00284819    18 FUNC    GLOBAL DEFAULT   12 _ZN10__cxxabiv121__vmi_class_type_infoD0Ev
+   700: 0028482d   136 FUNC    GLOBAL DEFAULT   12 _ZNK10__cxxabiv121__vmi_class_type_info20__do_find_public_srcEiPKvPKNS_17__class_type_infoES2_
+   701: 002848b5   890 FUNC    GLOBAL DEFAULT   12 _ZNK10__cxxabiv121__vmi_class_type_info12__do_dyncastEiNS_17__class_type_info10__sub_kindEPKS1_PKvS4_S6_RNS1_16__dyncast_resultE
+   702: 00284c31   354 FUNC    GLOBAL DEFAULT   12 _ZNK10__cxxabiv121__vmi_class_type_info11__do_upcastEPKNS_17__class_type_infoEPKvRNS1_15__upcast_resultE
+   703: 00f2e3a8    38 OBJECT  GLOBAL DEFAULT   16 _ZTSN10__cxxabiv121__vmi_class_type_infoE
+   704: 00fab6d0    12 OBJECT  GLOBAL DEFAULT   19 _ZTIN10__cxxabiv121__vmi_class_type_infoE
+   705: 002a6145    26 FUNC    GLOBAL DEFAULT   12 __cxa_current_exception_type
+   706: 002a5ee9   208 FUNC    GLOBAL DEFAULT   12 __cxa_demangle
+   707: 002a5fdd   166 FUNC    GLOBAL DEFAULT   12 __dynamic_cast
+   708: 002a6085    48 FUNC    GLOBAL DEFAULT   12 __cxa_bad_cast
+   709: 002a6329   232 FUNC    GLOBAL DEFAULT   12 _ZSt14__convert_to_vIeEvPKcRT_RSt12_Ios_IostateRKPi
+   710: 002a6161   228 FUNC    GLOBAL DEFAULT   12 _ZSt14__convert_to_vIfEvPKcRT_RSt12_Ios_IostateRKPi
+   711: 002a6249   220 FUNC    GLOBAL DEFAULT   12 _ZSt14__convert_to_vIdEvPKcRT_RSt12_Ios_IostateRKPi
+   712: 002a5fb9    34 FUNC    GLOBAL DEFAULT   12 __gcclibcxx_demangle_callback
+   713: 002a60b5    48 FUNC    GLOBAL DEFAULT   12 __cxa_bad_typeid
+   714: 002a60e5    48 FUNC    GLOBAL DEFAULT   12 __cxa_throw_bad_array_new_length
+   715: 00fabe10    20 OBJECT  GLOBAL DEFAULT   19 _ZTVSt20bad_array_new_length
+   716: 00fabe28    12 OBJECT  GLOBAL DEFAULT   19 _ZTISt20bad_array_new_length
+   717: 002a687d    28 FUNC    GLOBAL DEFAULT   12 _ZNSt20bad_array_new_lengthD1Ev
+   718: 002a6115    48 FUNC    GLOBAL DEFAULT   12 __cxa_throw_bad_array_length
+   719: 00fabde8    20 OBJECT  GLOBAL DEFAULT   19 _ZTVSt16bad_array_length
+   720: 00fabe00    12 OBJECT  GLOBAL DEFAULT   19 _ZTISt16bad_array_length
+   721: 002a6841    28 FUNC    GLOBAL DEFAULT   12 _ZNSt16bad_array_lengthD1Ev
+   722: 002a6835    12 FUNC    GLOBAL DEFAULT   12 _ZNKSt16bad_array_length4whatEv
+   723: 002a6841    28 FUNC    GLOBAL DEFAULT   12 _ZNSt16bad_array_lengthD2Ev
+   724: 002a685d    18 FUNC    GLOBAL DEFAULT   12 _ZNSt16bad_array_lengthD0Ev
+   725: 00f2f3b4    21 OBJECT  GLOBAL DEFAULT   16 _ZTSSt16bad_array_length
+   726: 002a6871    12 FUNC    GLOBAL DEFAULT   12 _ZNKSt20bad_array_new_length4whatEv
+   727: 002a687d    28 FUNC    GLOBAL DEFAULT   12 _ZNSt20bad_array_new_lengthD2Ev
+   728: 002a6899    18 FUNC    GLOBAL DEFAULT   12 _ZNSt20bad_array_new_lengthD0Ev
+   729: 00f2f3cc    25 OBJECT  GLOBAL DEFAULT   16 _ZTSSt20bad_array_new_length
+   730: 01000e3c     0 NOTYPE  GLOBAL DEFAULT  ABS _edata
+   731: 01000e3c     0 NOTYPE  GLOBAL DEFAULT  ABS __bss_start
+   732: 002a68ac   168 FUNC    GLOBAL DEFAULT   12 __udivsi3
+   733: 002a70f8    16 FUNC    WEAK   DEFAULT   12 __aeabi_idiv0
+   734: 002a6974   220 FUNC    GLOBAL DEFAULT   12 __divsi3
+   735: 002a6a70     0 FUNC    GLOBAL DEFAULT   12 __aeabi_drsub
+   736: 002a6a78   688 FUNC    GLOBAL DEFAULT   12 __subdf3
+   737: 002a6a78   688 FUNC    GLOBAL DEFAULT   12 __aeabi_dsub
+   738: 002a6a7c   684 FUNC    GLOBAL DEFAULT   12 __adddf3
+   739: 002a6a7c   684 FUNC    GLOBAL DEFAULT   12 __aeabi_dadd
+   740: 002a6d28    36 FUNC    GLOBAL DEFAULT   12 __floatunsidf
+   741: 002a6d28    36 FUNC    GLOBAL DEFAULT   12 __aeabi_ui2d
+   742: 002a6d4c    40 FUNC    GLOBAL DEFAULT   12 __floatsidf
+   743: 002a6d4c    40 FUNC    GLOBAL DEFAULT   12 __aeabi_i2d
+   744: 002a6d74    64 FUNC    GLOBAL DEFAULT   12 __extendsfdf2
+   745: 002a6d74    64 FUNC    GLOBAL DEFAULT   12 __aeabi_f2d
+   746: 002a6db4   116 FUNC    GLOBAL DEFAULT   12 __floatundidf
+   747: 002a6dc8    96 FUNC    GLOBAL DEFAULT   12 __floatdidf
+   748: 002a6e28   412 FUNC    GLOBAL DEFAULT   12 __aeabi_frsub
+   749: 002a6e30   404 FUNC    GLOBAL DEFAULT   12 __subsf3
+   750: 002a6e30   404 FUNC    GLOBAL DEFAULT   12 __aeabi_fsub
+   751: 002a6e34   400 FUNC    GLOBAL DEFAULT   12 __addsf3
+   752: 002a6e34   400 FUNC    GLOBAL DEFAULT   12 __aeabi_fadd
+   753: 002a6fc4    40 FUNC    GLOBAL DEFAULT   12 __floatunsisf
+   754: 002a6fc4    40 FUNC    GLOBAL DEFAULT   12 __aeabi_ui2f
+   755: 002a6fcc    32 FUNC    GLOBAL DEFAULT   12 __floatsisf
+   756: 002a6fcc    32 FUNC    GLOBAL DEFAULT   12 __aeabi_i2f
+   757: 002a6fec   140 FUNC    GLOBAL DEFAULT   12 __floatundisf
+   758: 002a6ffc   124 FUNC    GLOBAL DEFAULT   12 __floatdisf
+   759: 002a70f8    16 FUNC    WEAK   DEFAULT   12 __aeabi_ldiv0
+   760: 002a7960    60 FUNC    GLOBAL DEFAULT   12 __gnu_ldivmod_helper
+   761: 002a799c    60 FUNC    GLOBAL DEFAULT   12 __gnu_uldivmod_helper
+   762: 002a9440    20 FUNC    GLOBAL DEFAULT   12 __aeabi_dcmplt
+   763: 002a9160   516 FUNC    GLOBAL DEFAULT   12 __aeabi_ddiv
+   764: 002a8ef4   620 FUNC    GLOBAL DEFAULT   12 __aeabi_dmul
+   765: 002a942c    20 FUNC    GLOBAL DEFAULT   12 __aeabi_dcmpeq
+   766: 002a9590    20 FUNC    GLOBAL DEFAULT   12 __aeabi_fcmplt
+   767: 002a7810    56 FUNC    GLOBAL DEFAULT   12 __fixsfdi
+   768: 002a788c   108 FUNC    GLOBAL DEFAULT   12 __aeabi_f2ulz
+   769: 002a7848    68 FUNC    GLOBAL DEFAULT   12 __fixdfdi
+   770: 002a9490    84 FUNC    GLOBAL DEFAULT   12 __aeabi_d2uiz
+   771: 002a788c   108 FUNC    GLOBAL DEFAULT   12 __fixunssfdi
+   772: 002a78f8   104 FUNC    GLOBAL DEFAULT   12 __fixunsdfdi
+   773: 002a95e0   380 FUNC    GLOBAL DEFAULT   12 __divdi3
+   774: 002a975c   268 FUNC    GLOBAL DEFAULT   12 __udivdi3
+   775: 002a8544     8 FUNC    WEAK   DEFAULT   12 __aeabi_unwind_cpp_pr2
+   776: 00000000     0 FUNC    WEAK   DEFAULT  UND __gnu_Unwind_Find_exidx
+   777: 002a88d0     0 FUNC    GLOBAL DEFAULT   12 __gnu_Unwind_Restore_VFP_D
+   778: 002a88c0     0 FUNC    GLOBAL DEFAULT   12 __gnu_Unwind_Restore_VFP
+   779: 002a88e0     0 FUNC    GLOBAL DEFAULT   12 __gnu_Unwind_Restore_VFP_D_16_to_31
+   780: 002a88f0     0 FUNC    GLOBAL DEFAULT   12 __gnu_Unwind_Restore_WMMXD
+   781: 002a8978     0 FUNC    GLOBAL DEFAULT   12 __gnu_Unwind_Restore_WMMXC
+   782: 002a88ac    20 FUNC    GLOBAL DEFAULT   12 restore_core_regs
+   783: 002a7dfc     8 FUNC    GLOBAL DEFAULT   12 _Unwind_GetCFA
+   784: 002a7e04   164 FUNC    GLOBAL DEFAULT   12 __gnu_Unwind_RaiseException
+   785: 002a7ea8    28 FUNC    GLOBAL DEFAULT   12 __gnu_Unwind_ForcedUnwind
+   786: 002a7ec4   116 FUNC    GLOBAL DEFAULT   12 __gnu_Unwind_Resume
+   787: 002a7f38    32 FUNC    GLOBAL DEFAULT   12 __gnu_Unwind_Resume_or_Rethrow
+   788: 002a8080   200 FUNC    GLOBAL DEFAULT   12 __gnu_Unwind_Backtrace
+   789: 002a8ae0   920 FUNC    GLOBAL DEFAULT   12 __gnu_unwind_execute
+   790: 002a854c   864 FUNC    GLOBAL DEFAULT   12 _Unwind_VRS_Pop
+   791: 002a88d8     0 FUNC    GLOBAL DEFAULT   12 __gnu_Unwind_Save_VFP_D
+   792: 002a88c8     0 FUNC    GLOBAL DEFAULT   12 __gnu_Unwind_Save_VFP
+   793: 002a88e8     0 FUNC    GLOBAL DEFAULT   12 __gnu_Unwind_Save_VFP_D_16_to_31
+   794: 002a8934     0 FUNC    GLOBAL DEFAULT   12 __gnu_Unwind_Save_WMMXD
+   795: 002a898c     0 FUNC    GLOBAL DEFAULT   12 __gnu_Unwind_Save_WMMXC
+   796: 002a88ac    20 FUNC    GLOBAL DEFAULT   12 __restore_core_regs
+   797: 002a89a0    36 FUNC    GLOBAL DEFAULT   12 ___Unwind_RaiseException
+   798: 002a89c4    36 FUNC    GLOBAL DEFAULT   12 ___Unwind_Resume
+   799: 002a89e8    36 FUNC    GLOBAL DEFAULT   12 ___Unwind_Resume_or_Rethrow
+   800: 002a8a0c    36 FUNC    GLOBAL DEFAULT   12 ___Unwind_ForcedUnwind
+   801: 002a8a0c    36 FUNC    GLOBAL DEFAULT   12 _Unwind_ForcedUnwind
+   802: 002a8a30    36 FUNC    GLOBAL DEFAULT   12 ___Unwind_Backtrace
+   803: 002a8ef4   620 FUNC    GLOBAL DEFAULT   12 __muldf3
+   804: 002a9160   516 FUNC    GLOBAL DEFAULT   12 __divdf3
+   805: 002a9364   152 FUNC    GLOBAL DEFAULT   12 __gtdf2
+   806: 002a9364   152 FUNC    GLOBAL DEFAULT   12 __gedf2
+   807: 002a936c   144 FUNC    GLOBAL DEFAULT   12 __ltdf2
+   808: 002a936c   144 FUNC    GLOBAL DEFAULT   12 __ledf2
+   809: 002a9374   136 FUNC    GLOBAL DEFAULT   12 __cmpdf2
+   810: 002a9374   136 FUNC    GLOBAL DEFAULT   12 __nedf2
+   811: 002a9374   136 FUNC    GLOBAL DEFAULT   12 __eqdf2
+   812: 002a93fc    48 FUNC    GLOBAL DEFAULT   12 __aeabi_cdrcmple
+   813: 002a9418    20 FUNC    GLOBAL DEFAULT   12 __aeabi_cdcmpeq
+   814: 002a9418    20 FUNC    GLOBAL DEFAULT   12 __aeabi_cdcmple
+   815: 002a9454    20 FUNC    GLOBAL DEFAULT   12 __aeabi_dcmple
+   816: 002a9468    20 FUNC    GLOBAL DEFAULT   12 __aeabi_dcmpge
+   817: 002a947c    20 FUNC    GLOBAL DEFAULT   12 __aeabi_dcmpgt
+   818: 002a9490    84 FUNC    GLOBAL DEFAULT   12 __fixunsdfsi
+   819: 002a94e4   116 FUNC    GLOBAL DEFAULT   12 __gtsf2
+   820: 002a94e4   116 FUNC    GLOBAL DEFAULT   12 __gesf2
+   821: 002a94ec   108 FUNC    GLOBAL DEFAULT   12 __ltsf2
+   822: 002a94ec   108 FUNC    GLOBAL DEFAULT   12 __lesf2
+   823: 002a94f4   100 FUNC    GLOBAL DEFAULT   12 __cmpsf2
+   824: 002a94f4   100 FUNC    GLOBAL DEFAULT   12 __nesf2
+   825: 002a94f4   100 FUNC    GLOBAL DEFAULT   12 __eqsf2
+   826: 002a9558    36 FUNC    GLOBAL DEFAULT   12 __aeabi_cfrcmple
+   827: 002a9568    20 FUNC    GLOBAL DEFAULT   12 __aeabi_cfcmpeq
+   828: 002a9568    20 FUNC    GLOBAL DEFAULT   12 __aeabi_cfcmple
+   829: 002a957c    20 FUNC    GLOBAL DEFAULT   12 __aeabi_fcmpeq
+   830: 002a95a4    20 FUNC    GLOBAL DEFAULT   12 __aeabi_fcmple
+   831: 002a95b8    20 FUNC    GLOBAL DEFAULT   12 __aeabi_fcmpge
+   832: 002a95cc    20 FUNC    GLOBAL DEFAULT   12 __aeabi_fcmpgt
+   833: 002a9884    28 FUNC    GLOBAL DEFAULT   12 __aeabi_llsl
+   834: 002a9868    28 FUNC    GLOBAL DEFAULT   12 __aeabi_llsr
+   835: 002a9868    28 FUNC    GLOBAL DEFAULT   12 __lshrdi3
+   836: 002a9884    28 FUNC    GLOBAL DEFAULT   12 __ashldi3

@@ -1,0 +1,18 @@
+package com.google.android.gms.common.api;
+
+import com.google.android.gms.common.internal.ShowFirstParty;
+import java.util.Map;
+import java.util.WeakHashMap;
+import javax.annotation.concurrent.GuardedBy;
+
+/* JADX INFO: compiled from: com.google.android.gms:play-services-base@@17.1.0 */
+/* JADX INFO: loaded from: classes.dex */
+@ShowFirstParty
+public abstract class zac {
+
+    @GuardedBy("sLock")
+    private static final Map<Object, zac> zacm = new WeakHashMap();
+    private static final Object sLock = new Object();
+
+    public abstract void remove(int i);
+}

@@ -1,0 +1,67 @@
+.class final Lcom/google/android/gms/games/internal/zzab;
+.super Ljava/lang/Object;
+.source "com.google.android.gms:play-services-games@@19.0.0"
+
+# interfaces
+.implements Lcom/google/android/gms/common/api/internal/BaseImplementation$ResultHolder;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Lcom/google/android/gms/common/api/internal/BaseImplementation$ResultHolder",
+        "<",
+        "Lcom/google/android/gms/common/api/Status;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field private final synthetic zzho:Lcom/google/android/gms/common/internal/BaseGmsClient$SignOutCallbacks;
+
+
+# direct methods
+.method constructor <init>(Lcom/google/android/gms/common/internal/BaseGmsClient$SignOutCallbacks;)V
+    .locals 0
+
+    .prologue
+    .line 1
+    iput-object p1, p0, Lcom/google/android/gms/games/internal/zzab;->zzho:Lcom/google/android/gms/common/internal/BaseGmsClient$SignOutCallbacks;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final setFailedResult(Lcom/google/android/gms/common/api/Status;)V
+    .locals 1
+
+    .prologue
+    .line 2
+    iget-object v0, p0, Lcom/google/android/gms/games/internal/zzab;->zzho:Lcom/google/android/gms/common/internal/BaseGmsClient$SignOutCallbacks;
+
+    invoke-interface {v0}, Lcom/google/android/gms/common/internal/BaseGmsClient$SignOutCallbacks;->onSignOutComplete()V
+
+    .line 3
+    return-void
+.end method
+
+.method public final synthetic setResult(Ljava/lang/Object;)V
+    .locals 1
+
+    .prologue
+    .line 4
+    check-cast p1, Lcom/google/android/gms/common/api/Status;
+
+    .line 5
+    iget-object v0, p0, Lcom/google/android/gms/games/internal/zzab;->zzho:Lcom/google/android/gms/common/internal/BaseGmsClient$SignOutCallbacks;
+
+    invoke-interface {v0}, Lcom/google/android/gms/common/internal/BaseGmsClient$SignOutCallbacks;->onSignOutComplete()V
+
+    .line 6
+    return-void
+.end method

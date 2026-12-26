@@ -1,0 +1,37 @@
+package com.google.android.gms.common.util.concurrent;
+
+import com.google.android.gms.common.annotation.KeepForSdk;
+import com.google.android.gms.common.internal.Preconditions;
+import java.util.concurrent.Executors;
+import java.util.concurrent.ThreadFactory;
+import java.util.concurrent.atomic.AtomicInteger;
+
+/* JADX INFO: compiled from: com.google.android.gms:play-services-basement@@17.1.1 */
+/* JADX INFO: loaded from: classes.dex */
+@KeepForSdk
+public class NumberedThreadFactory implements ThreadFactory {
+    private final int priority;
+    private final ThreadFactory zzih;
+    private final String zzij;
+    private final AtomicInteger zzik;
+
+    @KeepForSdk
+    public NumberedThreadFactory(String str) {
+        this(str, 0);
+    }
+
+    private NumberedThreadFactory(String str, int i) {
+        this.zzik = new AtomicInteger();
+        this.zzih = Executors.defaultThreadFactory();
+        this.zzij = (String) Preconditions.checkNotNull(str, "Name must not be null");
+        this.priority = 0;
+    }
+
+    @Override // java.util.concurrent.ThreadFactory
+    public Thread newThread(Runnable runnable) {
+        Thread threadNewThread = this.zzih.newThread(new zza(runnable, 0));
+        String str = this.zzij;
+        threadNewThread.setName(new StringBuilder(String.valueOf(str).length() + 13).append(str).append("[").append(this.zzik.getAndIncrement()).append("]").toString());
+        return threadNewThread;
+    }
+}

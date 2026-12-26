@@ -1,0 +1,66 @@
+package com.google.android.gms.common.images;
+
+/* JADX INFO: compiled from: com.google.android.gms:play-services-base@@17.1.0 */
+/* JADX INFO: loaded from: classes.dex */
+public final class Size {
+    private final int zanj;
+    private final int zank;
+
+    public Size(int i, int i2) {
+        this.zanj = i;
+        this.zank = i2;
+    }
+
+    public final int getWidth() {
+        return this.zanj;
+    }
+
+    public final int getHeight() {
+        return this.zank;
+    }
+
+    public final boolean equals(Object obj) {
+        if (obj == null) {
+            return false;
+        }
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof Size)) {
+            return false;
+        }
+        Size size = (Size) obj;
+        return this.zanj == size.zanj && this.zank == size.zank;
+    }
+
+    public final String toString() {
+        int i = this.zanj;
+        return new StringBuilder(23).append(i).append("x").append(this.zank).toString();
+    }
+
+    private static NumberFormatException zah(String str) {
+        throw new NumberFormatException(new StringBuilder(String.valueOf(str).length() + 16).append("Invalid Size: \"").append(str).append("\"").toString());
+    }
+
+    public static Size parseSize(String str) throws NumberFormatException {
+        if (str == null) {
+            throw new IllegalArgumentException("string must not be null");
+        }
+        int iIndexOf = str.indexOf(42);
+        if (iIndexOf < 0) {
+            iIndexOf = str.indexOf(120);
+        }
+        if (iIndexOf < 0) {
+            throw zah(str);
+        }
+        try {
+            return new Size(Integer.parseInt(str.substring(0, iIndexOf)), Integer.parseInt(str.substring(iIndexOf + 1)));
+        } catch (NumberFormatException e) {
+            throw zah(str);
+        }
+    }
+
+    public final int hashCode() {
+        return this.zank ^ ((this.zanj << 16) | (this.zanj >>> 16));
+    }
+}

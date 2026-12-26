@@ -1,0 +1,328 @@
+Picked up JAVA_TOOL_OPTIONS: -Djava.io.tmpdir=/home/hatch/workspace/mobilekick-apk/tmp
+Picked up JAVA_TOOL_OPTIONS: -Djava.io.tmpdir=/home/hatch/workspace/mobilekick-apk/tmp
+Picked up JAVA_TOOL_OPTIONS: -Djava.io.tmpdir=/home/hatch/workspace/mobilekick-apk/tmp
+openjdk version "21.0.13.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS, mixed mode)
+INFO  Using log config file: jar:file:/home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /root/.config/ghidra/ghidra_11.3.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /root/.config/ghidra/ghidra_11.3.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1334 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (SSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (ApplicationTrustManagerFactory)  
+INFO  Starting cache cleanup: /var/tmp/root-ghidra/fscache2 (FileCacheMaintenanceDaemon)  
+INFO  Finished cache cleanup, estimated storage used: 0 (FileCacheMaintenanceDaemon)  
+INFO  Headless startup complete (5859 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 57 extension points (18 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/Jython/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /home/hatch/workspace/mobilekick-apk/ghidra-scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+WARN  Project already exists and will not be deleted: /home/hatch/workspace/mobilekick-apk/native-analysis/ghidra-proj/libil2cpp-arm64-v8a (HeadlessAnalyzer)  
+INFO  Opening existing project: /home/hatch/workspace/mobilekick-apk/native-analysis/ghidra-proj/libil2cpp-arm64-v8a (HeadlessAnalyzer)  
+INFO  Opening project: /home/hatch/workspace/mobilekick-apk/native-analysis/ghidra-proj/libil2cpp-arm64-v8a (HeadlessProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: /home/hatch/workspace/mobilekick-apk/native-analysis/ghidra-proj/libil2cpp-arm64-v8a (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///home/hatch/workspace/mobilekick-apk/apktool-out/lib/arm64-v8a/libil2cpp.so (HeadlessAnalyzer)  
+INFO  Using Loader: Executable and Linking Format (ELF) (AutoImporter)  
+INFO  Using Language/Compiler: AARCH64:LE:64:v8A:default (AutoImporter)  
+INFO  Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64] (AutoImporter)  
+INFO  Additional info:
+Loading file:///home/hatch/workspace/mobilekick-apk/apktool-out/lib/arm64-v8a/libil2cpp.so?MD5=5c9596e6aad303dba0f5fa8c515a0176...
+Failed to markup ELF Note at 001001c8: data conflict
+------------------------------------------------
+
+Linking the External Programs of 'libil2cpp.so' to imported libraries...
+  [liblog.so] -> not found in project
+  [libstdc++.so] -> not found in project
+  [libm.so] -> not found in project
+  [libdl.so] -> not found in project
+  [libc.so] -> not found in project
+------------------------------------------------
+
+Resolving External Symbols of [/libil2cpp.so] - 211 unresolved symbols, no external libraries configured - skipping
+ (AutoImporter)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///home/hatch/workspace/mobilekick-apk/apktool-out/lib/arm64-v8a/libil2cpp.so (HeadlessAnalyzer)  
+INFO  DWARF external debug information found: ExternalDebugInfo [filename=libil2cpp.sym, crc=c37f141e, hash=62b54e3b5f4c155973b24521a26adb39e8389cf5] (ExternalDebugFileSectionProvider)  
+INFO  Unable to find DWARF information, skipping DWARF analysis (DWARFAnalyzer)  
+ERROR VarnodeContext: out of address spaces at @00bc225b for: d16-00bc225b (VarnodeContext)  
+INFO  Packed database cache: /var/tmp/root-ghidra/packed-db-cache (PackedDatabaseCache)  
+INFO  Applied data type archive: generic_clib_64 (ApplyDataArchiveAnalyzer)  
+ERROR VarnodeContext: out of address spaces at @00bc225b for: d16-00bc225b (VarnodeContext)  
+INFO  -----------------------------------------------------
+    AARCH64 ELF PLT Thunks                     0.754 secs
+    ASCII Strings                              6.503 secs
+    Apply Data Archives                        6.875 secs
+    Basic Constant Reference Analyzer        527.969 secs
+    Call Convention ID                         6.183 secs
+    Call-Fixup Installer                       7.873 secs
+    Create Address Tables                     22.114 secs
+    Create Address Tables - One Time          23.414 secs
+    Create Function                            1.683 secs
+    DWARF                                      0.014 secs
+    Data Reference                            49.118 secs
+    Decompiler Switch Analysis               236.013 secs
+    Demangler GNU                              7.500 secs
+    Disassemble                                0.006 secs
+    Disassemble Entry Points                  61.296 secs
+    Embedded Media                             0.594 secs
+    External Entry References                  0.015 secs
+    Function Start Search                      8.318 secs
+    Function Start Search After Code           5.148 secs
+    Function Start Search After Data           3.701 secs
+    Function Start Search delayed - One Time   0.012 secs
+    GCC Exception Handlers                    71.119 secs
+    Non-Returning Functions - Discovered    2812.570 secs
+    Non-Returning Functions - Known            0.009 secs
+    Reference                                 61.043 secs
+    Shared Return Calls                       25.922 secs
+    Stack                                    470.665 secs
+    Subroutine References                     16.975 secs
+-----------------------------------------------------
+     Total Time   4433 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///home/hatch/workspace/mobilekick-apk/apktool-out/lib/arm64-v8a/libil2cpp.so (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/hatch/workspace/mobilekick-apk/ghidra-scripts/DecompileAll.java (HeadlessAnalyzer)  
+WARN  Decompiling 0171a000, pcode error at 0171a000: Unable to disassemble EXTERNAL block location: 0171a000 (DecompileCallback)  
+WARN  Decompiling 0171a008, pcode error at 0171a008: Unable to disassemble EXTERNAL block location: 0171a008 (DecompileCallback)  
+WARN  Decompiling 0171a010, pcode error at 0171a010: Unable to disassemble EXTERNAL block location: 0171a010 (DecompileCallback)  
+WARN  Decompiling 0171a018, pcode error at 0171a018: Unable to disassemble EXTERNAL block location: 0171a018 (DecompileCallback)  
+WARN  Decompiling 0171a020, pcode error at 0171a020: Unable to disassemble EXTERNAL block location: 0171a020 (DecompileCallback)  
+WARN  Decompiling 0171a028, pcode error at 0171a028: Unable to disassemble EXTERNAL block location: 0171a028 (DecompileCallback)  
+WARN  Decompiling 0171a030, pcode error at 0171a030: Unable to disassemble EXTERNAL block location: 0171a030 (DecompileCallback)  
+WARN  Decompiling 0171a038, pcode error at 0171a038: Unable to disassemble EXTERNAL block location: 0171a038 (DecompileCallback)  
+WARN  Decompiling 0171a040, pcode error at 0171a040: Unable to disassemble EXTERNAL block location: 0171a040 (DecompileCallback)  
+WARN  Decompiling 0171a048, pcode error at 0171a048: Unable to disassemble EXTERNAL block location: 0171a048 (DecompileCallback)  
+WARN  Decompiling 0171a050, pcode error at 0171a050: Unable to disassemble EXTERNAL block location: 0171a050 (DecompileCallback)  
+WARN  Decompiling 0171a058, pcode error at 0171a058: Unable to disassemble EXTERNAL block location: 0171a058 (DecompileCallback)  
+WARN  Decompiling 0171a060, pcode error at 0171a060: Unable to disassemble EXTERNAL block location: 0171a060 (DecompileCallback)  
+WARN  Decompiling 0171a068, pcode error at 0171a068: Unable to disassemble EXTERNAL block location: 0171a068 (DecompileCallback)  
+WARN  Decompiling 0171a070, pcode error at 0171a070: Unable to disassemble EXTERNAL block location: 0171a070 (DecompileCallback)  
+WARN  Decompiling 0171a078, pcode error at 0171a078: Unable to disassemble EXTERNAL block location: 0171a078 (DecompileCallback)  
+WARN  Decompiling 0171a080, pcode error at 0171a080: Unable to disassemble EXTERNAL block location: 0171a080 (DecompileCallback)  
+WARN  Decompiling 0171a088, pcode error at 0171a088: Unable to disassemble EXTERNAL block location: 0171a088 (DecompileCallback)  
+WARN  Decompiling 0171a090, pcode error at 0171a090: Unable to disassemble EXTERNAL block location: 0171a090 (DecompileCallback)  
+WARN  Decompiling 0171a098, pcode error at 0171a098: Unable to disassemble EXTERNAL block location: 0171a098 (DecompileCallback)  
+WARN  Decompiling 0171a0a0, pcode error at 0171a0a0: Unable to disassemble EXTERNAL block location: 0171a0a0 (DecompileCallback)  
+WARN  Decompiling 0171a0a8, pcode error at 0171a0a8: Unable to disassemble EXTERNAL block location: 0171a0a8 (DecompileCallback)  
+WARN  Decompiling 0171a0b0, pcode error at 0171a0b0: Unable to disassemble EXTERNAL block location: 0171a0b0 (DecompileCallback)  
+WARN  Decompiling 0171a0b8, pcode error at 0171a0b8: Unable to disassemble EXTERNAL block location: 0171a0b8 (DecompileCallback)  
+WARN  Decompiling 0171a0c0, pcode error at 0171a0c0: Unable to disassemble EXTERNAL block location: 0171a0c0 (DecompileCallback)  
+WARN  Decompiling 0171a0c8, pcode error at 0171a0c8: Unable to disassemble EXTERNAL block location: 0171a0c8 (DecompileCallback)  
+WARN  Decompiling 0171a0d0, pcode error at 0171a0d0: Unable to disassemble EXTERNAL block location: 0171a0d0 (DecompileCallback)  
+WARN  Decompiling 0171a0d8, pcode error at 0171a0d8: Unable to disassemble EXTERNAL block location: 0171a0d8 (DecompileCallback)  
+WARN  Decompiling 0171a0e0, pcode error at 0171a0e0: Unable to disassemble EXTERNAL block location: 0171a0e0 (DecompileCallback)  
+WARN  Decompiling 0171a0e8, pcode error at 0171a0e8: Unable to disassemble EXTERNAL block location: 0171a0e8 (DecompileCallback)  
+WARN  Decompiling 0171a0f0, pcode error at 0171a0f0: Unable to disassemble EXTERNAL block location: 0171a0f0 (DecompileCallback)  
+WARN  Decompiling 0171a0f8, pcode error at 0171a0f8: Unable to disassemble EXTERNAL block location: 0171a0f8 (DecompileCallback)  
+WARN  Decompiling 0171a100, pcode error at 0171a100: Unable to disassemble EXTERNAL block location: 0171a100 (DecompileCallback)  
+WARN  Decompiling 0171a108, pcode error at 0171a108: Unable to disassemble EXTERNAL block location: 0171a108 (DecompileCallback)  
+WARN  Decompiling 0171a110, pcode error at 0171a110: Unable to disassemble EXTERNAL block location: 0171a110 (DecompileCallback)  
+WARN  Decompiling 0171a118, pcode error at 0171a118: Unable to disassemble EXTERNAL block location: 0171a118 (DecompileCallback)  
+WARN  Decompiling 0171a120, pcode error at 0171a120: Unable to disassemble EXTERNAL block location: 0171a120 (DecompileCallback)  
+WARN  Decompiling 0171a128, pcode error at 0171a128: Unable to disassemble EXTERNAL block location: 0171a128 (DecompileCallback)  
+WARN  Decompiling 0171a130, pcode error at 0171a130: Unable to disassemble EXTERNAL block location: 0171a130 (DecompileCallback)  
+WARN  Decompiling 0171a138, pcode error at 0171a138: Unable to disassemble EXTERNAL block location: 0171a138 (DecompileCallback)  
+WARN  Decompiling 0171a140, pcode error at 0171a140: Unable to disassemble EXTERNAL block location: 0171a140 (DecompileCallback)  
+WARN  Decompiling 0171a148, pcode error at 0171a148: Unable to disassemble EXTERNAL block location: 0171a148 (DecompileCallback)  
+WARN  Decompiling 0171a150, pcode error at 0171a150: Unable to disassemble EXTERNAL block location: 0171a150 (DecompileCallback)  
+WARN  Decompiling 0171a158, pcode error at 0171a158: Unable to disassemble EXTERNAL block location: 0171a158 (DecompileCallback)  
+WARN  Decompiling 0171a160, pcode error at 0171a160: Unable to disassemble EXTERNAL block location: 0171a160 (DecompileCallback)  
+WARN  Decompiling 0171a168, pcode error at 0171a168: Unable to disassemble EXTERNAL block location: 0171a168 (DecompileCallback)  
+WARN  Decompiling 0171a170, pcode error at 0171a170: Unable to disassemble EXTERNAL block location: 0171a170 (DecompileCallback)  
+WARN  Decompiling 0171a178, pcode error at 0171a178: Unable to disassemble EXTERNAL block location: 0171a178 (DecompileCallback)  
+WARN  Decompiling 0171a180, pcode error at 0171a180: Unable to disassemble EXTERNAL block location: 0171a180 (DecompileCallback)  
+WARN  Decompiling 0171a188, pcode error at 0171a188: Unable to disassemble EXTERNAL block location: 0171a188 (DecompileCallback)  
+WARN  Decompiling 0171a190, pcode error at 0171a190: Unable to disassemble EXTERNAL block location: 0171a190 (DecompileCallback)  
+WARN  Decompiling 0171a1a0, pcode error at 0171a1a0: Unable to disassemble EXTERNAL block location: 0171a1a0 (DecompileCallback)  
+WARN  Decompiling 0171a1a8, pcode error at 0171a1a8: Unable to disassemble EXTERNAL block location: 0171a1a8 (DecompileCallback)  
+WARN  Decompiling 0171a1b0, pcode error at 0171a1b0: Unable to disassemble EXTERNAL block location: 0171a1b0 (DecompileCallback)  
+WARN  Decompiling 0171a1b8, pcode error at 0171a1b8: Unable to disassemble EXTERNAL block location: 0171a1b8 (DecompileCallback)  
+WARN  Decompiling 0171a1c0, pcode error at 0171a1c0: Unable to disassemble EXTERNAL block location: 0171a1c0 (DecompileCallback)  
+WARN  Decompiling 0171a1c8, pcode error at 0171a1c8: Unable to disassemble EXTERNAL block location: 0171a1c8 (DecompileCallback)  
+WARN  Decompiling 0171a1d0, pcode error at 0171a1d0: Unable to disassemble EXTERNAL block location: 0171a1d0 (DecompileCallback)  
+WARN  Decompiling 0171a1d8, pcode error at 0171a1d8: Unable to disassemble EXTERNAL block location: 0171a1d8 (DecompileCallback)  
+WARN  Decompiling 0171a1e0, pcode error at 0171a1e0: Unable to disassemble EXTERNAL block location: 0171a1e0 (DecompileCallback)  
+WARN  Decompiling 0171a1e8, pcode error at 0171a1e8: Unable to disassemble EXTERNAL block location: 0171a1e8 (DecompileCallback)  
+WARN  Decompiling 0171a1f0, pcode error at 0171a1f0: Unable to disassemble EXTERNAL block location: 0171a1f0 (DecompileCallback)  
+WARN  Decompiling 0171a1f8, pcode error at 0171a1f8: Unable to disassemble EXTERNAL block location: 0171a1f8 (DecompileCallback)  
+WARN  Decompiling 0171a200, pcode error at 0171a200: Unable to disassemble EXTERNAL block location: 0171a200 (DecompileCallback)  
+WARN  Decompiling 0171a208, pcode error at 0171a208: Unable to disassemble EXTERNAL block location: 0171a208 (DecompileCallback)  
+WARN  Decompiling 0171a210, pcode error at 0171a210: Unable to disassemble EXTERNAL block location: 0171a210 (DecompileCallback)  
+WARN  Decompiling 0171a218, pcode error at 0171a218: Unable to disassemble EXTERNAL block location: 0171a218 (DecompileCallback)  
+WARN  Decompiling 0171a220, pcode error at 0171a220: Unable to disassemble EXTERNAL block location: 0171a220 (DecompileCallback)  
+WARN  Decompiling 0171a228, pcode error at 0171a228: Unable to disassemble EXTERNAL block location: 0171a228 (DecompileCallback)  
+WARN  Decompiling 0171a230, pcode error at 0171a230: Unable to disassemble EXTERNAL block location: 0171a230 (DecompileCallback)  
+WARN  Decompiling 0171a238, pcode error at 0171a238: Unable to disassemble EXTERNAL block location: 0171a238 (DecompileCallback)  
+WARN  Decompiling 0171a240, pcode error at 0171a240: Unable to disassemble EXTERNAL block location: 0171a240 (DecompileCallback)  
+WARN  Decompiling 0171a248, pcode error at 0171a248: Unable to disassemble EXTERNAL block location: 0171a248 (DecompileCallback)  
+WARN  Decompiling 0171a250, pcode error at 0171a250: Unable to disassemble EXTERNAL block location: 0171a250 (DecompileCallback)  
+WARN  Decompiling 0171a258, pcode error at 0171a258: Unable to disassemble EXTERNAL block location: 0171a258 (DecompileCallback)  
+WARN  Decompiling 0171a260, pcode error at 0171a260: Unable to disassemble EXTERNAL block location: 0171a260 (DecompileCallback)  
+WARN  Decompiling 0171a268, pcode error at 0171a268: Unable to disassemble EXTERNAL block location: 0171a268 (DecompileCallback)  
+WARN  Decompiling 0171a270, pcode error at 0171a270: Unable to disassemble EXTERNAL block location: 0171a270 (DecompileCallback)  
+WARN  Decompiling 0171a278, pcode error at 0171a278: Unable to disassemble EXTERNAL block location: 0171a278 (DecompileCallback)  
+WARN  Decompiling 0171a280, pcode error at 0171a280: Unable to disassemble EXTERNAL block location: 0171a280 (DecompileCallback)  
+WARN  Decompiling 0171a288, pcode error at 0171a288: Unable to disassemble EXTERNAL block location: 0171a288 (DecompileCallback)  
+WARN  Decompiling 0171a290, pcode error at 0171a290: Unable to disassemble EXTERNAL block location: 0171a290 (DecompileCallback)  
+WARN  Decompiling 0171a298, pcode error at 0171a298: Unable to disassemble EXTERNAL block location: 0171a298 (DecompileCallback)  
+WARN  Decompiling 0171a2a0, pcode error at 0171a2a0: Unable to disassemble EXTERNAL block location: 0171a2a0 (DecompileCallback)  
+WARN  Decompiling 0171a2a8, pcode error at 0171a2a8: Unable to disassemble EXTERNAL block location: 0171a2a8 (DecompileCallback)  
+WARN  Decompiling 0171a2b0, pcode error at 0171a2b0: Unable to disassemble EXTERNAL block location: 0171a2b0 (DecompileCallback)  
+WARN  Decompiling 0171a2b8, pcode error at 0171a2b8: Unable to disassemble EXTERNAL block location: 0171a2b8 (DecompileCallback)  
+WARN  Decompiling 0171a2c0, pcode error at 0171a2c0: Unable to disassemble EXTERNAL block location: 0171a2c0 (DecompileCallback)  
+WARN  Decompiling 0171a2c8, pcode error at 0171a2c8: Unable to disassemble EXTERNAL block location: 0171a2c8 (DecompileCallback)  
+WARN  Decompiling 0171a2d0, pcode error at 0171a2d0: Unable to disassemble EXTERNAL block location: 0171a2d0 (DecompileCallback)  
+WARN  Decompiling 0171a2d8, pcode error at 0171a2d8: Unable to disassemble EXTERNAL block location: 0171a2d8 (DecompileCallback)  
+WARN  Decompiling 0171a2e0, pcode error at 0171a2e0: Unable to disassemble EXTERNAL block location: 0171a2e0 (DecompileCallback)  
+WARN  Decompiling 0171a2e8, pcode error at 0171a2e8: Unable to disassemble EXTERNAL block location: 0171a2e8 (DecompileCallback)  
+WARN  Decompiling 0171a2f0, pcode error at 0171a2f0: Unable to disassemble EXTERNAL block location: 0171a2f0 (DecompileCallback)  
+WARN  Decompiling 0171a2f8, pcode error at 0171a2f8: Unable to disassemble EXTERNAL block location: 0171a2f8 (DecompileCallback)  
+WARN  Decompiling 0171a300, pcode error at 0171a300: Unable to disassemble EXTERNAL block location: 0171a300 (DecompileCallback)  
+WARN  Decompiling 0171a308, pcode error at 0171a308: Unable to disassemble EXTERNAL block location: 0171a308 (DecompileCallback)  
+WARN  Decompiling 0171a310, pcode error at 0171a310: Unable to disassemble EXTERNAL block location: 0171a310 (DecompileCallback)  
+WARN  Decompiling 0171a318, pcode error at 0171a318: Unable to disassemble EXTERNAL block location: 0171a318 (DecompileCallback)  
+WARN  Decompiling 0171a320, pcode error at 0171a320: Unable to disassemble EXTERNAL block location: 0171a320 (DecompileCallback)  
+WARN  Decompiling 0171a328, pcode error at 0171a328: Unable to disassemble EXTERNAL block location: 0171a328 (DecompileCallback)  
+WARN  Decompiling 0171a330, pcode error at 0171a330: Unable to disassemble EXTERNAL block location: 0171a330 (DecompileCallback)  
+WARN  Decompiling 0171a338, pcode error at 0171a338: Unable to disassemble EXTERNAL block location: 0171a338 (DecompileCallback)  
+WARN  Decompiling 0171a340, pcode error at 0171a340: Unable to disassemble EXTERNAL block location: 0171a340 (DecompileCallback)  
+WARN  Decompiling 0171a348, pcode error at 0171a348: Unable to disassemble EXTERNAL block location: 0171a348 (DecompileCallback)  
+WARN  Decompiling 0171a350, pcode error at 0171a350: Unable to disassemble EXTERNAL block location: 0171a350 (DecompileCallback)  
+WARN  Decompiling 0171a358, pcode error at 0171a358: Unable to disassemble EXTERNAL block location: 0171a358 (DecompileCallback)  
+WARN  Decompiling 0171a360, pcode error at 0171a360: Unable to disassemble EXTERNAL block location: 0171a360 (DecompileCallback)  
+WARN  Decompiling 0171a368, pcode error at 0171a368: Unable to disassemble EXTERNAL block location: 0171a368 (DecompileCallback)  
+WARN  Decompiling 0171a370, pcode error at 0171a370: Unable to disassemble EXTERNAL block location: 0171a370 (DecompileCallback)  
+WARN  Decompiling 0171a378, pcode error at 0171a378: Unable to disassemble EXTERNAL block location: 0171a378 (DecompileCallback)  
+WARN  Decompiling 0171a380, pcode error at 0171a380: Unable to disassemble EXTERNAL block location: 0171a380 (DecompileCallback)  
+WARN  Decompiling 0171a388, pcode error at 0171a388: Unable to disassemble EXTERNAL block location: 0171a388 (DecompileCallback)  
+WARN  Decompiling 0171a390, pcode error at 0171a390: Unable to disassemble EXTERNAL block location: 0171a390 (DecompileCallback)  
+WARN  Decompiling 0171a3a0, pcode error at 0171a3a0: Unable to disassemble EXTERNAL block location: 0171a3a0 (DecompileCallback)  
+WARN  Decompiling 0171a3a8, pcode error at 0171a3a8: Unable to disassemble EXTERNAL block location: 0171a3a8 (DecompileCallback)  
+WARN  Decompiling 0171a3b0, pcode error at 0171a3b0: Unable to disassemble EXTERNAL block location: 0171a3b0 (DecompileCallback)  
+WARN  Decompiling 0171a3b8, pcode error at 0171a3b8: Unable to disassemble EXTERNAL block location: 0171a3b8 (DecompileCallback)  
+WARN  Decompiling 0171a3c0, pcode error at 0171a3c0: Unable to disassemble EXTERNAL block location: 0171a3c0 (DecompileCallback)  
+WARN  Decompiling 0171a3c8, pcode error at 0171a3c8: Unable to disassemble EXTERNAL block location: 0171a3c8 (DecompileCallback)  
+WARN  Decompiling 0171a3d0, pcode error at 0171a3d0: Unable to disassemble EXTERNAL block location: 0171a3d0 (DecompileCallback)  
+WARN  Decompiling 0171a3d8, pcode error at 0171a3d8: Unable to disassemble EXTERNAL block location: 0171a3d8 (DecompileCallback)  
+WARN  Decompiling 0171a3e0, pcode error at 0171a3e0: Unable to disassemble EXTERNAL block location: 0171a3e0 (DecompileCallback)  
+WARN  Decompiling 0171a3e8, pcode error at 0171a3e8: Unable to disassemble EXTERNAL block location: 0171a3e8 (DecompileCallback)  
+WARN  Decompiling 0171a3f0, pcode error at 0171a3f0: Unable to disassemble EXTERNAL block location: 0171a3f0 (DecompileCallback)  
+WARN  Decompiling 0171a3f8, pcode error at 0171a3f8: Unable to disassemble EXTERNAL block location: 0171a3f8 (DecompileCallback)  
+WARN  Decompiling 0171a400, pcode error at 0171a400: Unable to disassemble EXTERNAL block location: 0171a400 (DecompileCallback)  
+WARN  Decompiling 0171a408, pcode error at 0171a408: Unable to disassemble EXTERNAL block location: 0171a408 (DecompileCallback)  
+WARN  Decompiling 0171a410, pcode error at 0171a410: Unable to disassemble EXTERNAL block location: 0171a410 (DecompileCallback)  
+WARN  Decompiling 0171a418, pcode error at 0171a418: Unable to disassemble EXTERNAL block location: 0171a418 (DecompileCallback)  
+WARN  Decompiling 0171a420, pcode error at 0171a420: Unable to disassemble EXTERNAL block location: 0171a420 (DecompileCallback)  
+WARN  Decompiling 0171a428, pcode error at 0171a428: Unable to disassemble EXTERNAL block location: 0171a428 (DecompileCallback)  
+WARN  Decompiling 0171a430, pcode error at 0171a430: Unable to disassemble EXTERNAL block location: 0171a430 (DecompileCallback)  
+WARN  Decompiling 0171a438, pcode error at 0171a438: Unable to disassemble EXTERNAL block location: 0171a438 (DecompileCallback)  
+WARN  Decompiling 0171a440, pcode error at 0171a440: Unable to disassemble EXTERNAL block location: 0171a440 (DecompileCallback)  
+WARN  Decompiling 0171a448, pcode error at 0171a448: Unable to disassemble EXTERNAL block location: 0171a448 (DecompileCallback)  
+WARN  Decompiling 0171a450, pcode error at 0171a450: Unable to disassemble EXTERNAL block location: 0171a450 (DecompileCallback)  
+WARN  Decompiling 0171a458, pcode error at 0171a458: Unable to disassemble EXTERNAL block location: 0171a458 (DecompileCallback)  
+WARN  Decompiling 0171a460, pcode error at 0171a460: Unable to disassemble EXTERNAL block location: 0171a460 (DecompileCallback)  
+WARN  Decompiling 0171a468, pcode error at 0171a468: Unable to disassemble EXTERNAL block location: 0171a468 (DecompileCallback)  
+WARN  Decompiling 0171a470, pcode error at 0171a470: Unable to disassemble EXTERNAL block location: 0171a470 (DecompileCallback)  
+WARN  Decompiling 0171a478, pcode error at 0171a478: Unable to disassemble EXTERNAL block location: 0171a478 (DecompileCallback)  
+WARN  Decompiling 0171a480, pcode error at 0171a480: Unable to disassemble EXTERNAL block location: 0171a480 (DecompileCallback)  
+WARN  Decompiling 0171a488, pcode error at 0171a488: Unable to disassemble EXTERNAL block location: 0171a488 (DecompileCallback)  
+WARN  Decompiling 0171a490, pcode error at 0171a490: Unable to disassemble EXTERNAL block location: 0171a490 (DecompileCallback)  
+WARN  Decompiling 0171a498, pcode error at 0171a498: Unable to disassemble EXTERNAL block location: 0171a498 (DecompileCallback)  
+WARN  Decompiling 0171a4a0, pcode error at 0171a4a0: Unable to disassemble EXTERNAL block location: 0171a4a0 (DecompileCallback)  
+WARN  Decompiling 0171a4a8, pcode error at 0171a4a8: Unable to disassemble EXTERNAL block location: 0171a4a8 (DecompileCallback)  
+WARN  Decompiling 0171a4b0, pcode error at 0171a4b0: Unable to disassemble EXTERNAL block location: 0171a4b0 (DecompileCallback)  
+WARN  Decompiling 0171a4b8, pcode error at 0171a4b8: Unable to disassemble EXTERNAL block location: 0171a4b8 (DecompileCallback)  
+WARN  Decompiling 0171a4c0, pcode error at 0171a4c0: Unable to disassemble EXTERNAL block location: 0171a4c0 (DecompileCallback)  
+WARN  Decompiling 0171a4c8, pcode error at 0171a4c8: Unable to disassemble EXTERNAL block location: 0171a4c8 (DecompileCallback)  
+WARN  Decompiling 0171a4d0, pcode error at 0171a4d0: Unable to disassemble EXTERNAL block location: 0171a4d0 (DecompileCallback)  
+WARN  Decompiling 0171a4d8, pcode error at 0171a4d8: Unable to disassemble EXTERNAL block location: 0171a4d8 (DecompileCallback)  
+WARN  Decompiling 0171a4e0, pcode error at 0171a4e0: Unable to disassemble EXTERNAL block location: 0171a4e0 (DecompileCallback)  
+WARN  Decompiling 0171a4e8, pcode error at 0171a4e8: Unable to disassemble EXTERNAL block location: 0171a4e8 (DecompileCallback)  
+WARN  Decompiling 0171a4f0, pcode error at 0171a4f0: Unable to disassemble EXTERNAL block location: 0171a4f0 (DecompileCallback)  
+WARN  Decompiling 0171a4f8, pcode error at 0171a4f8: Unable to disassemble EXTERNAL block location: 0171a4f8 (DecompileCallback)  
+WARN  Decompiling 0171a500, pcode error at 0171a500: Unable to disassemble EXTERNAL block location: 0171a500 (DecompileCallback)  
+WARN  Decompiling 0171a508, pcode error at 0171a508: Unable to disassemble EXTERNAL block location: 0171a508 (DecompileCallback)  
+WARN  Decompiling 0171a510, pcode error at 0171a510: Unable to disassemble EXTERNAL block location: 0171a510 (DecompileCallback)  
+WARN  Decompiling 0171a518, pcode error at 0171a518: Unable to disassemble EXTERNAL block location: 0171a518 (DecompileCallback)  
+WARN  Decompiling 0171a520, pcode error at 0171a520: Unable to disassemble EXTERNAL block location: 0171a520 (DecompileCallback)  
+WARN  Decompiling 0171a528, pcode error at 0171a528: Unable to disassemble EXTERNAL block location: 0171a528 (DecompileCallback)  
+WARN  Decompiling 0171a530, pcode error at 0171a530: Unable to disassemble EXTERNAL block location: 0171a530 (DecompileCallback)  
+WARN  Decompiling 0171a538, pcode error at 0171a538: Unable to disassemble EXTERNAL block location: 0171a538 (DecompileCallback)  
+WARN  Decompiling 0171a540, pcode error at 0171a540: Unable to disassemble EXTERNAL block location: 0171a540 (DecompileCallback)  
+WARN  Decompiling 0171a548, pcode error at 0171a548: Unable to disassemble EXTERNAL block location: 0171a548 (DecompileCallback)  
+WARN  Decompiling 0171a550, pcode error at 0171a550: Unable to disassemble EXTERNAL block location: 0171a550 (DecompileCallback)  
+WARN  Decompiling 0171a558, pcode error at 0171a558: Unable to disassemble EXTERNAL block location: 0171a558 (DecompileCallback)  
+WARN  Decompiling 0171a560, pcode error at 0171a560: Unable to disassemble EXTERNAL block location: 0171a560 (DecompileCallback)  
+WARN  Decompiling 0171a568, pcode error at 0171a568: Unable to disassemble EXTERNAL block location: 0171a568 (DecompileCallback)  
+WARN  Decompiling 0171a570, pcode error at 0171a570: Unable to disassemble EXTERNAL block location: 0171a570 (DecompileCallback)  
+WARN  Decompiling 0171a578, pcode error at 0171a578: Unable to disassemble EXTERNAL block location: 0171a578 (DecompileCallback)  
+WARN  Decompiling 0171a580, pcode error at 0171a580: Unable to disassemble EXTERNAL block location: 0171a580 (DecompileCallback)  
+WARN  Decompiling 0171a588, pcode error at 0171a588: Unable to disassemble EXTERNAL block location: 0171a588 (DecompileCallback)  
+WARN  Decompiling 0171a590, pcode error at 0171a590: Unable to disassemble EXTERNAL block location: 0171a590 (DecompileCallback)  
+WARN  Decompiling 0171a598, pcode error at 0171a598: Unable to disassemble EXTERNAL block location: 0171a598 (DecompileCallback)  
+WARN  Decompiling 0171a5a0, pcode error at 0171a5a0: Unable to disassemble EXTERNAL block location: 0171a5a0 (DecompileCallback)  
+WARN  Decompiling 0171a5a8, pcode error at 0171a5a8: Unable to disassemble EXTERNAL block location: 0171a5a8 (DecompileCallback)  
+WARN  Decompiling 0171a5b0, pcode error at 0171a5b0: Unable to disassemble EXTERNAL block location: 0171a5b0 (DecompileCallback)  
+WARN  Decompiling 0171a5c0, pcode error at 0171a5c0: Unable to disassemble EXTERNAL block location: 0171a5c0 (DecompileCallback)  
+WARN  Decompiling 0171a5c8, pcode error at 0171a5c8: Unable to disassemble EXTERNAL block location: 0171a5c8 (DecompileCallback)  
+WARN  Decompiling 0171a5d0, pcode error at 0171a5d0: Unable to disassemble EXTERNAL block location: 0171a5d0 (DecompileCallback)  
+WARN  Decompiling 0171a5d8, pcode error at 0171a5d8: Unable to disassemble EXTERNAL block location: 0171a5d8 (DecompileCallback)  
+WARN  Decompiling 0171a5e0, pcode error at 0171a5e0: Unable to disassemble EXTERNAL block location: 0171a5e0 (DecompileCallback)  
+WARN  Decompiling 0171a5e8, pcode error at 0171a5e8: Unable to disassemble EXTERNAL block location: 0171a5e8 (DecompileCallback)  
+WARN  Decompiling 0171a5f0, pcode error at 0171a5f0: Unable to disassemble EXTERNAL block location: 0171a5f0 (DecompileCallback)  
+WARN  Decompiling 0171a5f8, pcode error at 0171a5f8: Unable to disassemble EXTERNAL block location: 0171a5f8 (DecompileCallback)  
+WARN  Decompiling 0171a600, pcode error at 0171a600: Unable to disassemble EXTERNAL block location: 0171a600 (DecompileCallback)  
+WARN  Decompiling 0171a608, pcode error at 0171a608: Unable to disassemble EXTERNAL block location: 0171a608 (DecompileCallback)  
+WARN  Decompiling 0171a610, pcode error at 0171a610: Unable to disassemble EXTERNAL block location: 0171a610 (DecompileCallback)  
+WARN  Decompiling 0171a618, pcode error at 0171a618: Unable to disassemble EXTERNAL block location: 0171a618 (DecompileCallback)  
+WARN  Decompiling 0171a620, pcode error at 0171a620: Unable to disassemble EXTERNAL block location: 0171a620 (DecompileCallback)  
+WARN  Decompiling 0171a628, pcode error at 0171a628: Unable to disassemble EXTERNAL block location: 0171a628 (DecompileCallback)  
+WARN  Decompiling 0171a630, pcode error at 0171a630: Unable to disassemble EXTERNAL block location: 0171a630 (DecompileCallback)  
+WARN  Decompiling 0171a638, pcode error at 0171a638: Unable to disassemble EXTERNAL block location: 0171a638 (DecompileCallback)  
+WARN  Decompiling 0171a640, pcode error at 0171a640: Unable to disassemble EXTERNAL block location: 0171a640 (DecompileCallback)  
+WARN  Decompiling 0171a648, pcode error at 0171a648: Unable to disassemble EXTERNAL block location: 0171a648 (DecompileCallback)  
+WARN  Decompiling 0171a650, pcode error at 0171a650: Unable to disassemble EXTERNAL block location: 0171a650 (DecompileCallback)  
+WARN  Decompiling 0171a658, pcode error at 0171a658: Unable to disassemble EXTERNAL block location: 0171a658 (DecompileCallback)  
+WARN  Decompiling 0171a660, pcode error at 0171a660: Unable to disassemble EXTERNAL block location: 0171a660 (DecompileCallback)  
+WARN  Decompiling 0171a668, pcode error at 0171a668: Unable to disassemble EXTERNAL block location: 0171a668 (DecompileCallback)  
+WARN  Decompiling 0171a670, pcode error at 0171a670: Unable to disassemble EXTERNAL block location: 0171a670 (DecompileCallback)  
+WARN  Decompiling 0171a678, pcode error at 0171a678: Unable to disassemble EXTERNAL block location: 0171a678 (DecompileCallback)  
+WARN  Decompiling 0171a680, pcode error at 0171a680: Unable to disassemble EXTERNAL block location: 0171a680 (DecompileCallback)  
+WARN  Decompiling 0171a688, pcode error at 0171a688: Unable to disassemble EXTERNAL block location: 0171a688 (DecompileCallback)  
+WARN  Decompiling 0171a690, pcode error at 0171a690: Unable to disassemble EXTERNAL block location: 0171a690 (DecompileCallback)  
+WARN  Decompiling 0171a698, pcode error at 0171a698: Unable to disassemble EXTERNAL block location: 0171a698 (DecompileCallback)  
+WARN  Decompiling 0171a6a0, pcode error at 0171a6a0: Unable to disassemble EXTERNAL block location: 0171a6a0 (DecompileCallback)  
+WARN  Decompiling 0171a6a8, pcode error at 0171a6a8: Unable to disassemble EXTERNAL block location: 0171a6a8 (DecompileCallback)  
+INFO  DecompileAll.java> DECOMPILED ok=53333 fail=1 (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///home/hatch/workspace/mobilekick-apk/apktool-out/lib/arm64-v8a/libil2cpp.so (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///home/hatch/workspace/mobilekick-apk/apktool-out/lib/arm64-v8a/libil2cpp.so (HeadlessAnalyzer)  
+INFO  REPORT: Save succeeded for: /libil2cpp.so (libil2cpp-arm64-v8a:/libil2cpp.so) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

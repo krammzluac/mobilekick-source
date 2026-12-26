@@ -1,0 +1,57 @@
+package com.google.android.gms.internal.drive;
+
+import androidx.core.view.MotionEventCompat;
+
+/* JADX INFO: loaded from: classes.dex */
+final class zzmt {
+    static String zzc(zzjc zzjcVar) {
+        zzmu zzmuVar = new zzmu(zzjcVar);
+        StringBuilder sb = new StringBuilder(zzmuVar.size());
+        for (int i = 0; i < zzmuVar.size(); i++) {
+            byte bZzs = zzmuVar.zzs(i);
+            switch (bZzs) {
+                case 7:
+                    sb.append("\\a");
+                    break;
+                case 8:
+                    sb.append("\\b");
+                    break;
+                case 9:
+                    sb.append("\\t");
+                    break;
+                case 10:
+                    sb.append("\\n");
+                    break;
+                case 11:
+                    sb.append("\\v");
+                    break;
+                case MotionEventCompat.AXIS_RX /* 12 */:
+                    sb.append("\\f");
+                    break;
+                case 13:
+                    sb.append("\\r");
+                    break;
+                case MotionEventCompat.AXIS_GENERIC_3 /* 34 */:
+                    sb.append("\\\"");
+                    break;
+                case MotionEventCompat.AXIS_GENERIC_8 /* 39 */:
+                    sb.append("\\'");
+                    break;
+                case 92:
+                    sb.append("\\\\");
+                    break;
+                default:
+                    if (bZzs < 32 || bZzs > 126) {
+                        sb.append('\\');
+                        sb.append((char) (((bZzs >>> 6) & 3) + 48));
+                        sb.append((char) (((bZzs >>> 3) & 7) + 48));
+                        sb.append((char) ((bZzs & 7) + 48));
+                    } else {
+                        sb.append((char) bZzs);
+                    }
+                    break;
+            }
+        }
+        return sb.toString();
+    }
+}

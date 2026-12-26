@@ -1,0 +1,33 @@
+version: 2.11.1
+apkFileName: com.rasugames.mk_1.0.29.apk
+isFrameworkApk: false
+usesFramework:
+  ids:
+  - 1
+  tag: null
+sdkInfo:
+  minSdkVersion: 19
+  targetSdkVersion: 30
+packageInfo:
+  forcedPackageId: 127
+  renameManifestPackage: null
+versionInfo:
+  versionCode: 29
+  versionName: 1.0.29
+sharedLibrary: false
+sparseResources: false
+compactEntries: false
+doNotCompress:
+- arsc
+- png
+- assets/bin/Data/10a00d28b59bca649a1fe044a38049b1.resource
+- assets/bin/Data/5bdd8b43d1582fe479c67f86b565f3a4.resource
+- assets/bin/Data/7bcaa72775f575e43a4fd95e6faf824e.resource
+- assets/bin/Data/92627fde6f1603741b33fc1fea2b0a9a.resource
+- assets/bin/Data/a9d985df4d0be654da127c7332a84935.resource
+- assets/bin/Data/ed6de821b7e20a94fb2ae53b04dc98af.resource
+- assets/bin/Data/sharedassets0.resource
+- assets/bin/Data/sharedassets1.resource
+- assets/bin/Data/sharedassets2.resource
+- assets/bin/Data/sharedassets3.resource
+- assets/bin/Data/sharedassets4.resource

@@ -1,0 +1,54 @@
+package com.google.android.gms.games.internal.player;
+
+import android.net.Uri;
+import android.os.Parcel;
+import android.os.Parcelable;
+import com.google.android.gms.common.internal.safeparcel.SafeParcelReader;
+
+/* JADX INFO: compiled from: com.google.android.gms:play-services-games@@19.0.0 */
+/* JADX INFO: loaded from: classes.dex */
+public final class zzc implements Parcelable.Creator<MostRecentGameInfoEntity> {
+    @Override // android.os.Parcelable.Creator
+    public final /* synthetic */ MostRecentGameInfoEntity[] newArray(int i) {
+        return new MostRecentGameInfoEntity[i];
+    }
+
+    @Override // android.os.Parcelable.Creator
+    public final /* synthetic */ MostRecentGameInfoEntity createFromParcel(Parcel parcel) {
+        int iValidateObjectHeader = SafeParcelReader.validateObjectHeader(parcel);
+        long j = 0;
+        Uri uri = null;
+        Uri uri2 = null;
+        Uri uri3 = null;
+        String strCreateString = null;
+        String strCreateString2 = null;
+        while (parcel.dataPosition() < iValidateObjectHeader) {
+            int header = SafeParcelReader.readHeader(parcel);
+            switch (SafeParcelReader.getFieldId(header)) {
+                case 1:
+                    strCreateString2 = SafeParcelReader.createString(parcel, header);
+                    break;
+                case 2:
+                    strCreateString = SafeParcelReader.createString(parcel, header);
+                    break;
+                case 3:
+                    j = SafeParcelReader.readLong(parcel, header);
+                    break;
+                case 4:
+                    uri3 = (Uri) SafeParcelReader.createParcelable(parcel, header, Uri.CREATOR);
+                    break;
+                case 5:
+                    uri2 = (Uri) SafeParcelReader.createParcelable(parcel, header, Uri.CREATOR);
+                    break;
+                case 6:
+                    uri = (Uri) SafeParcelReader.createParcelable(parcel, header, Uri.CREATOR);
+                    break;
+                default:
+                    SafeParcelReader.skipUnknownField(parcel, header);
+                    break;
+            }
+        }
+        SafeParcelReader.ensureAtEnd(parcel, iValidateObjectHeader);
+        return new MostRecentGameInfoEntity(strCreateString2, strCreateString, j, uri3, uri2, uri);
+    }
+}

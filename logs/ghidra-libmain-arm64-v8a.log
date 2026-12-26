@@ -1,0 +1,117 @@
+openjdk version "21.0.13.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS, mixed mode)
+INFO  Using log config file: jar:file:/home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /root/.config/ghidra/ghidra_11.3.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /root/.config/ghidra/ghidra_11.3.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (11384 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (SSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (ApplicationTrustManagerFactory)  
+INFO  Headless startup complete (41782 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 57 extension points (18 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/Jython/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /home/hatch/workspace/mobilekick-apk/ghidra-scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating temporary project: /home/hatch/workspace/mobilekick-apk/native-analysis/ghidra-proj/libmain-arm64-v8a (HeadlessAnalyzer)  
+INFO  Creating project: /home/hatch/workspace/mobilekick-apk/native-analysis/ghidra-proj/libmain-arm64-v8a (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: /home/hatch/workspace/mobilekick-apk/native-analysis/ghidra-proj/libmain-arm64-v8a (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///home/hatch/workspace/mobilekick-apk/apktool-out/lib/arm64-v8a/libmain.so (HeadlessAnalyzer)  
+INFO  Using Loader: Executable and Linking Format (ELF) (AutoImporter)  
+INFO  Using Language/Compiler: AARCH64:LE:64:v8A:default (AutoImporter)  
+INFO  Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64] (AutoImporter)  
+INFO  Additional info:
+Loading file:///home/hatch/workspace/mobilekick-apk/apktool-out/lib/arm64-v8a/libmain.so?MD5=f759983a2947c21f9980289246d82308...
+Failed to markup ELF Note at 001001c8: data conflict
+------------------------------------------------
+
+Linking the External Programs of 'libmain.so' to imported libraries...
+  [liblog.so] -> not found in project
+  [libstdc++.so] -> not found in project
+  [libm.so] -> not found in project
+  [libdl.so] -> not found in project
+  [libc.so] -> not found in project
+------------------------------------------------
+
+Resolving External Symbols of [/libmain.so] - 10 unresolved symbols, no external libraries configured - skipping
+ (AutoImporter)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///home/hatch/workspace/mobilekick-apk/apktool-out/lib/arm64-v8a/libmain.so (HeadlessAnalyzer)  
+INFO  DWARF external debug information found: ExternalDebugInfo [filename=libmain.dbg.so, crc=47c3a280, hash=dfeaba3b824754f525aa58ae8824762012ba7da7] (ExternalDebugFileSectionProvider)  
+INFO  Unable to find DWARF information, skipping DWARF analysis (DWARFAnalyzer)  
+INFO  Packed database cache: /var/tmp/root-ghidra/packed-db-cache (PackedDatabaseCache)  
+INFO  Applied data type archive: generic_clib_64 (ApplyDataArchiveAnalyzer)  
+INFO  -----------------------------------------------------
+    AARCH64 ELF PLT Thunks                     1.412 secs
+    ASCII Strings                              5.104 secs
+    Apply Data Archives                       54.974 secs
+    Basic Constant Reference Analyzer          3.020 secs
+    Call Convention ID                         0.009 secs
+    Call-Fixup Installer                       0.014 secs
+    Create Address Tables                      0.011 secs
+    Create Function                            0.000 secs
+    DWARF                                      0.269 secs
+    Data Reference                             0.100 secs
+    Decompiler Switch Analysis                 0.030 secs
+    Demangler GNU                              0.487 secs
+    Disassemble Entry Points                   1.215 secs
+    Embedded Media                             0.185 secs
+    External Entry References                  0.000 secs
+    Function Start Search                      2.164 secs
+    Function Start Search After Code           0.006 secs
+    Function Start Search After Data           0.004 secs
+    Function Start Search delayed - One Time   0.015 secs
+    GCC Exception Handlers                     0.607 secs
+    Non-Returning Functions - Discovered       0.074 secs
+    Non-Returning Functions - Known            0.080 secs
+    Reference                                  0.279 secs
+    Shared Return Calls                        0.183 secs
+    Stack                                      1.378 secs
+    Subroutine References                      0.043 secs
+-----------------------------------------------------
+     Total Time   71 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///home/hatch/workspace/mobilekick-apk/apktool-out/lib/arm64-v8a/libmain.so (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/hatch/workspace/mobilekick-apk/ghidra-scripts/DecompileAll.java (HeadlessAnalyzer)  
+WARN  Decompiling 00111000, pcode error at 00111000: Unable to disassemble EXTERNAL block location: 00111000 (DecompileCallback)  
+WARN  Decompiling 00111008, pcode error at 00111008: Unable to disassemble EXTERNAL block location: 00111008 (DecompileCallback)  
+WARN  Decompiling 00111010, pcode error at 00111010: Unable to disassemble EXTERNAL block location: 00111010 (DecompileCallback)  
+WARN  Decompiling 00111018, pcode error at 00111018: Unable to disassemble EXTERNAL block location: 00111018 (DecompileCallback)  
+WARN  Decompiling 00111020, pcode error at 00111020: Unable to disassemble EXTERNAL block location: 00111020 (DecompileCallback)  
+WARN  Decompiling 00111028, pcode error at 00111028: Unable to disassemble EXTERNAL block location: 00111028 (DecompileCallback)  
+WARN  Decompiling 00111030, pcode error at 00111030: Unable to disassemble EXTERNAL block location: 00111030 (DecompileCallback)  
+WARN  Decompiling 00111038, pcode error at 00111038: Unable to disassemble EXTERNAL block location: 00111038 (DecompileCallback)  
+WARN  Decompiling 00111040, pcode error at 00111040: Unable to disassemble EXTERNAL block location: 00111040 (DecompileCallback)  
+WARN  Decompiling 00111048, pcode error at 00111048: Unable to disassemble EXTERNAL block location: 00111048 (DecompileCallback)  
+INFO  DecompileAll.java> DECOMPILED ok=25 fail=0 (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///home/hatch/workspace/mobilekick-apk/apktool-out/lib/arm64-v8a/libmain.so (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///home/hatch/workspace/mobilekick-apk/apktool-out/lib/arm64-v8a/libmain.so (HeadlessAnalyzer)  
+INFO  REPORT: Save succeeded for: /libmain.so (libmain-arm64-v8a:/libmain.so) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

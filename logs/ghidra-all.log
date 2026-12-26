@@ -1,0 +1,3 @@
+SKIP armeabi-v7a libmain
+SKIP arm64-v8a libmain
+=== arm64-v8a libil2cpp Fri Dec 25 10:25:02 UTC 2026 ===

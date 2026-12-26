@@ -1,0 +1,25 @@
+package com.google.android.gms.common.internal;
+
+import android.os.Bundle;
+import androidx.annotation.Nullable;
+import com.google.android.gms.common.api.internal.ConnectionCallbacks;
+
+/* JADX INFO: compiled from: com.google.android.gms:play-services-base@@17.1.0 */
+/* JADX INFO: loaded from: classes.dex */
+final class zaf implements BaseGmsClient.BaseConnectionCallbacks {
+    private final /* synthetic */ ConnectionCallbacks zaou;
+
+    zaf(ConnectionCallbacks connectionCallbacks) {
+        this.zaou = connectionCallbacks;
+    }
+
+    @Override // com.google.android.gms.common.internal.BaseGmsClient.BaseConnectionCallbacks
+    public final void onConnected(@Nullable Bundle bundle) {
+        this.zaou.onConnected(bundle);
+    }
+
+    @Override // com.google.android.gms.common.internal.BaseGmsClient.BaseConnectionCallbacks
+    public final void onConnectionSuspended(int i) {
+        this.zaou.onConnectionSuspended(i);
+    }
+}

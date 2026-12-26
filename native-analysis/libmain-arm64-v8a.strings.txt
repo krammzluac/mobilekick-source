@@ -1,0 +1,54 @@
+__cxa_finalize
+JNI_OnLoad
+__stack_chk_fail
+dlclose
+dlerror
+dlopen
+malloc
+memcpy
+snprintf
+liblog.so
+libstdc++.so
+libm.so
+libdl.so
+libc.so
+_edata
+__bss_start
+__bss_start__
+__bss_end__
+__end__
+libmain.so
+com/unity3d/player/NativeLoader
+(Ljava/lang/String;)Z
+unload
+libunity.so
+Unable to retrieve Java VM
+Unable to load library: %s [%s]
+JNI_OnLoad
+Unsupported VM version
+JNI_OnUnload
+Android
+4479499
+GCC: (GNU) 4.9.x 20150123 (prerelease)
+Android clang version 5.0.300080  (based on LLVM 5.0.300080)
+Unity Technologies
+2018.4.36f1_6cd387d23174libmain.dbg.so
+.shstrtab
+.note.gnu.build-id
+.dynsym
+.dynstr
+.gnu.version
+.gnu.version_r
+.rela.dyn
+.rela.plt
+.rodata
+.eh_frame_hdr
+.eh_frame
+.note.android.ident
+.init_array
+.fini_array
+.dynamic
+.got.plt
+.comment
+.note.unity
+.gnu_debuglink

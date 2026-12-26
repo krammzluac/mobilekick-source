@@ -1,0 +1,132 @@
+Android
+4479499
+__cxa_finalize
+libc.so
+libmain.so
+__cxa_atexit
+JNI_OnLoad
+__aeabi_memcpy
+__aeabi_unwind_cpp_pr0
+__aeabi_unwind_cpp_pr1
+__stack_chk_fail
+__stack_chk_guard
+dlclose
+libdl.so
+dlerror
+dlopen
+malloc
+snprintf
+__errno
+strtol
+memchr
+pthread_once
+memcmp
+strlen
+memmem
+strcmp
+_edata
+__bss_start
+memcpy
+__aeabi_unwind_cpp_pr2
+__gnu_Unwind_Find_exidx
+__gnu_Unwind_Restore_VFP_D
+__gnu_Unwind_Restore_VFP
+__gnu_Unwind_Restore_VFP_D_16_to_31
+__gnu_Unwind_Restore_WMMXD
+__gnu_Unwind_Restore_WMMXC
+restore_core_regs
+_Unwind_GetCFA
+__gnu_Unwind_RaiseException
+__gnu_Unwind_ForcedUnwind
+__gnu_Unwind_Resume
+__gnu_Unwind_Resume_or_Rethrow
+_Unwind_Complete
+_Unwind_DeleteException
+_Unwind_VRS_Get
+_Unwind_VRS_Set
+__gnu_Unwind_Backtrace
+__cxa_begin_cleanup
+__cxa_type_match
+__gnu_unwind_execute
+__cxa_call_unexpected
+_Unwind_VRS_Pop
+__gnu_Unwind_Save_VFP_D
+__gnu_Unwind_Save_VFP
+__gnu_Unwind_Save_VFP_D_16_to_31
+__gnu_Unwind_Save_WMMXD
+__gnu_Unwind_Save_WMMXC
+__restore_core_regs
+___Unwind_RaiseException
+_Unwind_RaiseException
+___Unwind_Resume
+_Unwind_Resume
+___Unwind_Resume_or_Rethrow
+_Unwind_Resume_or_Rethrow
+___Unwind_ForcedUnwind
+_Unwind_ForcedUnwind
+___Unwind_Backtrace
+_Unwind_Backtrace
+__gnu_unwind_frame
+_Unwind_GetRegionStart
+_Unwind_GetLanguageSpecificData
+_Unwind_GetDataRelBase
+_Unwind_GetTextRelBase
+liblog.so
+libstdc++.so
+libm.so
+com/unity3d/player/NativeLoader
+libunity.so
+JNI_OnLoad
+Unsupported VM version
+Unable to load library: %s [%s]
+JNI_OnUnload
+/proc/cpuinfo
+/sys/devices/system/cpu/present
+/sys/devices/system/cpu/possible
+CPU architecture
+Processor
+libc.so
+getauxval
+Features
+libc.so
+getauxval
+(Ljava/lang/String;)Z
+unload
+Unable to retrieve Java VM
+CPU implementer
+CPU variant
+CPU part
+CPU revision
+Hardware
+Goldfish
+vfpv3d16
+iwmmxt
+/proc/self/auxv
+GCC: (GNU) 4.9.x 20150123 (prerelease)
+Android clang version 5.0.300080  (based on LLVM 5.0.300080)
+gold 1.12
+cortex-a8
+Unity Technologies
+2018.4.36f1_6cd387d23174libmain.dbg.so
+.shstrtab
+.note.android.ident
+.note.gnu.build-id
+.dynsym
+.dynstr
+.gnu.version
+.gnu.version_d
+.gnu.version_r
+.rel.dyn
+.rel.plt
+.ARM.exidx
+.ARM.extab
+.rodata
+.fini_array
+.data.rel.ro
+.init_array
+.dynamic
+.comment
+.note.gnu.gold-version
+.ARM.attributes
+.note.unity
+.gnu_debuglink

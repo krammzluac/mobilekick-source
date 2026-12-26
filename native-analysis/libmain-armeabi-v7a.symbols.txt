@@ -1,0 +1,79 @@
+
+Symbol table '.dynsym' contains 76 entries:
+   Num:    Value  Size Type    Bind   Vis      Ndx Name
+     0: 00000000     0 NOTYPE  LOCAL  DEFAULT  UND 
+     1: 00000000     0 FUNC    GLOBAL DEFAULT  UND __cxa_finalize@LIBC (2)
+     2: 00000000     0 FUNC    GLOBAL DEFAULT  UND __cxa_atexit@LIBC (2)
+     3: 00001394   176 FUNC    GLOBAL DEFAULT   12 JNI_OnLoad
+     4: 00000000     0 FUNC    GLOBAL DEFAULT  UND __aeabi_memcpy
+     5: 00003538     8 FUNC    GLOBAL DEFAULT   12 __aeabi_unwind_cpp_pr0
+     6: 00003540     8 FUNC    WEAK   DEFAULT   12 __aeabi_unwind_cpp_pr1
+     7: 00000000     0 FUNC    GLOBAL DEFAULT  UND __stack_chk_fail@LIBC (2)
+     8: 00000000     0 OBJECT  GLOBAL DEFAULT  UND __stack_chk_guard@LIBC (2)
+     9: 00000000     0 FUNC    GLOBAL DEFAULT  UND dlclose@LIBC (3)
+    10: 00000000     0 FUNC    GLOBAL DEFAULT  UND dlerror@LIBC (3)
+    11: 00000000     0 FUNC    GLOBAL DEFAULT  UND dlopen@LIBC (3)
+    12: 00000000     0 FUNC    GLOBAL DEFAULT  UND dlsym@LIBC (3)
+    13: 00000000     0 FUNC    GLOBAL DEFAULT  UND free@LIBC (2)
+    14: 00000000     0 FUNC    GLOBAL DEFAULT  UND malloc@LIBC (2)
+    15: 00000000     0 FUNC    GLOBAL DEFAULT  UND snprintf@LIBC (2)
+    16: 00000000     0 FUNC    GLOBAL DEFAULT  UND __errno@LIBC (2)
+    17: 00000000     0 FUNC    GLOBAL DEFAULT  UND strtol@LIBC (2)
+    18: 00000000     0 FUNC    GLOBAL DEFAULT  UND close@LIBC (2)
+    19: 00000000     0 FUNC    GLOBAL DEFAULT  UND read@LIBC (2)
+    20: 00000000     0 FUNC    GLOBAL DEFAULT  UND memchr@LIBC (2)
+    21: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_once@LIBC (2)
+    22: 00000000     0 FUNC    GLOBAL DEFAULT  UND memcmp@LIBC (2)
+    23: 00000000     0 FUNC    GLOBAL DEFAULT  UND strlen@LIBC (2)
+    24: 00000000     0 FUNC    GLOBAL DEFAULT  UND memmem@LIBC (2)
+    25: 00000000     0 FUNC    GLOBAL DEFAULT  UND strcmp@LIBC (2)
+    26: 00000000     0 FUNC    GLOBAL DEFAULT  UND open@LIBC (2)
+    27: 00006100     0 NOTYPE  GLOBAL DEFAULT  ABS _edata
+    28: 00006124     0 NOTYPE  GLOBAL DEFAULT  ABS _end
+    29: 00006100     0 NOTYPE  GLOBAL DEFAULT  ABS __bss_start
+    30: 00000000     0 FUNC    GLOBAL DEFAULT  UND memcpy@LIBC (2)
+    31: 00000000     0 FUNC    GLOBAL DEFAULT  UND abort@LIBC (2)
+    32: 00003548     8 FUNC    WEAK   DEFAULT   12 __aeabi_unwind_cpp_pr2
+    33: 00000000     0 FUNC    WEAK   DEFAULT  UND __gnu_Unwind_Find_exidx
+    34: 000038d4     0 FUNC    GLOBAL DEFAULT   12 __gnu_Unwind_Restore_VFP_D
+    35: 000038c4     0 FUNC    GLOBAL DEFAULT   12 __gnu_Unwind_Restore_VFP
+    36: 000038e4     0 FUNC    GLOBAL DEFAULT   12 __gnu_Unwind_Restore_VFP_D_16_to_31
+    37: 000038f4     0 FUNC    GLOBAL DEFAULT   12 __gnu_Unwind_Restore_WMMXD
+    38: 0000397c     0 FUNC    GLOBAL DEFAULT   12 __gnu_Unwind_Restore_WMMXC
+    39: 000038b0    20 FUNC    GLOBAL DEFAULT   12 restore_core_regs
+    40: 00002e00     8 FUNC    GLOBAL DEFAULT   12 _Unwind_GetCFA
+    41: 00002e08   164 FUNC    GLOBAL DEFAULT   12 __gnu_Unwind_RaiseException
+    42: 00002eac    28 FUNC    GLOBAL DEFAULT   12 __gnu_Unwind_ForcedUnwind
+    43: 00002ec8   116 FUNC    GLOBAL DEFAULT   12 __gnu_Unwind_Resume
+    44: 00002f3c    32 FUNC    GLOBAL DEFAULT   12 __gnu_Unwind_Resume_or_Rethrow
+    45: 00002f5c     4 FUNC    GLOBAL DEFAULT   12 _Unwind_Complete
+    46: 00002f60    24 FUNC    GLOBAL DEFAULT   12 _Unwind_DeleteException
+    47: 00002f78    92 FUNC    GLOBAL DEFAULT   12 _Unwind_VRS_Get
+    48: 00002ffc    92 FUNC    GLOBAL DEFAULT   12 _Unwind_VRS_Set
+    49: 00003084   200 FUNC    GLOBAL DEFAULT   12 __gnu_Unwind_Backtrace
+    50: 00000000     0 NOTYPE  WEAK   DEFAULT  UND __cxa_begin_cleanup
+    51: 00000000     0 NOTYPE  WEAK   DEFAULT  UND __cxa_type_match
+    52: 00003ae4   920 FUNC    GLOBAL DEFAULT   12 __gnu_unwind_execute
+    53: 00000000     0 NOTYPE  WEAK   DEFAULT  UND __cxa_call_unexpected
+    54: 00003550   864 FUNC    GLOBAL DEFAULT   12 _Unwind_VRS_Pop
+    55: 000038dc     0 FUNC    GLOBAL DEFAULT   12 __gnu_Unwind_Save_VFP_D
+    56: 000038cc     0 FUNC    GLOBAL DEFAULT   12 __gnu_Unwind_Save_VFP
+    57: 000038ec     0 FUNC    GLOBAL DEFAULT   12 __gnu_Unwind_Save_VFP_D_16_to_31
+    58: 00003938     0 FUNC    GLOBAL DEFAULT   12 __gnu_Unwind_Save_WMMXD
+    59: 00003990     0 FUNC    GLOBAL DEFAULT   12 __gnu_Unwind_Save_WMMXC
+    60: 000038b0    20 FUNC    GLOBAL DEFAULT   12 __restore_core_regs
+    61: 000039a4    36 FUNC    GLOBAL DEFAULT   12 ___Unwind_RaiseException
+    62: 000039a4    36 FUNC    GLOBAL DEFAULT   12 _Unwind_RaiseException
+    63: 000039c8    36 FUNC    GLOBAL DEFAULT   12 ___Unwind_Resume
+    64: 000039c8    36 FUNC    GLOBAL DEFAULT   12 _Unwind_Resume
+    65: 000039ec    36 FUNC    GLOBAL DEFAULT   12 ___Unwind_Resume_or_Rethrow
+    66: 000039ec    36 FUNC    GLOBAL DEFAULT   12 _Unwind_Resume_or_Rethrow
+    67: 00003a10    36 FUNC    GLOBAL DEFAULT   12 ___Unwind_ForcedUnwind
+    68: 00003a10    36 FUNC    GLOBAL DEFAULT   12 _Unwind_ForcedUnwind
+    69: 00003a34    36 FUNC    GLOBAL DEFAULT   12 ___Unwind_Backtrace
+    70: 00003a34    36 FUNC    GLOBAL DEFAULT   12 _Unwind_Backtrace
+    71: 00003e7c    64 FUNC    GLOBAL DEFAULT   12 __gnu_unwind_frame
+    72: 00003ebc    16 FUNC    GLOBAL DEFAULT   12 _Unwind_GetRegionStart
+    73: 00003ecc    28 FUNC    GLOBAL DEFAULT   12 _Unwind_GetLanguageSpecificData
+    74: 00003ee8     8 FUNC    GLOBAL DEFAULT   12 _Unwind_GetDataRelBase
+    75: 00003ef0     8 FUNC    GLOBAL DEFAULT   12 _Unwind_GetTextRelBase

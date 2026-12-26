@@ -1,0 +1,405 @@
+Picked up JAVA_TOOL_OPTIONS: -Djava.io.tmpdir=/home/hatch/workspace/mobilekick-apk/tmp-libunity-arm64-v8a -Xmx1200m
+Picked up JAVA_TOOL_OPTIONS: -Djava.io.tmpdir=/home/hatch/workspace/mobilekick-apk/tmp-libunity-arm64-v8a -Xmx1200m
+Picked up JAVA_TOOL_OPTIONS: -Djava.io.tmpdir=/home/hatch/workspace/mobilekick-apk/tmp-libunity-arm64-v8a -Xmx1200m
+openjdk version "21.0.13.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS, mixed mode)
+INFO  Using log config file: jar:file:/home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /root/.config/ghidra/ghidra_11.3.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /root/.config/ghidra/ghidra_11.3.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (4688 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (SSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (ApplicationTrustManagerFactory)  
+INFO  Headless startup complete (17417 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 57 extension points (18 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/Jython/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /home/hatch/workspace/mobilekick-apk/ghidra-scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/hatch/workspace/nezuko-apk/ghidra_11.3.2_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating temporary project: /home/hatch/workspace/mobilekick-apk/native-analysis/ghidra-proj-libunity-arm64-v8a/libunity-arm64-v8a (HeadlessAnalyzer)  
+INFO  Creating project: /home/hatch/workspace/mobilekick-apk/native-analysis/ghidra-proj-libunity-arm64-v8a/libunity-arm64-v8a (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: /home/hatch/workspace/mobilekick-apk/native-analysis/ghidra-proj-libunity-arm64-v8a/libunity-arm64-v8a (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///home/hatch/workspace/mobilekick-apk/apktool-out/lib/arm64-v8a/libunity.so (HeadlessAnalyzer)  
+INFO  Using Loader: Executable and Linking Format (ELF) (AutoImporter)  
+INFO  Using Language/Compiler: AARCH64:LE:64:v8A:default (AutoImporter)  
+INFO  Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64] (AutoImporter)  
+INFO  Additional info:
+Loading file:///home/hatch/workspace/mobilekick-apk/apktool-out/lib/arm64-v8a/libunity.so?MD5=62cb29640428ed40fdfba1b10f51a14e...
+Failed to markup ELF Note at 001001c8: data conflict
+------------------------------------------------
+
+Linking the External Programs of 'libunity.so' to imported libraries...
+  [libmain.so] -> not found in project
+  [libc.so] -> not found in project
+  [libm.so] -> not found in project
+  [libandroid.so] -> not found in project
+  [libdl.so] -> not found in project
+  [liblog.so] -> not found in project
+  [libGLESv2.so] -> not found in project
+  [libstdc++.so] -> not found in project
+  [libz.so] -> not found in project
+  [libEGL.so] -> not found in project
+------------------------------------------------
+
+Resolving External Symbols of [/libunity.so] - 286 unresolved symbols, no external libraries configured - skipping
+ (AutoImporter)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///home/hatch/workspace/mobilekick-apk/apktool-out/lib/arm64-v8a/libunity.so (HeadlessAnalyzer)  
+INFO  DWARF external debug information found: ExternalDebugInfo [filename=libunity.sym.so, crc=3a9c75d5, hash=346bb2574246e9ffcff27a29157c396152be9dea] (ExternalDebugFileSectionProvider)  
+INFO  Unable to find DWARF information, skipping DWARF analysis (DWARFAnalyzer)  
+ERROR Invalid PNG data at 00c9dbc0 (PngDataType)  
+INFO  Packed database cache: /var/tmp/root-ghidra/packed-db-cache (PackedDatabaseCache)  
+INFO  Applied data type archive: generic_clib_64 (ApplyDataArchiveAnalyzer)  
+INFO  -----------------------------------------------------
+    AARCH64 ELF PLT Thunks                     2.031 secs
+    ASCII Strings                              8.769 secs
+    Apply Data Archives                        7.900 secs
+    Basic Constant Reference Analyzer        500.288 secs
+    Call Convention ID                         1.902 secs
+    Call-Fixup Installer                       3.427 secs
+    Create Address Tables                     16.983 secs
+    Create Address Tables - One Time           6.163 secs
+    Create Function                            2.054 secs
+    DWARF                                      0.167 secs
+    Data Reference                            15.721 secs
+    Decompiler Switch Analysis               321.559 secs
+    Demangler GNU                              5.512 secs
+    Disassemble                                4.019 secs
+    Disassemble Entry Points                 607.922 secs
+    Embedded Media                             1.673 secs
+    External Entry References                  0.089 secs
+    Function Start Search                      4.333 secs
+    Function Start Search After Code           5.588 secs
+    Function Start Search After Data           5.001 secs
+    Function Start Search delayed - One Time   0.405 secs
+    GCC Exception Handlers                   120.607 secs
+    Non-Returning Functions - Discovered      54.481 secs
+    Non-Returning Functions - Known            0.029 secs
+    Reference                                 25.434 secs
+    Shared Return Calls                       38.022 secs
+    Stack                                    508.397 secs
+    Subroutine References                     25.541 secs
+    Subroutine References - One Time           0.003 secs
+-----------------------------------------------------
+     Total Time   2294 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///home/hatch/workspace/mobilekick-apk/apktool-out/lib/arm64-v8a/libunity.so (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/hatch/workspace/mobilekick-apk/ghidra-scripts/DecompileAll.java (HeadlessAnalyzer)  
+WARN  Decompiling 01043000, pcode error at 01043000: Unable to disassemble EXTERNAL block location: 01043000 (DecompileCallback)  
+WARN  Decompiling 01043008, pcode error at 01043008: Unable to disassemble EXTERNAL block location: 01043008 (DecompileCallback)  
+WARN  Decompiling 01043010, pcode error at 01043010: Unable to disassemble EXTERNAL block location: 01043010 (DecompileCallback)  
+WARN  Decompiling 01043018, pcode error at 01043018: Unable to disassemble EXTERNAL block location: 01043018 (DecompileCallback)  
+WARN  Decompiling 01043020, pcode error at 01043020: Unable to disassemble EXTERNAL block location: 01043020 (DecompileCallback)  
+WARN  Decompiling 01043028, pcode error at 01043028: Unable to disassemble EXTERNAL block location: 01043028 (DecompileCallback)  
+WARN  Decompiling 01043030, pcode error at 01043030: Unable to disassemble EXTERNAL block location: 01043030 (DecompileCallback)  
+WARN  Decompiling 01043038, pcode error at 01043038: Unable to disassemble EXTERNAL block location: 01043038 (DecompileCallback)  
+WARN  Decompiling 01043040, pcode error at 01043040: Unable to disassemble EXTERNAL block location: 01043040 (DecompileCallback)  
+WARN  Decompiling 01043048, pcode error at 01043048: Unable to disassemble EXTERNAL block location: 01043048 (DecompileCallback)  
+WARN  Decompiling 01043050, pcode error at 01043050: Unable to disassemble EXTERNAL block location: 01043050 (DecompileCallback)  
+WARN  Decompiling 01043058, pcode error at 01043058: Unable to disassemble EXTERNAL block location: 01043058 (DecompileCallback)  
+WARN  Decompiling 01043060, pcode error at 01043060: Unable to disassemble EXTERNAL block location: 01043060 (DecompileCallback)  
+WARN  Decompiling 01043068, pcode error at 01043068: Unable to disassemble EXTERNAL block location: 01043068 (DecompileCallback)  
+WARN  Decompiling 01043070, pcode error at 01043070: Unable to disassemble EXTERNAL block location: 01043070 (DecompileCallback)  
+WARN  Decompiling 01043078, pcode error at 01043078: Unable to disassemble EXTERNAL block location: 01043078 (DecompileCallback)  
+WARN  Decompiling 01043080, pcode error at 01043080: Unable to disassemble EXTERNAL block location: 01043080 (DecompileCallback)  
+WARN  Decompiling 01043088, pcode error at 01043088: Unable to disassemble EXTERNAL block location: 01043088 (DecompileCallback)  
+WARN  Decompiling 01043090, pcode error at 01043090: Unable to disassemble EXTERNAL block location: 01043090 (DecompileCallback)  
+WARN  Decompiling 01043098, pcode error at 01043098: Unable to disassemble EXTERNAL block location: 01043098 (DecompileCallback)  
+WARN  Decompiling 010430a0, pcode error at 010430a0: Unable to disassemble EXTERNAL block location: 010430a0 (DecompileCallback)  
+WARN  Decompiling 010430a8, pcode error at 010430a8: Unable to disassemble EXTERNAL block location: 010430a8 (DecompileCallback)  
+WARN  Decompiling 010430b0, pcode error at 010430b0: Unable to disassemble EXTERNAL block location: 010430b0 (DecompileCallback)  
+WARN  Decompiling 010430b8, pcode error at 010430b8: Unable to disassemble EXTERNAL block location: 010430b8 (DecompileCallback)  
+WARN  Decompiling 010430c0, pcode error at 010430c0: Unable to disassemble EXTERNAL block location: 010430c0 (DecompileCallback)  
+WARN  Decompiling 010430c8, pcode error at 010430c8: Unable to disassemble EXTERNAL block location: 010430c8 (DecompileCallback)  
+WARN  Decompiling 010430d0, pcode error at 010430d0: Unable to disassemble EXTERNAL block location: 010430d0 (DecompileCallback)  
+WARN  Decompiling 010430d8, pcode error at 010430d8: Unable to disassemble EXTERNAL block location: 010430d8 (DecompileCallback)  
+WARN  Decompiling 010430e0, pcode error at 010430e0: Unable to disassemble EXTERNAL block location: 010430e0 (DecompileCallback)  
+WARN  Decompiling 010430e8, pcode error at 010430e8: Unable to disassemble EXTERNAL block location: 010430e8 (DecompileCallback)  
+WARN  Decompiling 010430f0, pcode error at 010430f0: Unable to disassemble EXTERNAL block location: 010430f0 (DecompileCallback)  
+WARN  Decompiling 010430f8, pcode error at 010430f8: Unable to disassemble EXTERNAL block location: 010430f8 (DecompileCallback)  
+WARN  Decompiling 01043100, pcode error at 01043100: Unable to disassemble EXTERNAL block location: 01043100 (DecompileCallback)  
+WARN  Decompiling 01043108, pcode error at 01043108: Unable to disassemble EXTERNAL block location: 01043108 (DecompileCallback)  
+WARN  Decompiling 01043110, pcode error at 01043110: Unable to disassemble EXTERNAL block location: 01043110 (DecompileCallback)  
+WARN  Decompiling 01043118, pcode error at 01043118: Unable to disassemble EXTERNAL block location: 01043118 (DecompileCallback)  
+WARN  Decompiling 01043120, pcode error at 01043120: Unable to disassemble EXTERNAL block location: 01043120 (DecompileCallback)  
+WARN  Decompiling 01043128, pcode error at 01043128: Unable to disassemble EXTERNAL block location: 01043128 (DecompileCallback)  
+WARN  Decompiling 01043130, pcode error at 01043130: Unable to disassemble EXTERNAL block location: 01043130 (DecompileCallback)  
+WARN  Decompiling 01043138, pcode error at 01043138: Unable to disassemble EXTERNAL block location: 01043138 (DecompileCallback)  
+WARN  Decompiling 01043140, pcode error at 01043140: Unable to disassemble EXTERNAL block location: 01043140 (DecompileCallback)  
+WARN  Decompiling 01043148, pcode error at 01043148: Unable to disassemble EXTERNAL block location: 01043148 (DecompileCallback)  
+WARN  Decompiling 01043150, pcode error at 01043150: Unable to disassemble EXTERNAL block location: 01043150 (DecompileCallback)  
+WARN  Decompiling 01043158, pcode error at 01043158: Unable to disassemble EXTERNAL block location: 01043158 (DecompileCallback)  
+WARN  Decompiling 01043160, pcode error at 01043160: Unable to disassemble EXTERNAL block location: 01043160 (DecompileCallback)  
+WARN  Decompiling 01043168, pcode error at 01043168: Unable to disassemble EXTERNAL block location: 01043168 (DecompileCallback)  
+WARN  Decompiling 01043170, pcode error at 01043170: Unable to disassemble EXTERNAL block location: 01043170 (DecompileCallback)  
+WARN  Decompiling 01043178, pcode error at 01043178: Unable to disassemble EXTERNAL block location: 01043178 (DecompileCallback)  
+WARN  Decompiling 01043180, pcode error at 01043180: Unable to disassemble EXTERNAL block location: 01043180 (DecompileCallback)  
+WARN  Decompiling 01043188, pcode error at 01043188: Unable to disassemble EXTERNAL block location: 01043188 (DecompileCallback)  
+WARN  Decompiling 01043190, pcode error at 01043190: Unable to disassemble EXTERNAL block location: 01043190 (DecompileCallback)  
+WARN  Decompiling 01043198, pcode error at 01043198: Unable to disassemble EXTERNAL block location: 01043198 (DecompileCallback)  
+WARN  Decompiling 010431a0, pcode error at 010431a0: Unable to disassemble EXTERNAL block location: 010431a0 (DecompileCallback)  
+WARN  Decompiling 010431a8, pcode error at 010431a8: Unable to disassemble EXTERNAL block location: 010431a8 (DecompileCallback)  
+WARN  Decompiling 010431b0, pcode error at 010431b0: Unable to disassemble EXTERNAL block location: 010431b0 (DecompileCallback)  
+WARN  Decompiling 010431b8, pcode error at 010431b8: Unable to disassemble EXTERNAL block location: 010431b8 (DecompileCallback)  
+WARN  Decompiling 010431c0, pcode error at 010431c0: Unable to disassemble EXTERNAL block location: 010431c0 (DecompileCallback)  
+WARN  Decompiling 010431c8, pcode error at 010431c8: Unable to disassemble EXTERNAL block location: 010431c8 (DecompileCallback)  
+WARN  Decompiling 010431d0, pcode error at 010431d0: Unable to disassemble EXTERNAL block location: 010431d0 (DecompileCallback)  
+WARN  Decompiling 010431d8, pcode error at 010431d8: Unable to disassemble EXTERNAL block location: 010431d8 (DecompileCallback)  
+WARN  Decompiling 010431e0, pcode error at 010431e0: Unable to disassemble EXTERNAL block location: 010431e0 (DecompileCallback)  
+WARN  Decompiling 010431e8, pcode error at 010431e8: Unable to disassemble EXTERNAL block location: 010431e8 (DecompileCallback)  
+WARN  Decompiling 010431f0, pcode error at 010431f0: Unable to disassemble EXTERNAL block location: 010431f0 (DecompileCallback)  
+WARN  Decompiling 010431f8, pcode error at 010431f8: Unable to disassemble EXTERNAL block location: 010431f8 (DecompileCallback)  
+WARN  Decompiling 01043200, pcode error at 01043200: Unable to disassemble EXTERNAL block location: 01043200 (DecompileCallback)  
+WARN  Decompiling 01043208, pcode error at 01043208: Unable to disassemble EXTERNAL block location: 01043208 (DecompileCallback)  
+WARN  Decompiling 01043210, pcode error at 01043210: Unable to disassemble EXTERNAL block location: 01043210 (DecompileCallback)  
+WARN  Decompiling 01043218, pcode error at 01043218: Unable to disassemble EXTERNAL block location: 01043218 (DecompileCallback)  
+WARN  Decompiling 01043220, pcode error at 01043220: Unable to disassemble EXTERNAL block location: 01043220 (DecompileCallback)  
+WARN  Decompiling 01043228, pcode error at 01043228: Unable to disassemble EXTERNAL block location: 01043228 (DecompileCallback)  
+WARN  Decompiling 01043230, pcode error at 01043230: Unable to disassemble EXTERNAL block location: 01043230 (DecompileCallback)  
+WARN  Decompiling 01043238, pcode error at 01043238: Unable to disassemble EXTERNAL block location: 01043238 (DecompileCallback)  
+WARN  Decompiling 01043248, pcode error at 01043248: Unable to disassemble EXTERNAL block location: 01043248 (DecompileCallback)  
+WARN  Decompiling 01043250, pcode error at 01043250: Unable to disassemble EXTERNAL block location: 01043250 (DecompileCallback)  
+WARN  Decompiling 01043258, pcode error at 01043258: Unable to disassemble EXTERNAL block location: 01043258 (DecompileCallback)  
+WARN  Decompiling 01043260, pcode error at 01043260: Unable to disassemble EXTERNAL block location: 01043260 (DecompileCallback)  
+WARN  Decompiling 01043268, pcode error at 01043268: Unable to disassemble EXTERNAL block location: 01043268 (DecompileCallback)  
+WARN  Decompiling 01043270, pcode error at 01043270: Unable to disassemble EXTERNAL block location: 01043270 (DecompileCallback)  
+WARN  Decompiling 01043278, pcode error at 01043278: Unable to disassemble EXTERNAL block location: 01043278 (DecompileCallback)  
+WARN  Decompiling 01043280, pcode error at 01043280: Unable to disassemble EXTERNAL block location: 01043280 (DecompileCallback)  
+WARN  Decompiling 01043288, pcode error at 01043288: Unable to disassemble EXTERNAL block location: 01043288 (DecompileCallback)  
+WARN  Decompiling 01043290, pcode error at 01043290: Unable to disassemble EXTERNAL block location: 01043290 (DecompileCallback)  
+WARN  Decompiling 01043298, pcode error at 01043298: Unable to disassemble EXTERNAL block location: 01043298 (DecompileCallback)  
+WARN  Decompiling 010432a0, pcode error at 010432a0: Unable to disassemble EXTERNAL block location: 010432a0 (DecompileCallback)  
+WARN  Decompiling 010432a8, pcode error at 010432a8: Unable to disassemble EXTERNAL block location: 010432a8 (DecompileCallback)  
+WARN  Decompiling 010432b0, pcode error at 010432b0: Unable to disassemble EXTERNAL block location: 010432b0 (DecompileCallback)  
+WARN  Decompiling 010432b8, pcode error at 010432b8: Unable to disassemble EXTERNAL block location: 010432b8 (DecompileCallback)  
+WARN  Decompiling 010432c0, pcode error at 010432c0: Unable to disassemble EXTERNAL block location: 010432c0 (DecompileCallback)  
+WARN  Decompiling 010432c8, pcode error at 010432c8: Unable to disassemble EXTERNAL block location: 010432c8 (DecompileCallback)  
+WARN  Decompiling 010432d0, pcode error at 010432d0: Unable to disassemble EXTERNAL block location: 010432d0 (DecompileCallback)  
+WARN  Decompiling 010432d8, pcode error at 010432d8: Unable to disassemble EXTERNAL block location: 010432d8 (DecompileCallback)  
+WARN  Decompiling 010432e0, pcode error at 010432e0: Unable to disassemble EXTERNAL block location: 010432e0 (DecompileCallback)  
+WARN  Decompiling 010432e8, pcode error at 010432e8: Unable to disassemble EXTERNAL block location: 010432e8 (DecompileCallback)  
+WARN  Decompiling 010432f0, pcode error at 010432f0: Unable to disassemble EXTERNAL block location: 010432f0 (DecompileCallback)  
+WARN  Decompiling 010432f8, pcode error at 010432f8: Unable to disassemble EXTERNAL block location: 010432f8 (DecompileCallback)  
+WARN  Decompiling 01043300, pcode error at 01043300: Unable to disassemble EXTERNAL block location: 01043300 (DecompileCallback)  
+WARN  Decompiling 01043308, pcode error at 01043308: Unable to disassemble EXTERNAL block location: 01043308 (DecompileCallback)  
+WARN  Decompiling 01043310, pcode error at 01043310: Unable to disassemble EXTERNAL block location: 01043310 (DecompileCallback)  
+WARN  Decompiling 01043318, pcode error at 01043318: Unable to disassemble EXTERNAL block location: 01043318 (DecompileCallback)  
+WARN  Decompiling 01043320, pcode error at 01043320: Unable to disassemble EXTERNAL block location: 01043320 (DecompileCallback)  
+WARN  Decompiling 01043328, pcode error at 01043328: Unable to disassemble EXTERNAL block location: 01043328 (DecompileCallback)  
+WARN  Decompiling 01043330, pcode error at 01043330: Unable to disassemble EXTERNAL block location: 01043330 (DecompileCallback)  
+WARN  Decompiling 01043338, pcode error at 01043338: Unable to disassemble EXTERNAL block location: 01043338 (DecompileCallback)  
+WARN  Decompiling 01043340, pcode error at 01043340: Unable to disassemble EXTERNAL block location: 01043340 (DecompileCallback)  
+WARN  Decompiling 01043348, pcode error at 01043348: Unable to disassemble EXTERNAL block location: 01043348 (DecompileCallback)  
+WARN  Decompiling 01043350, pcode error at 01043350: Unable to disassemble EXTERNAL block location: 01043350 (DecompileCallback)  
+WARN  Decompiling 01043358, pcode error at 01043358: Unable to disassemble EXTERNAL block location: 01043358 (DecompileCallback)  
+WARN  Decompiling 01043360, pcode error at 01043360: Unable to disassemble EXTERNAL block location: 01043360 (DecompileCallback)  
+WARN  Decompiling 01043368, pcode error at 01043368: Unable to disassemble EXTERNAL block location: 01043368 (DecompileCallback)  
+WARN  Decompiling 01043370, pcode error at 01043370: Unable to disassemble EXTERNAL block location: 01043370 (DecompileCallback)  
+WARN  Decompiling 01043378, pcode error at 01043378: Unable to disassemble EXTERNAL block location: 01043378 (DecompileCallback)  
+WARN  Decompiling 01043380, pcode error at 01043380: Unable to disassemble EXTERNAL block location: 01043380 (DecompileCallback)  
+WARN  Decompiling 01043388, pcode error at 01043388: Unable to disassemble EXTERNAL block location: 01043388 (DecompileCallback)  
+WARN  Decompiling 01043390, pcode error at 01043390: Unable to disassemble EXTERNAL block location: 01043390 (DecompileCallback)  
+WARN  Decompiling 01043398, pcode error at 01043398: Unable to disassemble EXTERNAL block location: 01043398 (DecompileCallback)  
+WARN  Decompiling 010433a0, pcode error at 010433a0: Unable to disassemble EXTERNAL block location: 010433a0 (DecompileCallback)  
+WARN  Decompiling 010433a8, pcode error at 010433a8: Unable to disassemble EXTERNAL block location: 010433a8 (DecompileCallback)  
+WARN  Decompiling 010433b0, pcode error at 010433b0: Unable to disassemble EXTERNAL block location: 010433b0 (DecompileCallback)  
+WARN  Decompiling 010433b8, pcode error at 010433b8: Unable to disassemble EXTERNAL block location: 010433b8 (DecompileCallback)  
+WARN  Decompiling 010433c0, pcode error at 010433c0: Unable to disassemble EXTERNAL block location: 010433c0 (DecompileCallback)  
+WARN  Decompiling 010433c8, pcode error at 010433c8: Unable to disassemble EXTERNAL block location: 010433c8 (DecompileCallback)  
+WARN  Decompiling 010433d0, pcode error at 010433d0: Unable to disassemble EXTERNAL block location: 010433d0 (DecompileCallback)  
+WARN  Decompiling 010433d8, pcode error at 010433d8: Unable to disassemble EXTERNAL block location: 010433d8 (DecompileCallback)  
+WARN  Decompiling 010433e0, pcode error at 010433e0: Unable to disassemble EXTERNAL block location: 010433e0 (DecompileCallback)  
+WARN  Decompiling 010433e8, pcode error at 010433e8: Unable to disassemble EXTERNAL block location: 010433e8 (DecompileCallback)  
+WARN  Decompiling 010433f0, pcode error at 010433f0: Unable to disassemble EXTERNAL block location: 010433f0 (DecompileCallback)  
+WARN  Decompiling 010433f8, pcode error at 010433f8: Unable to disassemble EXTERNAL block location: 010433f8 (DecompileCallback)  
+WARN  Decompiling 01043400, pcode error at 01043400: Unable to disassemble EXTERNAL block location: 01043400 (DecompileCallback)  
+WARN  Decompiling 01043408, pcode error at 01043408: Unable to disassemble EXTERNAL block location: 01043408 (DecompileCallback)  
+WARN  Decompiling 01043410, pcode error at 01043410: Unable to disassemble EXTERNAL block location: 01043410 (DecompileCallback)  
+WARN  Decompiling 01043418, pcode error at 01043418: Unable to disassemble EXTERNAL block location: 01043418 (DecompileCallback)  
+WARN  Decompiling 01043420, pcode error at 01043420: Unable to disassemble EXTERNAL block location: 01043420 (DecompileCallback)  
+WARN  Decompiling 01043428, pcode error at 01043428: Unable to disassemble EXTERNAL block location: 01043428 (DecompileCallback)  
+WARN  Decompiling 01043430, pcode error at 01043430: Unable to disassemble EXTERNAL block location: 01043430 (DecompileCallback)  
+WARN  Decompiling 01043438, pcode error at 01043438: Unable to disassemble EXTERNAL block location: 01043438 (DecompileCallback)  
+WARN  Decompiling 01043440, pcode error at 01043440: Unable to disassemble EXTERNAL block location: 01043440 (DecompileCallback)  
+WARN  Decompiling 01043448, pcode error at 01043448: Unable to disassemble EXTERNAL block location: 01043448 (DecompileCallback)  
+WARN  Decompiling 01043450, pcode error at 01043450: Unable to disassemble EXTERNAL block location: 01043450 (DecompileCallback)  
+WARN  Decompiling 01043458, pcode error at 01043458: Unable to disassemble EXTERNAL block location: 01043458 (DecompileCallback)  
+WARN  Decompiling 01043460, pcode error at 01043460: Unable to disassemble EXTERNAL block location: 01043460 (DecompileCallback)  
+WARN  Decompiling 01043468, pcode error at 01043468: Unable to disassemble EXTERNAL block location: 01043468 (DecompileCallback)  
+WARN  Decompiling 01043470, pcode error at 01043470: Unable to disassemble EXTERNAL block location: 01043470 (DecompileCallback)  
+WARN  Decompiling 01043478, pcode error at 01043478: Unable to disassemble EXTERNAL block location: 01043478 (DecompileCallback)  
+WARN  Decompiling 01043480, pcode error at 01043480: Unable to disassemble EXTERNAL block location: 01043480 (DecompileCallback)  
+WARN  Decompiling 01043488, pcode error at 01043488: Unable to disassemble EXTERNAL block location: 01043488 (DecompileCallback)  
+WARN  Decompiling 01043490, pcode error at 01043490: Unable to disassemble EXTERNAL block location: 01043490 (DecompileCallback)  
+WARN  Decompiling 01043498, pcode error at 01043498: Unable to disassemble EXTERNAL block location: 01043498 (DecompileCallback)  
+WARN  Decompiling 010434a0, pcode error at 010434a0: Unable to disassemble EXTERNAL block location: 010434a0 (DecompileCallback)  
+WARN  Decompiling 010434a8, pcode error at 010434a8: Unable to disassemble EXTERNAL block location: 010434a8 (DecompileCallback)  
+WARN  Decompiling 010434b0, pcode error at 010434b0: Unable to disassemble EXTERNAL block location: 010434b0 (DecompileCallback)  
+WARN  Decompiling 010434b8, pcode error at 010434b8: Unable to disassemble EXTERNAL block location: 010434b8 (DecompileCallback)  
+WARN  Decompiling 010434c0, pcode error at 010434c0: Unable to disassemble EXTERNAL block location: 010434c0 (DecompileCallback)  
+WARN  Decompiling 010434c8, pcode error at 010434c8: Unable to disassemble EXTERNAL block location: 010434c8 (DecompileCallback)  
+WARN  Decompiling 010434d0, pcode error at 010434d0: Unable to disassemble EXTERNAL block location: 010434d0 (DecompileCallback)  
+WARN  Decompiling 010434d8, pcode error at 010434d8: Unable to disassemble EXTERNAL block location: 010434d8 (DecompileCallback)  
+WARN  Decompiling 010434e0, pcode error at 010434e0: Unable to disassemble EXTERNAL block location: 010434e0 (DecompileCallback)  
+WARN  Decompiling 010434e8, pcode error at 010434e8: Unable to disassemble EXTERNAL block location: 010434e8 (DecompileCallback)  
+WARN  Decompiling 010434f0, pcode error at 010434f0: Unable to disassemble EXTERNAL block location: 010434f0 (DecompileCallback)  
+WARN  Decompiling 01043500, pcode error at 01043500: Unable to disassemble EXTERNAL block location: 01043500 (DecompileCallback)  
+WARN  Decompiling 01043508, pcode error at 01043508: Unable to disassemble EXTERNAL block location: 01043508 (DecompileCallback)  
+WARN  Decompiling 01043510, pcode error at 01043510: Unable to disassemble EXTERNAL block location: 01043510 (DecompileCallback)  
+WARN  Decompiling 01043518, pcode error at 01043518: Unable to disassemble EXTERNAL block location: 01043518 (DecompileCallback)  
+WARN  Decompiling 01043520, pcode error at 01043520: Unable to disassemble EXTERNAL block location: 01043520 (DecompileCallback)  
+WARN  Decompiling 01043528, pcode error at 01043528: Unable to disassemble EXTERNAL block location: 01043528 (DecompileCallback)  
+WARN  Decompiling 01043530, pcode error at 01043530: Unable to disassemble EXTERNAL block location: 01043530 (DecompileCallback)  
+WARN  Decompiling 01043538, pcode error at 01043538: Unable to disassemble EXTERNAL block location: 01043538 (DecompileCallback)  
+WARN  Decompiling 01043540, pcode error at 01043540: Unable to disassemble EXTERNAL block location: 01043540 (DecompileCallback)  
+WARN  Decompiling 01043548, pcode error at 01043548: Unable to disassemble EXTERNAL block location: 01043548 (DecompileCallback)  
+WARN  Decompiling 01043550, pcode error at 01043550: Unable to disassemble EXTERNAL block location: 01043550 (DecompileCallback)  
+WARN  Decompiling 01043558, pcode error at 01043558: Unable to disassemble EXTERNAL block location: 01043558 (DecompileCallback)  
+WARN  Decompiling 01043560, pcode error at 01043560: Unable to disassemble EXTERNAL block location: 01043560 (DecompileCallback)  
+WARN  Decompiling 01043568, pcode error at 01043568: Unable to disassemble EXTERNAL block location: 01043568 (DecompileCallback)  
+WARN  Decompiling 01043570, pcode error at 01043570: Unable to disassemble EXTERNAL block location: 01043570 (DecompileCallback)  
+WARN  Decompiling 01043578, pcode error at 01043578: Unable to disassemble EXTERNAL block location: 01043578 (DecompileCallback)  
+WARN  Decompiling 01043580, pcode error at 01043580: Unable to disassemble EXTERNAL block location: 01043580 (DecompileCallback)  
+WARN  Decompiling 01043588, pcode error at 01043588: Unable to disassemble EXTERNAL block location: 01043588 (DecompileCallback)  
+WARN  Decompiling 01043590, pcode error at 01043590: Unable to disassemble EXTERNAL block location: 01043590 (DecompileCallback)  
+WARN  Decompiling 01043598, pcode error at 01043598: Unable to disassemble EXTERNAL block location: 01043598 (DecompileCallback)  
+WARN  Decompiling 010435a0, pcode error at 010435a0: Unable to disassemble EXTERNAL block location: 010435a0 (DecompileCallback)  
+WARN  Decompiling 010435a8, pcode error at 010435a8: Unable to disassemble EXTERNAL block location: 010435a8 (DecompileCallback)  
+WARN  Decompiling 010435b0, pcode error at 010435b0: Unable to disassemble EXTERNAL block location: 010435b0 (DecompileCallback)  
+WARN  Decompiling 010435b8, pcode error at 010435b8: Unable to disassemble EXTERNAL block location: 010435b8 (DecompileCallback)  
+WARN  Decompiling 010435c0, pcode error at 010435c0: Unable to disassemble EXTERNAL block location: 010435c0 (DecompileCallback)  
+WARN  Decompiling 010435c8, pcode error at 010435c8: Unable to disassemble EXTERNAL block location: 010435c8 (DecompileCallback)  
+WARN  Decompiling 010435d0, pcode error at 010435d0: Unable to disassemble EXTERNAL block location: 010435d0 (DecompileCallback)  
+WARN  Decompiling 010435d8, pcode error at 010435d8: Unable to disassemble EXTERNAL block location: 010435d8 (DecompileCallback)  
+WARN  Decompiling 010435e0, pcode error at 010435e0: Unable to disassemble EXTERNAL block location: 010435e0 (DecompileCallback)  
+WARN  Decompiling 010435e8, pcode error at 010435e8: Unable to disassemble EXTERNAL block location: 010435e8 (DecompileCallback)  
+WARN  Decompiling 010435f0, pcode error at 010435f0: Unable to disassemble EXTERNAL block location: 010435f0 (DecompileCallback)  
+WARN  Decompiling 010435f8, pcode error at 010435f8: Unable to disassemble EXTERNAL block location: 010435f8 (DecompileCallback)  
+WARN  Decompiling 01043600, pcode error at 01043600: Unable to disassemble EXTERNAL block location: 01043600 (DecompileCallback)  
+WARN  Decompiling 01043608, pcode error at 01043608: Unable to disassemble EXTERNAL block location: 01043608 (DecompileCallback)  
+WARN  Decompiling 01043610, pcode error at 01043610: Unable to disassemble EXTERNAL block location: 01043610 (DecompileCallback)  
+WARN  Decompiling 01043618, pcode error at 01043618: Unable to disassemble EXTERNAL block location: 01043618 (DecompileCallback)  
+WARN  Decompiling 01043620, pcode error at 01043620: Unable to disassemble EXTERNAL block location: 01043620 (DecompileCallback)  
+WARN  Decompiling 01043628, pcode error at 01043628: Unable to disassemble EXTERNAL block location: 01043628 (DecompileCallback)  
+WARN  Decompiling 01043630, pcode error at 01043630: Unable to disassemble EXTERNAL block location: 01043630 (DecompileCallback)  
+WARN  Decompiling 01043638, pcode error at 01043638: Unable to disassemble EXTERNAL block location: 01043638 (DecompileCallback)  
+WARN  Decompiling 01043640, pcode error at 01043640: Unable to disassemble EXTERNAL block location: 01043640 (DecompileCallback)  
+WARN  Decompiling 01043648, pcode error at 01043648: Unable to disassemble EXTERNAL block location: 01043648 (DecompileCallback)  
+WARN  Decompiling 01043650, pcode error at 01043650: Unable to disassemble EXTERNAL block location: 01043650 (DecompileCallback)  
+WARN  Decompiling 01043658, pcode error at 01043658: Unable to disassemble EXTERNAL block location: 01043658 (DecompileCallback)  
+WARN  Decompiling 01043660, pcode error at 01043660: Unable to disassemble EXTERNAL block location: 01043660 (DecompileCallback)  
+WARN  Decompiling 01043668, pcode error at 01043668: Unable to disassemble EXTERNAL block location: 01043668 (DecompileCallback)  
+WARN  Decompiling 01043670, pcode error at 01043670: Unable to disassemble EXTERNAL block location: 01043670 (DecompileCallback)  
+WARN  Decompiling 01043678, pcode error at 01043678: Unable to disassemble EXTERNAL block location: 01043678 (DecompileCallback)  
+WARN  Decompiling 01043680, pcode error at 01043680: Unable to disassemble EXTERNAL block location: 01043680 (DecompileCallback)  
+WARN  Decompiling 01043688, pcode error at 01043688: Unable to disassemble EXTERNAL block location: 01043688 (DecompileCallback)  
+WARN  Decompiling 01043690, pcode error at 01043690: Unable to disassemble EXTERNAL block location: 01043690 (DecompileCallback)  
+WARN  Decompiling 01043698, pcode error at 01043698: Unable to disassemble EXTERNAL block location: 01043698 (DecompileCallback)  
+WARN  Decompiling 010436a0, pcode error at 010436a0: Unable to disassemble EXTERNAL block location: 010436a0 (DecompileCallback)  
+WARN  Decompiling 010436a8, pcode error at 010436a8: Unable to disassemble EXTERNAL block location: 010436a8 (DecompileCallback)  
+WARN  Decompiling 010436b0, pcode error at 010436b0: Unable to disassemble EXTERNAL block location: 010436b0 (DecompileCallback)  
+WARN  Decompiling 010436b8, pcode error at 010436b8: Unable to disassemble EXTERNAL block location: 010436b8 (DecompileCallback)  
+WARN  Decompiling 010436c0, pcode error at 010436c0: Unable to disassemble EXTERNAL block location: 010436c0 (DecompileCallback)  
+WARN  Decompiling 010436c8, pcode error at 010436c8: Unable to disassemble EXTERNAL block location: 010436c8 (DecompileCallback)  
+WARN  Decompiling 010436d0, pcode error at 010436d0: Unable to disassemble EXTERNAL block location: 010436d0 (DecompileCallback)  
+WARN  Decompiling 010436d8, pcode error at 010436d8: Unable to disassemble EXTERNAL block location: 010436d8 (DecompileCallback)  
+WARN  Decompiling 010436e0, pcode error at 010436e0: Unable to disassemble EXTERNAL block location: 010436e0 (DecompileCallback)  
+WARN  Decompiling 010436e8, pcode error at 010436e8: Unable to disassemble EXTERNAL block location: 010436e8 (DecompileCallback)  
+WARN  Decompiling 010436f0, pcode error at 010436f0: Unable to disassemble EXTERNAL block location: 010436f0 (DecompileCallback)  
+WARN  Decompiling 010436f8, pcode error at 010436f8: Unable to disassemble EXTERNAL block location: 010436f8 (DecompileCallback)  
+WARN  Decompiling 01043700, pcode error at 01043700: Unable to disassemble EXTERNAL block location: 01043700 (DecompileCallback)  
+WARN  Decompiling 01043708, pcode error at 01043708: Unable to disassemble EXTERNAL block location: 01043708 (DecompileCallback)  
+WARN  Decompiling 01043710, pcode error at 01043710: Unable to disassemble EXTERNAL block location: 01043710 (DecompileCallback)  
+WARN  Decompiling 01043718, pcode error at 01043718: Unable to disassemble EXTERNAL block location: 01043718 (DecompileCallback)  
+WARN  Decompiling 01043720, pcode error at 01043720: Unable to disassemble EXTERNAL block location: 01043720 (DecompileCallback)  
+WARN  Decompiling 01043728, pcode error at 01043728: Unable to disassemble EXTERNAL block location: 01043728 (DecompileCallback)  
+WARN  Decompiling 01043730, pcode error at 01043730: Unable to disassemble EXTERNAL block location: 01043730 (DecompileCallback)  
+WARN  Decompiling 01043738, pcode error at 01043738: Unable to disassemble EXTERNAL block location: 01043738 (DecompileCallback)  
+WARN  Decompiling 01043740, pcode error at 01043740: Unable to disassemble EXTERNAL block location: 01043740 (DecompileCallback)  
+WARN  Decompiling 01043748, pcode error at 01043748: Unable to disassemble EXTERNAL block location: 01043748 (DecompileCallback)  
+WARN  Decompiling 01043750, pcode error at 01043750: Unable to disassemble EXTERNAL block location: 01043750 (DecompileCallback)  
+WARN  Decompiling 01043758, pcode error at 01043758: Unable to disassemble EXTERNAL block location: 01043758 (DecompileCallback)  
+WARN  Decompiling 01043760, pcode error at 01043760: Unable to disassemble EXTERNAL block location: 01043760 (DecompileCallback)  
+WARN  Decompiling 01043768, pcode error at 01043768: Unable to disassemble EXTERNAL block location: 01043768 (DecompileCallback)  
+WARN  Decompiling 01043770, pcode error at 01043770: Unable to disassemble EXTERNAL block location: 01043770 (DecompileCallback)  
+WARN  Decompiling 01043778, pcode error at 01043778: Unable to disassemble EXTERNAL block location: 01043778 (DecompileCallback)  
+WARN  Decompiling 01043780, pcode error at 01043780: Unable to disassemble EXTERNAL block location: 01043780 (DecompileCallback)  
+WARN  Decompiling 01043788, pcode error at 01043788: Unable to disassemble EXTERNAL block location: 01043788 (DecompileCallback)  
+WARN  Decompiling 01043790, pcode error at 01043790: Unable to disassemble EXTERNAL block location: 01043790 (DecompileCallback)  
+WARN  Decompiling 01043798, pcode error at 01043798: Unable to disassemble EXTERNAL block location: 01043798 (DecompileCallback)  
+WARN  Decompiling 010437a0, pcode error at 010437a0: Unable to disassemble EXTERNAL block location: 010437a0 (DecompileCallback)  
+WARN  Decompiling 010437a8, pcode error at 010437a8: Unable to disassemble EXTERNAL block location: 010437a8 (DecompileCallback)  
+WARN  Decompiling 010437b0, pcode error at 010437b0: Unable to disassemble EXTERNAL block location: 010437b0 (DecompileCallback)  
+WARN  Decompiling 010437b8, pcode error at 010437b8: Unable to disassemble EXTERNAL block location: 010437b8 (DecompileCallback)  
+WARN  Decompiling 010437c0, pcode error at 010437c0: Unable to disassemble EXTERNAL block location: 010437c0 (DecompileCallback)  
+WARN  Decompiling 010437c8, pcode error at 010437c8: Unable to disassemble EXTERNAL block location: 010437c8 (DecompileCallback)  
+WARN  Decompiling 010437d0, pcode error at 010437d0: Unable to disassemble EXTERNAL block location: 010437d0 (DecompileCallback)  
+WARN  Decompiling 010437d8, pcode error at 010437d8: Unable to disassemble EXTERNAL block location: 010437d8 (DecompileCallback)  
+WARN  Decompiling 010437e0, pcode error at 010437e0: Unable to disassemble EXTERNAL block location: 010437e0 (DecompileCallback)  
+WARN  Decompiling 010437e8, pcode error at 010437e8: Unable to disassemble EXTERNAL block location: 010437e8 (DecompileCallback)  
+WARN  Decompiling 010437f0, pcode error at 010437f0: Unable to disassemble EXTERNAL block location: 010437f0 (DecompileCallback)  
+WARN  Decompiling 010437f8, pcode error at 010437f8: Unable to disassemble EXTERNAL block location: 010437f8 (DecompileCallback)  
+WARN  Decompiling 01043800, pcode error at 01043800: Unable to disassemble EXTERNAL block location: 01043800 (DecompileCallback)  
+WARN  Decompiling 01043808, pcode error at 01043808: Unable to disassemble EXTERNAL block location: 01043808 (DecompileCallback)  
+WARN  Decompiling 01043810, pcode error at 01043810: Unable to disassemble EXTERNAL block location: 01043810 (DecompileCallback)  
+WARN  Decompiling 01043818, pcode error at 01043818: Unable to disassemble EXTERNAL block location: 01043818 (DecompileCallback)  
+WARN  Decompiling 01043820, pcode error at 01043820: Unable to disassemble EXTERNAL block location: 01043820 (DecompileCallback)  
+WARN  Decompiling 01043828, pcode error at 01043828: Unable to disassemble EXTERNAL block location: 01043828 (DecompileCallback)  
+WARN  Decompiling 01043830, pcode error at 01043830: Unable to disassemble EXTERNAL block location: 01043830 (DecompileCallback)  
+WARN  Decompiling 01043838, pcode error at 01043838: Unable to disassemble EXTERNAL block location: 01043838 (DecompileCallback)  
+WARN  Decompiling 01043840, pcode error at 01043840: Unable to disassemble EXTERNAL block location: 01043840 (DecompileCallback)  
+WARN  Decompiling 01043848, pcode error at 01043848: Unable to disassemble EXTERNAL block location: 01043848 (DecompileCallback)  
+WARN  Decompiling 01043850, pcode error at 01043850: Unable to disassemble EXTERNAL block location: 01043850 (DecompileCallback)  
+WARN  Decompiling 01043858, pcode error at 01043858: Unable to disassemble EXTERNAL block location: 01043858 (DecompileCallback)  
+WARN  Decompiling 01043860, pcode error at 01043860: Unable to disassemble EXTERNAL block location: 01043860 (DecompileCallback)  
+WARN  Decompiling 01043868, pcode error at 01043868: Unable to disassemble EXTERNAL block location: 01043868 (DecompileCallback)  
+WARN  Decompiling 01043870, pcode error at 01043870: Unable to disassemble EXTERNAL block location: 01043870 (DecompileCallback)  
+WARN  Decompiling 01043878, pcode error at 01043878: Unable to disassemble EXTERNAL block location: 01043878 (DecompileCallback)  
+WARN  Decompiling 01043880, pcode error at 01043880: Unable to disassemble EXTERNAL block location: 01043880 (DecompileCallback)  
+WARN  Decompiling 01043888, pcode error at 01043888: Unable to disassemble EXTERNAL block location: 01043888 (DecompileCallback)  
+WARN  Decompiling 01043890, pcode error at 01043890: Unable to disassemble EXTERNAL block location: 01043890 (DecompileCallback)  
+WARN  Decompiling 01043898, pcode error at 01043898: Unable to disassemble EXTERNAL block location: 01043898 (DecompileCallback)  
+WARN  Decompiling 010438a0, pcode error at 010438a0: Unable to disassemble EXTERNAL block location: 010438a0 (DecompileCallback)  
+WARN  Decompiling 010438a8, pcode error at 010438a8: Unable to disassemble EXTERNAL block location: 010438a8 (DecompileCallback)  
+WARN  Decompiling 010438b0, pcode error at 010438b0: Unable to disassemble EXTERNAL block location: 010438b0 (DecompileCallback)  
+WARN  Decompiling 010438b8, pcode error at 010438b8: Unable to disassemble EXTERNAL block location: 010438b8 (DecompileCallback)  
+WARN  Decompiling 010438c0, pcode error at 010438c0: Unable to disassemble EXTERNAL block location: 010438c0 (DecompileCallback)  
+WARN  Decompiling 010438c8, pcode error at 010438c8: Unable to disassemble EXTERNAL block location: 010438c8 (DecompileCallback)  
+WARN  Decompiling 010438d0, pcode error at 010438d0: Unable to disassemble EXTERNAL block location: 010438d0 (DecompileCallback)  
+WARN  Decompiling 010438d8, pcode error at 010438d8: Unable to disassemble EXTERNAL block location: 010438d8 (DecompileCallback)  
+WARN  Decompiling 010438e0, pcode error at 010438e0: Unable to disassemble EXTERNAL block location: 010438e0 (DecompileCallback)  
+WARN  Decompiling 010438e8, pcode error at 010438e8: Unable to disassemble EXTERNAL block location: 010438e8 (DecompileCallback)  
+WARN  Decompiling 010438f0, pcode error at 010438f0: Unable to disassemble EXTERNAL block location: 010438f0 (DecompileCallback)  
+WARN  Decompiling 010438f8, pcode error at 010438f8: Unable to disassemble EXTERNAL block location: 010438f8 (DecompileCallback)  
+INFO  DecompileAll.java> DECOMPILED ok=40699 fail=6 (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///home/hatch/workspace/mobilekick-apk/apktool-out/lib/arm64-v8a/libunity.so (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///home/hatch/workspace/mobilekick-apk/apktool-out/lib/arm64-v8a/libunity.so (HeadlessAnalyzer)  
+INFO  REPORT: Save succeeded for: /libunity.so (libunity-arm64-v8a:/libunity.so) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
